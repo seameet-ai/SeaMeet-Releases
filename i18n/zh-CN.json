@@ -7,7 +7,7 @@
     "Reassurance": "你已经拥有它了——订阅即可立即、永久解锁。",
     "RevealCap": {
       "Title": "您已用完免费转录额度",
-      "Body": "使用 Sync Pro 解锁完整转录。"
+      "Body": "使用 Sync Pro 解锁完整转录文本。"
     }
   },
   "PlanGate": {
@@ -21,7 +21,7 @@
     "UpdatePayment": "更新付款方式",
     "PaymentIssueNote": "你最近一次付款未成功。更新付款方式即可恢复 Pro。",
     "Example": "示例",
-    "Unaffected": "你的录音、笔记和转录不受影响，在所有方案中都可继续使用。",
+    "Unaffected": "你的录音、笔记和转录文本不受影响，在所有方案中都可继续使用。",
     "Checking": "正在检查你的方案…",
     "UnverifiedTitle": "暂时无法检查你的方案",
     "UnverifiedBody": "SeaMeet 无法确认你的方案。请检查网络连接后重试。",
@@ -197,7 +197,7 @@
       "Section": "OpenAI"
     },
     "PostMeetingSummaryLanguage": "会后摘要语言",
-    "PostMeetingSummaryLanguageDesc": "应用于会后转录+摘要（批量）。实时字幕使用上方的所说语言选择器。",
+    "PostMeetingSummaryLanguageDesc": "应用于会后转录文本+摘要（批量）。实时字幕使用上方的所说语言选择器。",
     "Provider": {
       "Preferred": "首选"
     },
@@ -273,7 +273,7 @@
     "Export": {
       "HeadingActionItems": "行动项目",
       "HeadingKeyDecisions": "关键决策",
-      "HeadingSummary": "概括",
+      "HeadingSummary": "摘要",
       "HeadingTranscription": "转录",
       "Menu": "导出",
       "Txt": "文本 (.txt)",
@@ -283,7 +283,7 @@
       "MaskedHeader": "免费：前 {{minutes}} 分钟",
       "MenuMasked": "{{label}}，{{note}}",
       "Failed": "无法生成文件，请重试。",
-      "Footer": "文字稿未完 — 升级 Sync Pro 解锁完整文字稿：{{url}}",
+      "Footer": "转录文本未完 — 升级 Sync Pro 解锁完整转录文本：{{url}}",
       "AsTxt": "转录文本（TXT）",
       "AsSrt": "转录文本（SRT）",
       "AsVtt": "转录文本（VTT）",
@@ -313,7 +313,7 @@
     "LocalLlmOff": "设备端 AI 尚未安装摘要和提问。请在 设置 → AI 中添加。",
     "RegeneratingSummary": "正在重新生成摘要… {{elapsed}}",
     "RegenerateCancelled": "已取消重新生成摘要。",
-    "NoTranscript": "成绩单不可用。",
+    "NoTranscript": "转录文本不可用。",
     "NotAvailableForVersion": "不适用于此版本。",
     "OpenSettings": "打开设置",
     "PipelineError": "AI处理失败。尝试再生。",
@@ -347,8 +347,8 @@
       "ActionItems": "行动",
       "Chapters": "章节",
       "KeyDecisions": "决定",
-      "Summary": "概括",
-      "Transcription": "逐字稿"
+      "Summary": "摘要",
+      "Transcription": "转录文本"
     },
     "TabTitle": "人工智能总结",
     "TabsLabel": "录音内容分区",
@@ -365,23 +365,23 @@
     },
     "VersionPicker": "浏览版本历史",
     "ViewLatest": "查看最新 →",
-    "ViewingLive": "查看实时成绩单",
+    "ViewingLive": "查看实时转录文本",
     "ViewingVersion": "正在查看 v{{n}}（共 {{total}} 版）",
     "SharedNoSummary": "此共享录音没有可用的摘要。",
     "SharedNoSummaryBy": "{{owner}} 共享的此录音没有可用的摘要。",
     "CloudNoSummary": "No summary available for this cloud recording. Download it to this device to generate one.",
     "NoSpeechDetected": "此录音中未检测到语音。",
     "LockedNotice": {
-      "Title": "你的套餐不包含 AI 逐字稿和洞察",
-      "Body": "播放和笔记在所有套餐中均可使用。Sync Pro 会添加逐字稿、摘要、行动、决定和章节。"
+      "Title": "你的套餐不包含 AI 转录文本和洞察",
+      "Body": "播放和笔记在所有套餐中均可使用。Sync Pro 会添加转录文本、摘要、行动、决定和章节。"
     },
     "SummaryGaps": "摘要未涵盖会议的 {{ranges}}。",
     "PosterSyncHint": "开启同步即可获得海报。"
   },
   "AISummaryQuality": {
     "DisabledStateAddKey": "添加 Gemini API 密钥 →",
-    "DisabledStateBanner": "多模态深度分析需要 Gemini API 密钥。没有密钥时，仅提供由您选择的 LLM 提供者生成的快速（基于转录）摘要。",
-    "MasterToggleHelp": "Gemini 直接读取音频和视频，以生成不同的说话人名称、更准确的引用和更丰富的摘要。快速（基于转录）摘要保持为默认；深度摘要会自动在后台运行，并在完成后替换快速摘要。",
+    "DisabledStateBanner": "多模态深度分析需要 Gemini API 密钥。没有密钥时，仅提供由您选择的 LLM 提供者生成的快速（基于转录文本）摘要。",
+    "MasterToggleHelp": "Gemini 直接读取音频和视频，以生成不同的说话人名称、更准确的引用和更丰富的摘要。快速（基于转录文本）摘要保持为默认；深度摘要会自动在后台运行，并在完成后替换快速摘要。",
     "MasterToggleLabel": "配置 Gemini 密钥时使用深度分析",
     "PreUploadHelp": "录制时将录音流传输到 Gemini，停止后几秒内完成深度处理。",
     "PreUploadLabel": "录制时后台预上传音频/视频",
@@ -903,9 +903,9 @@
     "LinkAccount": {
       "Title": "保存你的工作，也能在手机上打开。",
       "Subline": {
-        "Wall": "关联账户即可在所有设备上保留你的录音和转录，并解锁完整的免费套餐。",
-        "AnotherDevice": "关联账户即可在手机和其他设备上打开你的录音和转录，并解锁完整的免费套餐。",
-        "RevealCap": "我们已经转录了前 15 分钟。免费登录即可保存这段录音并在其他设备打开——完整逐字稿需要 Sync Pro。"
+        "Wall": "关联账户即可在所有设备上保留你的录音和转录文本，并解锁完整的免费套餐。",
+        "AnotherDevice": "关联账户即可在手机和其他设备上打开你的录音和转录文本，并解锁完整的免费套餐。",
+        "RevealCap": "我们已经转录了前 15 分钟。免费登录即可保存这段录音并在其他设备打开——完整转录文本需要 Sync Pro。"
       },
       "ContinueWith": "使用 {{provider}} 继续",
       "NotNow": "暂不",
@@ -921,7 +921,7 @@
         "NewFAQ": {
           "A1": "可以直接用它们来跑 AI agent — 不需要额外的 API 密钥。我们会自动检测系统中的 Claude Code、GitHub Copilot、Codex CLI 和 Gemini CLI。",
           "A2": "AI 可以用 Gemini、OpenAI、Anthropic Claude、DeepSeek、OpenRouter 和 Amazon Bedrock。转写可以用 Deepgram 和 Soniox。再加上上面提到的四种 CLI。",
-          "A3": "是的。你的录音、转写和摘要直接从设备发送到你选择的服务商，SeaMeet 服务器从不接触。我们只看到订阅状态和你配置的服务商（不是密钥，也不是内容）。",
+          "A3": "是的。你的录音、转录文本和摘要直接从设备发送到你选择的服务商，SeaMeet 服务器从不接触。我们只看到订阅状态和你配置的服务商（不是密钥，也不是内容）。",
           "A4": "订阅是为 SeaMeet 的应用开发付费 — 多服务商路由、实时转写、Wiki 生成、带工具调用的 AI agent、截图 OCR、以及持续的平台支持。你的 AI 成本是独立的，直接付给服务商（在 Gemini 免费额度内通常不花钱）。",
           "A5": "是的。BYOK Pro 将您的笔记和 wiki 同步到您自己掌控的私有 GitHub 仓库。GitHub 的免费计划包含无限的私有仓库，因此它免费且私密 — 您的笔记不会经过 SeaMeet 的服务器。每个工作区一个仓库，容量几乎无限（每 1 GB 约 200,000–500,000 条笔记）。音频、视频和截图保留在您的设备本地。",
           "Q1": "如果我已经有 Claude Pro 或 GitHub Copilot 怎么办？",
@@ -973,7 +973,7 @@
         "HeadlinePostSubscribe": "您的 BYOK Pro 订阅包含",
         "HeadlinePreSubscribe": "$4.99/月可获得的内容",
         "HeadlineSettings": "您为什么使用 BYOK Pro",
-        "PrivacyDesc": "您的数据直接从设备发送到 Google / Anthropic / OpenAI 等。SeaMeet 服务器永远不会看到您的录音、转录或摘要。",
+        "PrivacyDesc": "您的数据直接从设备发送到 Google / Anthropic / OpenAI 等。SeaMeet 服务器永远不会看到您的录音、转录文本或摘要。",
         "PrivacyTitle": "隐私",
         "QualityDesc": "为每项任务选择最佳模型。Gemini Live 用于转录,Claude 用于写作,Deepgram 用于发言人分离。",
         "QualityTitle": "质量",
@@ -1147,7 +1147,7 @@
       "Later": "稍后再试"
     },
     "Privacy": {
-      "AIDataLabel": "AI 处理数据（摘要、转录、OCR 等）",
+      "AIDataLabel": "AI 处理数据（摘要、转录文本、OCR 等）",
       "AgentLabel": "AI 助手对话与任务",
       "BYOK": {
         "AIData1": "由 Gemini API 生成",
@@ -1241,8 +1241,8 @@
     },
     "Vault": {
       "Heading": "已解锁并同步",
-      "Subline": "{{transcripts}} 份转录、{{screenshots}} 张截图、{{gb}}。现已归你所有，永不过期。",
-      "TallyTranscripts": "份完整转录已解锁",
+      "Subline": "{{transcripts}} 份转录文本、{{screenshots}} 张截图、{{gb}}。现已归你所有，永不过期。",
+      "TallyTranscripts": "份完整转录文本已解锁",
       "TallyScreenshots": "张截图 — OCR 与搜索已解锁",
       "TallyStorage": "永久保留（已取消删除）",
       "TallyNotesWiki": "笔记与百科现已在你的所有设备间同步",
@@ -1326,7 +1326,7 @@
         "OnDevice": "设备端 AI",
         "NeverLeave": "你的录音从不离开你的设备",
         "UnlimitedRecording": "无限录音",
-        "UnlimitedTranscripts": "无限转写和摘要",
+        "UnlimitedTranscripts": "无限转录文本和摘要",
         "Ask": "就某条录音提问",
         "Offline": "离线可用，无需账号",
         "TryCloud": "或试用云端",
@@ -1358,9 +1358,9 @@
         "AudioDevice": "留在这里",
         "AudioTrial": "音频发送用于转写；不保存在资料库中",
         "AudioSync": "上传到你的资料库",
-        "Transcript": "转写、摘要",
+        "Transcript": "转录文本、摘要",
         "TranscriptDevice": "在这里生成并保存",
-        "TranscriptTrial": "转写在云端生成，保存在这里",
+        "TranscriptTrial": "转录文本在云端生成，保存在这里",
         "TranscriptSync": "在云端生成，保存在你的资料库和这里",
         "Text": "截图中的文字",
         "TextDevice": "在你的设备上识别",
@@ -1587,13 +1587,13 @@
       "AutoDownloadHint": "当其他设备上传录制内容时，自动将副本下载到此设备。",
       "BackfillPast": "升级时备份过去的会议",
       "BackfillPastHint": "升级到 Sync Pro 后，将上传你现有的录音，使其同步到每台设备。",
-      "BackfillAudio": "包含音频和视频（不仅是文字记录）",
-      "BackfillAudioHint": "关闭后仅上传文字记录——更小更快，但原始媒体仍保留在此设备上。"
+      "BackfillAudio": "包含音频和视频（不仅是转录文本）",
+      "BackfillAudioHint": "关闭后仅上传转录文本——更小更快，但原始媒体仍保留在此设备上。"
     },
     "Danger": {
       "Heading": "危险操作",
       "DeleteAll": "删除我的全部云端数据",
-      "Explain": "此操作将永久删除您云端资料库中的所有录制内容、逐字稿和 AI 结果 — 影响所有设备。存储在此设备上的文件不受影响。此操作无法撤销。",
+      "Explain": "此操作将永久删除您云端资料库中的所有录制内容、转录文本和 AI 结果 — 影响所有设备。存储在此设备上的文件不受影响。此操作无法撤销。",
       "TypeToConfirm": "输入 DELETE 以确认",
       "ConfirmButton": "永久删除全部内容",
       "Success": "已删除全部云端数据。",
@@ -1825,7 +1825,7 @@
       "TurnCoverageDefault": "默认(按模型)",
       "TurnCoverageHint": "2.5 默认:仅说话时。3.1 默认:每一视频帧(即使静音也能读取名牌)。",
       "TurnCoverageOnlyActivity": "仅在说话时 — 最便宜",
-      "VadHint": "较短静音 + 高灵敏度 → 更短、更频繁的转录刷新。",
+      "VadHint": "较短静音 + 高灵敏度 → 更短、更频繁的转录文本刷新。",
       "VideoFps": "帧率",
       "VideoFpsOption_0_2": "0.2 fps(每 5 秒 1 帧)",
       "VideoFpsOption_0_5": "0.5 fps(每 2 秒 1 帧,默认)",
@@ -1874,7 +1874,7 @@
     "SectionNotes": "笔记",
     "SectionOcr": "截图文字",
     "SectionSummaries": "录音摘要",
-    "SectionTranscripts": "录音转录",
+    "SectionTranscripts": "录音转录文本",
     "SectionWiki": "Wiki",
     "SoFar": "当前"
   },
@@ -1916,7 +1916,7 @@
     "openingBrowser": "正在打开浏览器...",
     "switchToFull": "切换回 SeaMeet（完整）",
     "title": "欢迎使用 SeaMeet",
-    "subtitleSeparate": "Lite 使用你的 SeaMeet Enterprise 账户，与完整版应用里的 SeaMeet Sync 分开登录。登录后即可查看会议、转写和 AI 摘要。"
+    "subtitleSeparate": "Lite 使用你的 SeaMeet Enterprise 账户，与完整版应用里的 SeaMeet Sync 分开登录。登录后即可查看会议、转录文本和 AI 摘要。"
   },
   "LiteRecording": {
     "dismiss": "解雇",
@@ -1971,7 +1971,7 @@
       "Description": "描述",
       "Ocr": "OCR 文本",
       "Summary": "摘要",
-      "Transcript": "转录"
+      "Transcript": "转录文本"
     },
     "Unassigned": "未分配",
     "WaitingForPipeline": "等待 AI 处理完成…",
@@ -2109,7 +2109,7 @@
     "LanguageHint": "您可以在录制过程中更改语言",
     "LiveTranscription": "实时转录",
     "LoadingContent": "正在加载 SeaMeet 内容...",
-    "LoadingTranscript": "正在加载成绩单...",
+    "LoadingTranscript": "正在加载转录文本...",
     "NoActionItems": "本次会议没有行动项目",
     "NoNotes": "本次会议没有备注",
     "NoSummary": "摘要尚未公布。",
@@ -2123,9 +2123,9 @@
     "SegmentCount_one": "{{count}} 段",
     "SegmentCount_other": "{{count}} 段",
     "SignInRequired": "需要 SeaMeet Enterprise（基于机器人）登录",
-    "Summary": "概括",
+    "Summary": "摘要",
     "Transcribed": "转录",
-    "Transcript": "逐字稿",
+    "Transcript": "转录文本",
     "TranscriptionLanguage": "转录语言",
     "TranslationLanguage": "翻译语言",
     "UnknownSpeaker": "扬声器",
@@ -2138,7 +2138,7 @@
     "Loading": "正在加载您的会议...",
     "LoadingDetail": "完成SeaMeet上的上传和总结。",
     "LoadingTranscriptions": "正在加载转录...",
-    "NoTranscriptions": "本次会议没有可用的文字记录。",
+    "NoTranscriptions": "本次会议没有可用的转录文本。",
     "NotSyncedWithSeaMeet": "此录音未与 SeaMeet 同步。",
     "RenameMeeting": "重命名会议",
     "SaveTitle": "节省",
@@ -2146,7 +2146,7 @@
     "Untitled": "未命名会议",
     "copied": "复制了！",
     "copy_summary": "复制摘要",
-    "copy_transcript": "复制成绩单",
+    "copy_transcript": "复制转录文本",
     "participants_count_one": "1 位参与者",
     "participants_count_other": "{{count}} 位参与者",
     "summary": {
@@ -2156,15 +2156,15 @@
       "tldr": "TL;DR"
     },
     "tabs": {
-      "summary": "概括",
-      "transcript": "成绩单"
+      "summary": "摘要",
+      "transcript": "转录文本"
     },
     "today": "今天",
     "view_on_seameet": "在 SeaMeet 上查看",
     "yesterday": "昨天",
     "TranscriptWall": {
       "Title": "本次会议的其余内容已就绪",
-      "BundleTranscript": "完整文字记录",
+      "BundleTranscript": "完整转录文本",
       "BundleSummary": "摘要",
       "BundleChapters": "章节",
       "BundleActionItems": "行动项"
@@ -2204,8 +2204,8 @@
     "Title": "会议",
     "Total": "共",
     "Untitled": "未命名会议",
-    "matched_summary": "概括",
-    "matched_transcript": "成绩单"
+    "matched_summary": "摘要",
+    "matched_transcript": "转录文本"
   },
   "MinimizedView": {
     "AudioRecording": "录音 ({{time}})",
@@ -2327,7 +2327,7 @@
     "SavedSummaryRunningNoDuration": "{{title}} 已保存 · 正在生成摘要",
     "SummaryRunning": "正在生成摘要 · {{title}}",
     "SummaryReady": "摘要已就绪 · {{title}}",
-    "SummaryFailed": "摘要生成失败 · {{title}} · 录音和转写内容安然无恙",
+    "SummaryFailed": "摘要生成失败 · {{title}} · 录音和转录文本安然无恙",
     "SummaryFailedAuth": "摘要生成失败 · {{title}} · AI 密钥被拒绝。请在设置中检查。",
     "SummaryFailedTooLong": "摘要生成失败 · {{title}} · 这段录音太长，无法生成摘要。",
     "Retry": "重试",
@@ -2337,7 +2337,7 @@
     "ToastSummaryReadyCounts": "决定：{{decisions}} · 待办事项：{{actions}}",
     "ToastSummaryReadyBody": "在 SeaMeet 中打开查看。",
     "ToastSummaryFailedTitle": "摘要生成失败：{{title}}",
-    "ToastSummaryFailedBody": "录音和转写内容安然无恙。打开后可重试。",
+    "ToastSummaryFailedBody": "录音和转录文本安然无恙。打开后可重试。",
     "ToastSaveKeptTitle": "{{title}} 未能完成保存",
     "ToastSaveKeptBody": "没有删除任何内容。打开 SeaMeet 即可恢复。",
     "ToastSaveFailedTitle": "无法保存 {{title}}",
@@ -2501,7 +2501,7 @@
     "CheckTitle": "正在检查这台电脑",
     "CheckSub": "只需几秒钟。",
     "OutcomeFull": "这台电脑可以运行私密 AI",
-    "OutcomeFullSub": "转录、摘要和提问，全部在这台电脑上完成。",
+    "OutcomeFullSub": "转录文本、摘要和提问，全部在这台电脑上完成。",
     "OutcomeSpeech": "这台电脑可以进行私密转录",
     "OutcomeSpeechSub": "摘要和提问需要 16 GB 内存。",
     "OutcomeNone": "这台电脑无法使用私密 AI",
@@ -2547,7 +2547,7 @@
     "ReasonStillHere": "您的录制内容仍会保留在这里",
     "DownloadSizeSpeech": "摘要与提问需要 16 GB 内存；此电脑有 {{mem}} GB · 下载需 {{gb}} GB",
     "SetupRowSpeech": "语音转文字",
-    "SetupRowSpeechSub": "带说话人标注的转录",
+    "SetupRowSpeechSub": "带说话人标注的转录文本",
     "SetupRowTest": "性能测试",
     "SetupRowTestSub": "此电脑能跟得上实时会议",
     "SetupRowSummary": "摘要与提问",
@@ -2599,7 +2599,7 @@
     "OutcomeNoneBuildSub": "现在即可使用云端 AI。seameet.ai 上的 SeaMeet 为 Apple silicon Mac 和 Windows 电脑提供私密 AI。",
     "HeroCaptureStart": "捕捉任何内容。",
     "HeroChoiceLine": "<private>私密</private>或<synced>同步</synced>，由您选择。",
-    "HeroLedeMarked": "录制<hl>通话</hl>、您的<hl>屏幕</hl>和<hl>笔记</hl>。获取<hl>转录</hl>、<hl>摘要</hl>和<hl>解答</hl>。",
+    "HeroLedeMarked": "录制<hl>通话</hl>、您的<hl>屏幕</hl>和<hl>笔记</hl>。获取<hl>转录文本</hl>、<hl>摘要</hl>和<hl>解答</hl>。",
     "ViewLabel": "视图",
     "ViewOverview": "概览",
     "ViewCompare": "技术对比",
@@ -2607,9 +2607,9 @@
     "MachineMemory": "{{gb}} GB 内存",
     "MachineFree": "{{gb}} GB 可用",
     "PrivateBest": "最适合机密会议，以及在没有网络时工作。",
-    "PrivateFeat1Sub": "音频、转录和摘要都在这里生成和保存。不上传任何内容。",
+    "PrivateFeat1Sub": "音频、转录文本和摘要都在这里生成和保存。不上传任何内容。",
     "PrivateSpeechTitle": "私密转录",
-    "PrivateSpeechSub": "带说话人的转录在这里生成和保存。不上传任何内容。",
+    "PrivateSpeechSub": "带说话人的转录文本在这里生成和保存。不上传任何内容。",
     "PrivateOfflineSub": "一次性下载后，无需联网。",
     "PrivateFreeTitle": "免费，不限时长",
     "PrivateFreeSub": "无需订阅，转录时长没有上限。",
@@ -2639,8 +2639,8 @@
     "RowHardware": "硬件要求",
     "RowConnect": "联网与同步",
     "RowPricing": "价格与限制",
-    "PrivacyPrivate": "音频、转录和摘要都留在这台电脑上。不上传任何内容。",
-    "PrivacyCloud": "会议音频会发送到 SeaMeet 的服务器进行转录。转录保存在这台电脑上，使用 Sync Pro 时也会保存在您的资料库中。",
+    "PrivacyPrivate": "音频、转录文本和摘要都留在这台电脑上。不上传任何内容。",
+    "PrivacyCloud": "会议音频会发送到 SeaMeet 的服务器进行转录。转录文本保存在这台电脑上，使用 Sync Pro 时也会保存在您的资料库中。",
     "PrivacyCloudOwnKeys": "会议音频会发送到您密钥对应的 AI 服务商进行转录。",
     "DiskPrivateSpeech": "一次性下载 {{gb}} GB，仅转录",
     "DiskPrivateAll": "一次性下载 {{full}} GB，仅转录则为 {{speech}} GB",
@@ -2737,7 +2737,7 @@
       "Extracting": "提取结果",
       "ExtractingAudio": "正在提取音频",
       "Preparing": "准备录音",
-      "PreparingFast": "准备逐字稿",
+      "PreparingFast": "准备转录文本",
       "PreparingImage": "准备图像",
       "Saving": "保存工件",
       "Transcribing": "正在转写",
@@ -2922,7 +2922,7 @@
     "Microphone": "麦克风"
   },
   "RecordingView": {
-    "live_transcript": "现场成绩单",
+    "live_transcript": "实时转录文本",
     "pause": "暂停",
     "paused": "已暂停",
     "recording": "记录",
@@ -3193,7 +3193,7 @@
           "SeaMeet Desktop 为隐私设计：所有内容均在您的设备上，且我们不收集音频、视频、屏幕内容或会议数据。",
           "使用桌面应用的非‑AI功能无需账户。",
           "匿名诊断是可选的 —— 默认为关闭，并且绝不会包括录音或个人内容。",
-          "SeaMeet Cloud 具有可选性：只有当你选择上传或通过云端进行录制时，我们才会处理音频、转录和会议元数据。",
+          "SeaMeet Cloud 具有可选性：只有当你选择上传或通过云端进行录制时，我们才会处理音频、转录文本和会议元数据。",
           "云账户会存储基本信息（如姓名、电子邮箱）和使用数据，以保障安全和服务质量。",
           "第三方集成是可选的，且可以随时撤销。",
           "我们不贩卖数据，云端录音会被加密。",
@@ -3228,7 +3228,7 @@
         "TLDRItems": [
           "SeaMeet Desktop 免费——所有非人工智能功能无需账户或登录即可使用。",
           "录制前请获得同意——SeaMeet 不会为您验证此事项。",
-          "您的录制和转录属您所有；SeaMeet 仅对其进行处理以提供服务。",
+          "您的录制和转录文本属您所有；SeaMeet 仅对其进行处理以提供服务。",
           "云端功能需要账户，并存储在SeaMeet服务器上。",
           "匿名诊断可选，且可随时关闭。",
           "请勿滥用应用（禁止非法用途或黑客行为）。",
@@ -3376,7 +3376,7 @@
     "auto_detect_desc": "Zoom、Meet 或 Teams 开始时自动开始录制。",
     "close": "关闭",
     "floater_waveform": "显示录音浮动条",
-    "floater_waveform_desc": "录音时置顶的小工具：显示计时、是否收到麦克风和电脑音频，以及实时转录。重新启动后生效。",
+    "floater_waveform_desc": "录音时置顶的小工具：显示计时、是否收到麦克风和电脑音频，以及实时转录文本。重新启动后生效。",
     "microphone": "麦克风",
     "microphone_default": "系统默认",
     "microphone_desc": "默认音频输入。",
@@ -4120,11 +4120,11 @@
           "noiseReductionOff": "关闭",
           "realtimeModel": "实时转录模型",
           "realtimeModelDefault": "Default (gpt-4o-transcribe)",
-          "realtimeModelHint": "gpt-4o-transcribe是会议默认模型——服务器VAD会为每句发言加时间戳并结束。gpt-4o-mini-transcribe功能相同但成本更低。gpt-realtime-whisper延迟最低，但转录内容会累积在一行（录音期间无逐句结束）——适合聊天界面，不适合会议。",
+          "realtimeModelHint": "gpt-4o-transcribe是会议默认模型——服务器VAD会为每句发言加时间戳并结束。gpt-4o-mini-transcribe功能相同但成本更低。gpt-realtime-whisper延迟最低，但转录文本会累积在一行（录音期间无逐句结束）——适合聊天界面，不适合会议。",
           "refreshModels": "刷新模型列表",
           "refreshing": "刷新中…",
           "turnDetection": "话轮检测",
-          "turnDetectionHint": "服务器 VAD 在说话者讲话时发出每句转录。对于仅在录音停止时提交缓冲区的按键说话流程，请关闭此功能。",
+          "turnDetectionHint": "服务器 VAD 在说话者讲话时发出每句转录文本。对于仅在录音停止时提交缓冲区的按键说话流程，请关闭此功能。",
           "turnDetectionNone": "无（停止时完成）",
           "turnDetectionServerVad": "服务器 VAD（实时字幕）",
           "useStreaming": "流式文件转录",
@@ -4229,7 +4229,7 @@
       "Reassure": "本次会议的其余部分已完整转录并保存——只是在免费方案中被隐藏了。",
       "SyncProIntro": "Sync Pro 解锁更多功能：",
       "Bullet": {
-        "Transcript": "显示本次会议的完整转录",
+        "Transcript": "显示本次会议的完整转录文本",
         "Devices": "在你的所有设备间同步录音",
         "Backup": "云端备份——无需保留本地副本"
       },
@@ -4272,7 +4272,7 @@
     "NoAccess": "您没有访问此录音的权限。请尝试其他账户。"
   },
   "MCPServers": {
-    "Desc": "Claude Code、Codex 和 Cursor 可以操控 SeaMeet——开始录制、读取转写、搜索您的资料库。",
+    "Desc": "Claude Code、Codex 和 Cursor 可以操控 SeaMeet——开始录制、读取转录文本、搜索您的资料库。",
     "Copy": "复制命令",
     "Copied": "已复制!",
     "Guide": "设置指南",
@@ -4402,8 +4402,8 @@
     },
     "captions": {
       "degraded": "实时字幕可能延迟或漏字。你的录制不受影响。",
-      "maintenance": "实时字幕因维护暂停。请继续录制——使用 Sync Pro，停止后会根据录制内容生成转写。",
-      "outage": "实时字幕暂不可用。请继续录制——使用 Sync Pro，停止后会根据录制内容生成转写。"
+      "maintenance": "实时字幕因维护暂停。请继续录制——使用 Sync Pro，停止后会根据录制内容生成转录文本。",
+      "outage": "实时字幕暂不可用。请继续录制——使用 Sync Pro，停止后会根据录制内容生成转录文本。"
     },
     "transcription": {
       "degraded": "文件转写比平时慢。你的文件仍会被转写。",
@@ -4412,8 +4412,8 @@
     },
     "ai": {
       "degraded": "摘要可能比平时花更长时间，稍后会自动生成。",
-      "maintenance": "摘要因维护暂停。你的录音和转写都很安全；维护结束后摘要会送达。",
-      "outage": "摘要已暂停。你的录音和转写都很安全；问题解决后可以重新生成摘要。"
+      "maintenance": "摘要因维护暂停。你的录音和转录文本都很安全；维护结束后摘要会送达。",
+      "outage": "摘要已暂停。你的录音和转录文本都很安全；问题解决后可以重新生成摘要。"
     },
     "library": {
       "degraded": "登录和打开资料库可能较慢。你录制的内容会保存在这台电脑上。",
@@ -4674,11 +4674,11 @@
     "StartedAt": "录制开始于 {{time}}"
   },
   "NoteLivePanel": {
-    "Region": "实时转录与提问",
-    "ShowTranscript": "显示转录",
+    "Region": "实时转录文本与提问",
+    "ShowTranscript": "显示转录文本",
     "ShowAsk": "显示提问",
     "NewAnswer": "提问有新回答",
-    "Close": "隐藏转录"
+    "Close": "隐藏转录文本"
   },
   "Floater": {
     "Note": "打开此录音的笔记",
@@ -4860,7 +4860,7 @@
     "SpeedTestingLoaded": "正在同时测试两路转写，就像实时会议一样…",
     "SpeedMeasuredLoaded": "两路同时：{{decode}} 秒。",
     "LiveSwitchedToLines": "这台电脑正忙：实时字幕改为逐句显示，以便转写跟得上。",
-    "LiveFallingBehind": "这台电脑上的本机转写跟不上了：停止后，最终文字稿需要更长时间。",
+    "LiveFallingBehind": "这台电脑上的本机转写跟不上了：停止后，最终转录文本需要更长时间。",
     "SpeedLiveFellBehind": "此后有一次录制不得不改为逐句显示：请重新测试。",
     "SpeedMeasuredOnBattery": "这是在使用电池时测得的，电池供电可能会让这台电脑变慢。请接上电源后再测试一次。",
     "SpeedMeasuredLowPower": "这是在低电量模式下测得的，该模式会让这台电脑变慢。请关闭它、接上电源后再测试一次。",
@@ -4904,8 +4904,8 @@
     "RemoveTitle": "要从这台电脑移除设备端 AI 吗？",
     "RemoveFrees": "这将释放 {{gb}} GB。",
     "RemoveOwnFolder": "SeaMeet 将停止使用 {{folder}} 中的模型。该文件夹不会被删除。",
-    "RemoveKeeps_one": "你用设备端 AI 制作的 {{count}} 个录音会保留转写和摘要。",
-    "RemoveKeeps_other": "你用设备端 AI 制作的 {{count}} 个录音会保留转写和摘要。",
+    "RemoveKeeps_one": "你用设备端 AI 制作的 {{count}} 个录音会保留转录文本和摘要。",
+    "RemoveKeeps_other": "你用设备端 AI 制作的 {{count}} 个录音会保留转录文本和摘要。",
     "RemoveUntilTrial": "在你重新下载模型之前，无法就这些录音提问或重新分析，新录音将使用云端免费试用。",
     "RemoveUntilCloud": "在你重新下载模型之前，无法就这些录音提问或重新分析，新录音将使用云端 AI。",
     "RemoveUntilTrialNone": "在你重新下载模型之前，新录音将使用云端免费试用。",
@@ -4930,7 +4930,7 @@
     "ExpectLow": "低",
     "ExpectBatteryPerHour": "每小时 {{n}}%",
     "ExpectFlowMeeting": "会议",
-    "ExpectFlowTranscript": "转录",
+    "ExpectFlowTranscript": "转录文本",
     "ExpectDeviceTitle": "设备端 AI · 100% 私密",
     "ExpectFlowDeviceDoes": "你的电脑完成 AI 处理",
     "ExpectMemApprox": "约 {{gb}} GB",
@@ -4966,7 +4966,7 @@
     "SpeedResultFullTitle": "这台电脑速度够快",
     "SpeedResultFullBody": "{{audio}} 秒语音在 {{decode}} 秒内转写完成（{{gpu}}）。说话时即可看到实时字幕。",
     "SpeedResultLinesTitle": "这台电脑能跟上，逐句显示",
-    "SpeedResultLinesBody": "字幕会在每句话结束几秒后出现。无论哪种方式，转写稿都是完整的。",
+    "SpeedResultLinesBody": "字幕会在每句话结束几秒后出现。无论哪种方式，转录文本都是完整的。",
     "SpeedResultOffTitle": "这台电脑太慢，无法在设备端处理语音",
     "SpeedResultOffCloudFree": "它的显卡芯片跟不上实时会议。新录音继续使用云端 AI：6 小时免费时长。",
     "SpeedResultOffCloudTrial": "它的显卡芯片跟不上实时会议。新录音继续使用云端 AI。免费试用：剩余 {{time}}。",
@@ -5169,7 +5169,7 @@
     }
   },
   "NoTranscript": {
-    "Title": "这段录音还没有转录",
+    "Title": "这段录音还没有转录文本",
     "WithDevice": "用设备端 AI 转录",
     "WithSyncPro": "用 Sync Pro 转录",
     "WithCloudTrial": "用云端 AI 转录",
@@ -5182,7 +5182,7 @@
     "Minutes": "{{m}} 分钟",
     "Hours": "{{h}} 小时",
     "HoursMinutes": "{{h}} 小时 {{m}} 分钟",
-    "MenuReplaces": "免费。替换云端转录；旧的保留在版本中。",
+    "MenuReplaces": "免费。替换云端转录文本；旧的保留在版本中。",
     "MenuNothingUploaded": "免费。不会上传任何内容。",
     "Error": {
       "Unavailable": "这台电脑上尚未设置设备端 AI。",
@@ -5237,7 +5237,7 @@
       "Body": "无法收取你的付款。更新付款信息即可恢复会议记忆、同步和无限云端转写。不会删除任何内容。"
     },
     "Mask": {
-      "Title": "此转录的其余部分已保存并隐藏",
+      "Title": "此转录文本的其余部分已保存并隐藏",
       "Body": "免费云端录音显示前 15 分钟。"
     },
     "FreePool": {
@@ -5270,7 +5270,7 @@
     "ValueCloudOffline": "云端 AI · 离线",
     "ValueAudioOnly": "无 AI：仅音频",
     "MarkPaymentProblem": "付款问题",
-    "SubDeviceFree": "100% 私密。免费且不限量。音频、转写和摘要绝不会离开此设备。",
+    "SubDeviceFree": "100% 私密。免费且不限量。音频、转录文本和摘要绝不会离开此设备。",
     "SubDeviceShort": "100% 私密。免费且不限量。不会上传任何内容。",
     "SubDeviceSyncPro": "绝不上传。除非你之后选择发送，否则不会出现在你的资料库或 Meeting Memory 中。",
     "SubDeviceSyncProOffline": "无需网络，现在即可实时转写。绝不上传。",
@@ -5370,12 +5370,12 @@
     "ChipStopped": "已停止",
     "PrivacyLine": "由设备端 AI 转写。没有任何内容离开此设备。",
     "StoppedTitle": "实时转写已停止",
-    "StoppedBody": "音频仍在录制。没有任何内容发送到云端。停止后，设备端 AI 会生成转写文本。"
+    "StoppedBody": "音频仍在录制。没有任何内容发送到云端。停止后，设备端 AI 会生成转录文本。"
   },
   "RecordingMade": {
     "BadgePrivate": "设备端 AI · 100% 私密",
-    "ProvenanceBoth": "转写和摘要由设备端 AI 生成 · SeaVoice、SeaChat",
-    "ProvenanceTranscript": "转写由设备端 AI 生成 · SeaVoice",
+    "ProvenanceBoth": "转录文本和摘要由设备端 AI 生成 · SeaVoice、SeaChat",
+    "ProvenanceTranscript": "转录文本由设备端 AI 生成 · SeaVoice",
     "StripLead": "100% 私密。",
     "StripSummarized": "由设备端 AI 转写并摘要。此录音从未上传。",
     "StripTranscribed": "由设备端 AI 转写。此录音从未上传。",
@@ -5415,7 +5415,7 @@
       "TryAgain": "重试",
       "NeverUploaded": "从未上传",
       "SentOnce": "曾发送过一次，不在你的资料库中",
-      "NoTranscript": "还没有转录",
+      "NoTranscript": "还没有转录文本",
       "Synced": "已同步",
       "OnItsWay": "云端 AI 录音正在进入你的资料库",
       "WhenOnline": "联网后上传",
@@ -5487,7 +5487,7 @@
   "OnDeviceProgress": {
     "Title": "正在用设备端 AI 处理",
     "NothingLeaves": "任何数据都不会离开这台电脑。",
-    "StepTranscript": "正在用设备端 AI 完成转写",
+    "StepTranscript": "正在用设备端 AI 完成转录文本",
     "StepSummary": "正在用设备端 AI 撰写摘要",
     "StateDone": "完成",
     "StateRunning": "进行中",
@@ -5500,7 +5500,7 @@
     "TabChapters": "正在这台电脑上生成章节…",
     "TabEstimate_one": "这个长度的录音通常约需 {{count}} 分钟。",
     "TabEstimate_other": "这个长度的录音通常约需 {{count}} 分钟。",
-    "TranscriptRefining": "实时转写。最终转写正在这台电脑上生成。",
+    "TranscriptRefining": "实时转录文本。最终转录文本正在这台电脑上生成。",
     "Processing": "处理中…",
     "FloaterProcessing": "正在用设备端 AI 处理…"
   },
