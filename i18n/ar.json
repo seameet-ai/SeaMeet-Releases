@@ -2404,12 +2404,12 @@
     "OpenRecording": "فتح التسجيل",
     "ToastPosterReadyTitle": "ملصقك جاهز",
     "ToastPosterView": "عرض",
-    "ToastPosterSend_few": "إرسال إلى {{count}} مشاركين",
-    "ToastPosterSend_many": "إرسال إلى {{count}} مشاركًا",
-    "ToastPosterSend_one": "إرسال إلى {{count}} مشارك",
-    "ToastPosterSend_other": "إرسال إلى {{count}} مشارك",
-    "ToastPosterSend_two": "إرسال إلى {{count}} مشاركَين",
-    "ToastPosterSend_zero": "إرسال إلى {{count}} مشارك",
+    "ToastPosterOpenToShare_zero": "افتح على الويب للمشاركة مع {{count}} مشارك",
+    "ToastPosterOpenToShare_one": "افتح على الويب للمشاركة مع {{count}} مشارك",
+    "ToastPosterOpenToShare_two": "افتح على الويب للمشاركة مع {{count}} مشاركَين",
+    "ToastPosterOpenToShare_few": "افتح على الويب للمشاركة مع {{count}} مشاركين",
+    "ToastPosterOpenToShare_many": "افتح على الويب للمشاركة مع {{count}} مشاركًا",
+    "ToastPosterOpenToShare_other": "افتح على الويب للمشاركة مع {{count}} مشارك",
     "AiNoticeCloudWhilePrivateTitle": "هذا التسجيل يستخدم الذكاء الاصطناعي السحابي",
     "AiNoticeCloudWhilePrivateBody": "لا يزال الذكاء الاصطناعي الخاص قيد الاستعداد ({{pct}}٪). ستستخدمه التسجيلات الجديدة فور جاهزيته.",
     "AiNoticeCloudWhilePrivateBodyNoPct": "لا يزال الذكاء الاصطناعي الخاص قيد الاستعداد. ستستخدمه التسجيلات الجديدة فور جاهزيته."
@@ -2987,7 +2987,8 @@
     "Recovered_other": "{{count}} تم استرداد التسجيلات",
     "RefreshRecordings": "تحديث",
     "SaveAs": "حفظ باسم",
-    "ShowInFolder": "عرض في المجلد"
+    "ShowInFolder": "عرض في المجلد",
+    "ShareOnWeb": "المشاركة عبر الويب…"
   },
   "Regenerate": {
     "AutoSuggestTemplate": "اقتراح قالب تلقائياً",
@@ -3143,7 +3144,8 @@
     "ShareCompleted": "تمت المشاركة بنجاح",
     "ShareFailed": "لم يتم دعم المشاركة في هذا المتصفح. افتح لقطة الشاشة يدويًا للمشاركة.",
     "Sharing": "جارٍ المشاركة...",
-    "ZeroBytes": "0 Bytes"
+    "ZeroBytes": "0 Bytes",
+    "ShareNotSupported": "المشاركة الأصلية متاحة على macOS فقط. استخدم النسخ إلى الحافظة بدلاً من ذلك."
   },
   "Screenshots": {
     "DemoAgenda": "جدول الأعمال",
@@ -4784,7 +4786,6 @@
     "OffOnDevice": "لا أحد: يبقى على هذا الكمبيوتر"
   },
   "TeamShareMenu": {
-    "Title": "المشاركة",
     "Loading": "جارٍ تحميل إعدادات المشاركة…",
     "LoadFailed": "تعذر تحميل إعدادات المشاركة.",
     "GroupsLoadFailed": "تعذّر تحميل المجموعات.",
@@ -4802,7 +4803,14 @@
     "NotGroupOwner": "أنت لا تدير هذه المجموعة.",
     "NotYourRecording": "صاحب التسجيل وحده يمكنه المشاركة.",
     "ArchivedGroup": "هذه المجموعة لم تعد تقبل التسجيلات.",
-    "Note": "إلغاء آخر مشاركة يجعل هذا التسجيل خاصًا."
+    "Note": "إلغاء آخر مشاركة يجعل هذا التسجيل خاصًا.",
+    "RevokedUndo": "{{name}} — تم الإلغاء",
+    "Undo": "تراجع",
+    "Undone": "تمت استعادة المشاركة.",
+    "OpenWebShare": "أو شارك رابطًا / بريدًا إلكترونيًا على الويب…",
+    "Restoring": "جارٍ الاستعادة…",
+    "ManageAccess": "إدارة الصلاحية…",
+    "ManageAccessTitle": "إدارة الصلاحية"
   },
   "KeypadWelcome": {
     "Title": "تم توصيل MX Keypad",
@@ -6251,7 +6259,7 @@
     "LinkOpens": "مرات الفتح: {{n}}",
     "StopSharing": "إيقاف المشاركة",
     "LinkStopped": "لم يعد الرابط يفتح الملصق.",
-    "MoreSharing": "راسل الحاضرين بالبريد والمزيد",
+    "OpenWebToEmail": "افتح على الويب لمراسلة المشاركين بالبريد الإلكتروني…",
     "ShareTitle": "مشاركة هذا الملصق",
     "ImageLabel": "صورة",
     "SizeLabel": "الحجم",
@@ -6294,7 +6302,8 @@
     "FailedContent": "ملخص هذا الاجتماع يحتوي على القليل جدًا مما يمكن رسمه. إذا تغيّر الملخص، يمكنك المحاولة مرة أخرى.",
     "FailedExhausted": "لم نتمكن من إنشاء ملصق لهذا الاجتماع بعد عدة محاولات. نحن نبحث في الأمر.",
     "UnverifiedTitle": "بعض النصوص غير موثّقة",
-    "UnverifiedBody": "تعذّر التحقق من بعض النصوص في هذا الملصق مقارنةً بملاحظاتك. راجعه قبل المشاركة."
+    "UnverifiedBody": "تعذّر التحقق من بعض النصوص في هذا الملصق مقارنةً بملاحظاتك. راجعه قبل المشاركة.",
+    "SharePendingHint": "يُعاد إنشاء الملصق — ستتوفر المشاركة عند اكتماله."
   },
   "SpeakerNudge": {
     "LiveTitle": "تسجّل مكالمة Google Meet؟",
