@@ -3644,7 +3644,8 @@
     "ResumeRecording": "録音を再開",
     "StopRecording": "録音を停止",
     "WorkspacePrefix": "Workspace",
-    "AppMenuSettings": "設定…"
+    "AppMenuSettings": "設定…",
+    "Sonar": "SeaMeet Sonar（ベータ版）…"
   },
   "Types": {
     "Audio": "音声",
@@ -4510,7 +4511,9 @@
     "DoubleClickUses": "ダブルクリックで録音: {{summary}}",
     "DoubleClickTakes": "ダブルクリックで撮影: {{mode}}",
     "Discord": "SeaVoice",
-    "DiscordHint": "SeaVoice for Discord：Discord のボイス通話をこのコンピューターで文字起こし"
+    "DiscordHint": "SeaVoice for Discord：Discord のボイス通話をこのコンピューターで文字起こし",
+    "Sonar": "Sonar",
+    "SonarOn": "Sonar 使用中"
   },
   "PageHeader": {
     "ImportMedia": "メディアをインポート"
@@ -6111,5 +6114,206 @@
     "AddToChrome": "Chrome に追加",
     "Dismiss": "閉じる",
     "NoExtBody": "この Google Meet の通話は SeaMeet 拡張機能で録音されなかったため、話者が番号で表示されています。次回の Meet 通話を拡張機能で録音すると、話者全員の名前が自動で表示されます。"
+  },
+  "Sonar": {
+    "Name": "SeaMeet Sonar",
+    "Loading": "アカウントを確認しています…",
+    "TryAgain": "再試行",
+    "Meeting": "会議の種類",
+    "YouSpeak": "あなたの言語",
+    "TheySpeak": "相手の言語",
+    "Samples": "サンプル",
+    "Position": "カードの表示位置",
+    "PositionHint": "カメラの近くに置くと、視線を通話から外さずに済みます。",
+    "UseHeadphones": "ヘッドホンの使用がおすすめです。スピーカーでは相手の声もマイクに入るため、相手が話している間、Sonar はマイクをミュートします。",
+    "MacShare": "画面全体を共有すると、カードがほかの人に見えることがあります。ウィンドウ単位で共有してください。",
+    "HideCapture": "画面共有とスクリーンショットに Sonar を表示しない",
+    "CaptureShown": "スクリーンショット、録画、共有画面に Sonar が表示されるようになりました。",
+    "CloudNote": "Sonar の実行中は、この会議の音声がクラウドで文字に変換され、AI モデルがその文字とメモを読みます。Sonar は録音しません。",
+    "Start": "Sonar を開始",
+    "Starting": "開始しています…",
+    "Left": "今月の残りは {{hours}} 時間です。ベータ版は {{date}} までです。",
+    "Listening": "聞き取り中 · {{time}}",
+    "LiveNote": "Sonar が役に立てるとき、画面の上部にカードが表示されます。Sonar は録音しません。録音が必要な場合は、いつもどおり SeaMeet で開始してください。",
+    "CheckSound": "Sonar に相手の声が聞こえません。通話の音声がこのコンピューターから再生されているか確認してください。",
+    "MinutesLeft_one": "今月の残り {{count}} 分",
+    "MinutesLeft_other": "今月の残り {{count}} 分",
+    "Checklist": "話すこと",
+    "Covered": "話した",
+    "NotYet": "まだ",
+    "Keys": "ショートカットキー",
+    "KeyTaken": "{{keys}} はほかのアプリが使用しているため、ここでは使えません。",
+    "HelpNow": "今すぐ助けて",
+    "End": "セッションを終了",
+    "DidItHelp": "Sonar は役に立ちましたか？",
+    "CardCount_one": "カード {{count}} 枚",
+    "CardCount_other": "カード {{count}} 枚",
+    "NoCards": "今回はカードはありません。",
+    "YouAsked": "ヘルプを依頼しました",
+    "OnScreen": "表示中",
+    "Saved": "このセッションはこのコンピューターにのみ保存されています。",
+    "NotSaved": "このセッションをこのコンピューターに保存できませんでした。",
+    "NewSession": "新しいセッション",
+    "Thinking": "少々お待ちください…",
+    "Reply": "こう言う",
+    "Quoted": "「{{text}}」",
+    "StepOf": "ステップ {{n}}/{{total}}",
+    "NextStep": "次：{{title}}",
+    "NewerCard": "新しいカード",
+    "EarlierCard": "前のカード",
+    "HoldKeys": "{{keys}} を押しながら",
+    "BarHelp": "ヘルプ",
+    "BarHide": "隠す",
+    "Kind": {
+      "say": "こう言う",
+      "explain": "解説",
+      "ask": "質問する",
+      "fact": "情報",
+      "careful": "注意",
+      "pattern": "傾向",
+      "meaning": "意味"
+    },
+    "Playbook": {
+      "interview": "就職面接（私は応募者）",
+      "hiring": "採用面接（私は面接官）",
+      "coaching": "エグゼクティブコーチング（私はコーチ）",
+      "sales": "商談・製品デモ（私は売り手）",
+      "support": "カスタマーサポート・サクセス（私は担当者）",
+      "negotiation": "交渉",
+      "qa": "投資家・記者・聴衆からの質問（私は話し手）",
+      "language": "別の言語での会議"
+    },
+    "At": {
+      "left": "左上",
+      "center": "中央上",
+      "right": "右上"
+    },
+    "Side": {
+      "me": "あなた",
+      "them": "相手"
+    },
+    "Status": {
+      "connecting": "接続しています…",
+      "quiet": "準備完了、まだ音声はありません",
+      "heard": "音声を受信中",
+      "reconnecting": "接続が切れました。再接続しています…",
+      "stopped": "停止しました",
+      "no_audio": "音声がありません"
+    },
+    "Key": {
+      "Help": "今すぐヘルプを求める",
+      "Hide": "カードを隠す",
+      "Steps": "前または次のステップ",
+      "Cards": "前または次のカード"
+    },
+    "Vote": {
+      "up": "役に立った",
+      "down": "役に立たなかった"
+    },
+    "Helped": {
+      "yes": "はい",
+      "some": "少し",
+      "no": "いいえ"
+    },
+    "Notice": {
+      "cant_hear_them": "相手の声が聞こえません",
+      "no_answer": "今回は回答がありません",
+      "paused": "カードの表示が遅れています"
+    },
+    "Error": {
+      "failed": "Sonar を開始できませんでした。インターネット接続を確認してください。",
+      "microphone": "Sonar がマイクを使用できません。システム設定で許可してから、もう一度お試しください。",
+      "private": "プライベートAIの録音中のため、この会議の内容はコンピューターの外に出せません。Sonar はクラウドが必要なので、オフのままです。",
+      "not_available": "Sonar はベータ版のため、このアカウントではまだ利用できません。",
+      "limit_reached": "今月の Sonar の利用時間を使い切りました。",
+      "beta_ended": "Sonar のベータ版は終了しました。",
+      "unauthorized": "Sonar を使うには SeaMeet にサインインしてください。",
+      "signed_out": "サインアウトされたため、Sonar を停止しました。",
+      "free_exhausted": "現在このアカウントではライブ文字起こしを利用できないため、Sonar を停止しました。",
+      "silent": "15分間だれも話さなかったため、Sonarを停止しました。"
+    },
+    "PageTitle": "SeaMeet Sonar（ベータ版）",
+    "PageDescription": "通話中に、短く役立つカードを画面に表示します。",
+    "PillOn": "Sonar 使用中 · {{time}}",
+    "PillOpen": "Sonar を開く",
+    "Who": {
+      "me": "あなた：{{role}}",
+      "them": "相手：{{role}}"
+    },
+    "About": {
+      "me": "あなたについて",
+      "them": "相手について"
+    },
+    "AboutHint": {
+      "me": "経歴、目標、必要になりそうな事実や数字。",
+      "them": "相手は誰か、何を求めているか、前回何と言ったか。"
+    },
+    "Style": "Sonar の手伝い方",
+    "StyleHint": "例：答えは短く、値引きは提案しない。",
+    "NotesNote": "メモはセッションと一緒にこのコンピューターに保存されます。Sonar の実行中は AI モデルがメモを読みます。",
+    "UndoSample": "元に戻す",
+    "NoCardsYet": "カードはまだありません。助けが必要になりそうな発言があると最初のカードが出ます。",
+    "KeepsRunning": "別のページを開いても、このウィンドウを閉じても、Sonar は動き続けます。セッションを終了すると止まります。",
+    "Role": {
+      "interview": {
+        "me": "応募者",
+        "them": "面接官"
+      },
+      "hiring": {
+        "me": "面接官",
+        "them": "応募者"
+      },
+      "coaching": {
+        "me": "コーチ",
+        "them": "クライアント"
+      },
+      "sales": {
+        "me": "売り手",
+        "them": "買い手"
+      },
+      "support": {
+        "me": "サポート・サクセス担当",
+        "them": "お客様"
+      },
+      "negotiation": {
+        "me": "自分側",
+        "them": "相手側"
+      },
+      "qa": {
+        "me": "話し手",
+        "them": "質問する人"
+      },
+      "language": {
+        "me": "あなた",
+        "them": "別の言語を話す側"
+      }
+    },
+    "Past": "過去のセッション",
+    "NoPast": "まだセッションはありません。終了したセッションがここに残ります。",
+    "PastFailed": "過去のセッションを読み込めませんでした。",
+    "OpenSession": "開く",
+    "SharedBadge": "SeaMeet に共有済み",
+    "Show": "表示する内容",
+    "View": {
+      "cards": "カード",
+      "lines": "会話の内容",
+      "notes": "あなたのメモ"
+    },
+    "NoLines": "何も聞き取れませんでした。",
+    "NoNotes": "このセッションにメモはありません。",
+    "Reuse": "このメモをもう一度使う",
+    "Delete": "セッションを削除",
+    "DeleteSure": "完全に削除",
+    "DeleteFailed": "セッションを削除できませんでした。接続を確認して、もう一度お試しください。",
+    "Better": "改善してほしい点",
+    "BetterHint": "例：遅かったカード、間違っていたカード、とても役立ったカード。",
+    "Share": "このセッションを SeaMeet に共有",
+    "ShareHint": "Sonar の改善のため、双方の発言、あなたのメモ、カードを受け取ります。音声は含みません。相手の了承がある場合だけ共有してください。180 日後に削除し、それまではいつでも取り消せます。",
+    "Send": "フィードバックを送信",
+    "Sending": "送信中…",
+    "Sent": "ありがとうございます。フィードバックを送信しました。",
+    "SentShared": "ありがとうございます。フィードバックとこのセッションを送信しました。",
+    "SendFailed": "送信できませんでした。もう一度お試しください。",
+    "TakeBack": "このセッションの共有をやめる"
   }
 }
