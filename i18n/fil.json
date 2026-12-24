@@ -6123,31 +6123,24 @@
     "Meeting": "Uri ng meeting",
     "YouSpeak": "Wika mo",
     "TheySpeak": "Wika ng kausap",
-    "Samples": "Mga sample",
     "UseHeadphones": "Pinakamainam ang headphones. Sa loudspeakers, naririnig din ng mikropono mo ang kausap, kaya mine-mute ito ng Sonar habang nagsasalita sila.",
     "MacShare": "Kung buong screen ang ibinabahagi mo, maaaring makita ng iba ang mga card. Window na lang ang ibahagi.",
     "CaptureShown": "Makikita na ngayon ang Sonar sa mga screenshot, recording, at anumang screen na ibinabahagi mo.",
-    "CloudNote": "Habang tumatakbo ang Sonar, ginagawang text sa cloud ang tunog ng meeting na ito, at binabasa ng AI model ang text at ang mga tala mo. Hindi nagre-record ang Sonar.",
-    "Start": "Simulan ang Sonar",
     "Starting": "Sinisimulan…",
-    "Left": "{{hours}} oras na lang ang natitira ngayong buwan. Tatagal ang beta hanggang {{date}}.",
     "Listening": "Nakikinig · {{time}}",
-    "LiveNote": "Lumalabas ang mga card sa screen kapag makakatulong ang Sonar. Hindi nagre-record ang Sonar: kung gusto mo ng recording, simulan ito sa SeaMeet gaya ng dati.",
     "MinutesLeft_one": "{{count}} minuto na lang ang natitira ngayong buwan",
     "MinutesLeft_other": "{{count}} minuto na lang ang natitira ngayong buwan",
     "Keys": "Mga key",
     "KeyTaken": "Ginagamit ng ibang app ang {{keys}}, kaya hindi ito gumagana rito.",
     "HelpNow": "Tulungan mo ako ngayon",
-    "End": "Tapusin ang session",
     "DidItHelp": "Nakatulong ba ang Sonar?",
     "CardCount_one": "{{count}} card",
     "CardCount_other": "{{count}} card",
     "NoCards": "Walang card sa pagkakataong ito.",
     "YouAsked": "Humingi ka ng tulong",
     "OnScreen": "Nasa screen ngayon",
-    "Saved": "Sa computer na ito lang naka-save ang session na ito.",
+    "Saved": "Naka-save sa computer na ito ang session na ito. Kapag nasa SeaMeet Cloud ang recording nito, naroon din ang review, ang mga card at ang mga tala mo, para sa iyo lang.",
     "NotSaved": "Hindi na-save ang session na ito sa computer na ito.",
-    "NewSession": "Bagong session",
     "Thinking": "Sandali lang…",
     "Reply": "Sabihin",
     "Quoted": "“{{text}}”",
@@ -6158,6 +6151,7 @@
     "HoldKeys": "Pindutin nang matagal ang {{keys}} +",
     "BarHelp": "Tulong",
     "BarHide": "Itago",
+    "BarShow": "Ipakita",
     "Kind": {
       "say": "Sabihin",
       "explain": "Paliwanag",
@@ -6179,11 +6173,12 @@
       },
       "Kind": "Karaniwang uri ng meeting",
       "KindHint": "Puwede mo itong palitan habang nasa tawag.",
+      "Review": "Pagkatapos ng tawag, sumusulat ang Sonar ng review mula sa transcript, mga tala mo, at mga file mo, gamit ang DeepSeek o OpenAI. Hindi kailanman para sa mga recording na Pribadong AI; sa \"Anumang meeting,\" kapag hiniling mo lang.",
       "Language": "Wika",
       "LanguageHint": "Awtomatiko: gaya ng sa live transcription mo, o kung wala, ang wika ng app.",
       "Automatic": "Awtomatiko",
       "Hide": "Itago sa screen sharing",
-      "HideHint": "Hinihiling ng Sonar sa computer mo na huwag itong isama sa screen sharing. Gumagana sa karamihan ng meeting app; subukan nang isang beses.",
+      "HideHint": "Hinihiling ng Sonar sa computer mo na huwag itong isama sa screen sharing, pati ang lahat ng window ng SeaMeet habang naka-on ang Sonar. Gumagana sa karamihan ng meeting app; subukan nang isang beses.",
       "HideLinux": "Hindi ito available sa Linux: nakikita ng iba ang Sonar kapag ibinabahagi mo ang screen mo.",
       "Position": "Posisyon ng card",
       "PositionHint": "I-drag ang card habang nasa tawag.",
@@ -6200,7 +6195,8 @@
       "TellHint": "Sa maraming lugar, kailangang pumayag ang lahat bago i-record ang tawag.",
       "Sentence": "Gumagamit ako ng AI Agent na nagtatala at tumutulong sa akin sa tawag na ito. Ayos lang ba sa iyo?",
       "MarkNote": "Markahan ang isang card at matatanggap namin ito, kasama ang mga linya sa paligid nito. Walang audio.",
-      "AnswerNote": "Natatanggap namin ang sagot na ito. Walang kasamang anuman mula sa tawag."
+      "AnswerNote": "Natatanggap namin ang sagot na ito. Walang kasamang anuman mula sa tawag.",
+      "Past": "Mga session na walang recording"
     },
     "Side": {
       "me": "Ikaw",
@@ -6217,6 +6213,8 @@
     "Key": {
       "Help": "Humingi ng tulong ngayon",
       "Hide": "Itago ang card",
+      "Show": "Ipakita ang card",
+      "HideShow": "Itago o ipakita ang card",
       "Steps": "Nakaraan o susunod na hakbang",
       "Cards": "Nauna o kasunod na card"
     },
@@ -6234,7 +6232,8 @@
       "late": "Naaantala ang mga card",
       "no_answer": "Walang sagot sa pagkakataong ito",
       "from_now": "Naka-on ang Sonar, mula ngayon",
-      "on": "Naka-on ang Sonar"
+      "on": "Naka-on ang Sonar",
+      "on_notes": "Naka-on ang Sonar, kasama ang mga tala mo"
     },
     "Why": {
       "cant_hear_them": "Tiyaking sa computer na ito tumutunog ang tawag.",
@@ -6261,7 +6260,6 @@
       "sound_failed": "May naganap na error. Mangyaring subukan ulit."
     },
     "PageTitle": "SeaMeet Sonar (beta)",
-    "PageDescription": "Maiikli at kapaki-pakinabang na card sa ibabaw ng tawag habang nagsasalita ka.",
     "PillOn": "Naka-on ang Sonar · {{time}}",
     "PillOpen": "Buksan ang Sonar",
     "Row": {
@@ -6285,7 +6283,18 @@
         "support": "Customer support",
         "negotiation": "Negosasyon",
         "qa": "Tanong at sagot",
-        "language": "Ibang wika"
+        "language": "Ibang wika",
+        "own": "Sarili mong uri"
+      },
+      "Notes": {
+        "Use": "Kasama ang mga tala mo: {{title}}",
+        "UsePlain": "Kasama ang mga tala mo",
+        "LeftOut": "Hindi gagamitin ang mga tala mo",
+        "Later": "Para sa {{title}}, {{time}} ang mga tala mo",
+        "LaterPlain": "Para sa {{time}} ang mga tala mo",
+        "LeaveOut": "Huwag isama",
+        "UseThem": "Gamitin",
+        "UseNow": "Gamitin ngayon"
       }
     },
     "Who": {
@@ -6299,62 +6308,22 @@
       "support": "Tinutulungan mo ang customer",
       "negotiation": "Gusto mong magkasundo",
       "qa": "Ikaw ang sumasagot",
-      "language": "Hindi mo unang wika"
+      "language": "Hindi mo unang wika",
+      "own": "Sa iyo"
     },
     "About": {
       "me": "Tungkol sa iyo",
       "them": "Tungkol sa kanila"
     },
-    "AboutHint": {
-      "me": "Ang karanasan mo, layunin mo, at mga impormasyon at numerong maaaring kailanganin mo.",
-      "them": "Sino sila, ano ang gusto nila, ano ang sinabi nila noong huli."
-    },
     "Style": "Paano dapat tumulong ang Sonar",
-    "StyleHint": "Halimbawa: maikling sagot, huwag mag-alok ng diskuwento.",
-    "NotesNote": "Sine-save ng Sonar ang mga tala mo kasama ng session sa computer na ito. Binabasa ng AI model ang mga ito habang tumatakbo ang Sonar.",
-    "UndoSample": "I-undo",
+    "NotesNote": "Sine-save ng Sonar ang mga tala mo kasama ng session sa computer na ito at, kapag nasa SeaMeet Cloud ang recording, doon din, para sa iyo lang. Sa computer na ito lang naka-save ang mga file, pero puwedeng sumipi sa mga ito ang mga card at ang review. Binabasa ng AI model ang mga tala at file mo habang tumatakbo ang Sonar, at muli para sa review pagkatapos ng tawag.",
     "NoCardsYet": "Wala pang card. Lalabas ang una kapag may sinabi silang maaaring kailangan mo ng tulong.",
     "KeepsRunning": "Patuloy na tumatakbo ang Sonar kapag nagbukas ka ng ibang pahina o isinara mo ang window na ito. Hihinto ito kapag in-off mo.",
     "Role": {
       "any": {
-        "me": "Ikaw",
         "them": "Ang iba"
-      },
-      "interview": {
-        "me": "Kandidato",
-        "them": "Tagapag-interbyu"
-      },
-      "hiring": {
-        "me": "Tagapag-interbyu",
-        "them": "Kandidato"
-      },
-      "coaching": {
-        "me": "Coach",
-        "them": "Kliyente"
-      },
-      "sales": {
-        "me": "Nagbebenta",
-        "them": "Mamimili"
-      },
-      "support": {
-        "me": "Support o success manager",
-        "them": "Customer"
-      },
-      "negotiation": {
-        "me": "Panig mo",
-        "them": "Kabilang panig"
-      },
-      "qa": {
-        "me": "Tagapagsalita",
-        "them": "Mga nagtatanong"
-      },
-      "language": {
-        "me": "Ikaw",
-        "them": "Panig na ibang wika ang gamit"
       }
     },
-    "Past": "Mga nakaraang session",
-    "NoPast": "Wala pang session. Itinatabi rito ang bawat isa pagkatapos nito.",
     "PastFailed": "Hindi mabasa ang mga nakaraang session mo.",
     "OpenSession": "Buksan",
     "SharedBadge": "Ibinahagi sa SeaMeet",
@@ -6373,7 +6342,7 @@
     "Better": "Ano ang dapat pagbutihin?",
     "BetterHint": "Halimbawa: card na nahuli, mali, o malaking tulong.",
     "Share": "Ibahagi ang session na ito sa SeaMeet",
-    "ShareHint": "Para mapahusay ang Sonar, matatanggap namin ang sinabi ng magkabilang panig, ang mga tala mo, at ang mga card. Walang audio. Ibahagi lang kung ayos sa ibang tao. Dine-delete namin ito pagkalipas ng 180 araw, at puwede mo itong bawiin bago iyon.",
+    "ShareHint": "Para mapahusay ang Sonar, matatanggap namin ang sinabi ng magkabilang panig, ang mga tala mo, ang sarili mong uri ng meeting kung gumamit ka nito, ang mga pangalan ng mga file mo, at ang mga card, na puwedeng sumipi sa mga file mo. Walang audio, at hindi kasama ang mismong mga file. Ibahagi lang kung ayos sa ibang tao. Dine-delete namin ito pagkalipas ng 180 araw, at puwede mo itong bawiin bago iyon.",
     "Send": "Magpadala ng feedback",
     "Sending": "Ipinapadala…",
     "Sent": "Salamat. Naipadala ang feedback mo.",
@@ -6381,7 +6350,7 @@
     "SendFailed": "Hindi naipadala. Subukan ulit.",
     "TakeBack": "Bawiin ang ipinadala ko",
     "LiveNoteRecording": "Lumalabas ang mga card sa screen kapag makakatulong ang Sonar.",
-    "CloudNoteRecording": "Habang tumatakbo ang Sonar, ginagawang text sa cloud ang tunog ng meeting na ito, at binabasa ng AI model ang text at ang mga tala mo.",
+    "CloudNoteRecording": "Habang tumatakbo ang Sonar, ginagawang text sa cloud ang tunog ng meeting na ito, at binabasa ng AI model ang text, ang mga tala mo, at ang mga file mo.",
     "TurnOn": "I-on ang Sonar",
     "TurnOff": "I-off ang Sonar",
     "Stopped": "Huminto ang Sonar. Nagre-record pa rin.",
@@ -6397,6 +6366,205 @@
       "HoursOverWhy": "Mananatili ang Sonar para sa tawag na ito, hanggang 1 oras pa. May bagong mga oras sa {{date}}.",
       "Move": "Ilipat ang Sonar",
       "DragTip": "I-drag ako kahit saan"
+    },
+    "Tab": {
+      "Worked": "Gumana",
+      "Better": "Sabihin nang mas mahusay",
+      "Open": "Bukas pa",
+      "Listen": "Pakinggan · {{time}}",
+      "ListenOff": "Makakapakinig ka ulit kapag walang nagre-record at naka-off ang Sonar.",
+      "Try": "Subukan:",
+      "Reading": "Binabasa ang usapan",
+      "Nothing": "Walang maidagdag ang Sonar sa tawag na ito.",
+      "Hiring": "Sinisipi ng Sonar ang sinabi ng kandidato. Hindi nito sila kailanman binibigyan ng marka o ranggo.",
+      "OnlyYou": "Ikaw lang ang nakakakita nito. Hindi ito kasama kapag ibinahagi ang recording.",
+      "Shown": "Mga ipinakita ng Sonar",
+      "ShownAt": "Ipinakita sa {{time}}",
+      "Make": "Sumulat ng review",
+      "MakeHint": "Binabasa ng Sonar ang transcript, mga tala mo, at mga file mo, saka isinusulat kung ano ang gumana, ano ang masasabi nang mas mahusay, at ano ang bukas pa.",
+      "No": {
+        "private": "Walang review, dahil nananatili sa computer mo ang recording na ito.",
+        "no_transcript": "Wala pang review: walang transcript ang recording na ito.",
+        "not_available": "Walang review, dahil hindi bukas ang Sonar sa account na ito.",
+        "no_plan": "Bahagi ng Sync Pro ang mga review."
+      },
+      "Failed": {
+        "failed": "Hindi nagawa ang review.",
+        "offline": "Hindi nagawa ang review, dahil walang koneksyon sa internet.",
+        "too_many": "Nagamit mo na ang lahat ng review para sa araw na ito. May mga bago sa {{time}}.",
+        "unauthorized": "Hindi nagawa ang review, dahil hindi tinanggap ang pag-sign in mo. Mag-sign in ulit sa SeaMeet."
+      },
+      "WhoSpoke": "Sino ang nagsalita",
+      "Longest": "Pinakamahaba mong sagot: {{time}}",
+      "ImproveOff": "I-on ito para ipakita sa amin kung aling mga card ang maganda o hindi.",
+      "NothingFound": "Walang nakitang dapat banggitin ang review."
+    },
+    "Try": {
+      "Open": "Subukan mo mismo",
+      "Title": "Masanay sa Sonar",
+      "When": "Gawin ito nang isang beses bago ang mahalagang tawag.",
+      "Start": "Magsimula gamit ang Sonar",
+      "Every": "Gamitin ang Sonar sa bawat tawag",
+      "EveryDone": "Naka-on ang Sonar para sa mga susunod mong recording. Puwede mo itong baguhin sa tuwing magre-record ka.",
+      "Video": {
+        "Title": "Mag-isa, gamit ang video",
+        "Time": "5 minuto",
+        "1": "Maghanap sa computer mo ng video ng mga tanong sa interbyu",
+        "2": "Pindutin ang button sa ibaba. Magsisimulang mag-record ang SeaMeet nang naka-on ang Sonar",
+        "3": "I-play ang video, i-pause ito pagkatapos ng bawat tanong at sumagot nang malakas",
+        "Note": "Dapat marinig ng Sonar ang video bilang kausap mo. Habang nagpe-play ito, ipinapakita ng page ng Sonar kung pumapasok ang tunog."
+      },
+      "Friend": {
+        "Title": "Kasama ang kaibigan",
+        "Time": "10 minuto",
+        "1": "Ipadala sa isang kaibigan ang limang tanong sa ibaba",
+        "2": "Magsimula ng karaniwang video call kasama siya, saka pindutin ang button sa ibaba",
+        "3": "Tingnan ang mga card habang sumasagot ka",
+        "Note": "Mag-isa at may telepono? Iwan ito sa ibang kuwarto, o baka marinig ka ng Sonar nang dalawang beses."
+      },
+      "Call": {
+        "Title": "Sa susunod mong tawag",
+        "Time": "Walang dagdag na oras",
+        "1": "Pumili ng kahit anong tawag na hindi mahalaga",
+        "2": "I-on ang Sonar kapag nagtanong ang SeaMeet kung magre-record",
+        "3": "Tingnan ang tab na Sonar ng recording pagkatapos",
+        "Note": "Walang kailangang ihanda."
+      },
+      "Questions": "Limang tanong na ipapadala sa kaibigan",
+      "Question": {
+        "1": "Magkuwento ka tungkol sa sarili mo.",
+        "2": "Magkuwento ka tungkol sa pagkakataong hindi kayo nagkasundo ng manager mo.",
+        "3": "Anong numero ang pinakaipinagmamalaki mo?",
+        "4": "Bakit gusto mong umalis sa trabaho mo?",
+        "5": "Ano ang gusto mong itanong sa akin?"
+      }
+    },
+    "Prepare": {
+      "Title": "Ano ang susunod mong usapan?",
+      "Optional": "Opsyonal ito. Gumagana rin ang Sonar kahit wala ito.",
+      "TimeLeft": "{{time}} pa ang natitira ngayong buwan.",
+      "Talk": "Kausapin ang Sonar",
+      "Tell": "Ikuwento ito sa Sonar sa sarili mong salita",
+      "TellHint": "Sino ang kakausapin mo, ano ang gusto mo, ano ang inaalala mo, anong impormasyon ang kailangan mo. Magsalita nang isa o limang minuto. Walang form.",
+      "TellShort": "Ikuwento ito sa Sonar",
+      "TellFor": "Ikuwento ito sa Sonar. Ayos lang huminto sandali: isinusulat ng Sonar ang lahat.",
+      "Type": "Mag-type na lang",
+      "AddFile": "Magdagdag ng file",
+      "NextMeeting": "Susunod sa kalendaryo mo",
+      "ForMeeting": "Para sa meeting na ito",
+      "NoTitle": "Meeting na walang pamagat",
+      "LastRecorded": "Huli mo itong ni-record noong {{date}}",
+      "UsedFrom": "Ginagamit ng Sonar ang mga tala mo mula 30 minuto bago ang meeting hanggang matapos ito.",
+      "OrKind": "O magsimula sa uri ng meeting",
+      "Own": "Sarili mo",
+      "KindNow": "{{kind}}, para sa susunod mong recording na may Sonar",
+      "Change": "Palitan",
+      "Clear": "I-clear",
+      "ClearSure": "I-clear nang tuluyan",
+      "Privacy": "Ginagawang text sa cloud ang sinasabi mo. Kapag tapos ka na, binabasa ng AI model ang text para markahan ang dapat bantayan.",
+      "Record": "Mag-record gamit ang Sonar",
+      "WhichKind": "Anong uri ng meeting ito?",
+      "WhichKindHint": "Dito nakabatay kung aling mga card ang makukuha mo. Hindi sigurado? Halos laging bagay ang \"{{any}}\".",
+      "Done": "Tapos na",
+      "Does": {
+        "any": "Ipinapaalala ng Sonar ang mga detalye, numero at pangako, at tinutulungan ka sa mga tanong na hindi mo inaasahan.",
+        "interview": "Ikaw ang aplikante. Ipinapakita ng Sonar ang tamang karanasan, ang mga numero mo, at magagandang tanong. Pagkatapos, ipinapakita nito kung aling sagot ang puwedeng pagandahin.",
+        "hiring": "Ikaw ang nag-iinterbyu. Nagmumungkahi ang Sonar ng kasunod na tanong kapag malabo ang sagot, at ipinapakita ang hindi mo pa naitatanong.",
+        "coaching": "Ikaw ang coach. Nagmumungkahi ang Sonar ng mga itatanong mo, hindi payo para sa kliyente, at tinuturo ang mga paulit-ulit na tema.",
+        "sales": "Ikaw ang nagbebenta. Ipinapakita ng Sonar ang mga detalye at presyo mo, at tinutulungan kang sagutin ang mga alinlangan.",
+        "support": "Tinutulungan mo ang customer. Hinahanap ng Sonar sa mga tala mo ang susunod na hakbang at ipinapaalala ang hindi mo puwedeng ipangako.",
+        "negotiation": "Gusto mo ng kasunduan. Binibilang ng Sonar ang ibinigay ng bawat panig at binabalaan ka bago ka magbigay nang sobra.",
+        "qa": "Ikaw ang sumasagot. Binibigyan ka ng Sonar ng maiikling sagot, gamit ang mga detalye sa mga tala mo.",
+        "language": "Hindi ito sa una mong wika. Ipinapaliwanag ng Sonar ang ibig nilang sabihin at binibigyan ka ng pangungusap na masasabi."
+      },
+      "NoneFit": "Walang bagay sa mga ito?",
+      "NoneFitHint": "Ilarawan ang sarili mong uri nang isang beses at gamitin ulit.",
+      "MakeOwn": "Gumawa ng sarili mo",
+      "ChangeOwn": "Baguhin o i-delete",
+      "NotesFull": "Puno na ang mga tala mo.",
+      "CharsLeft": "Mga character na hindi naisama: {{n}}.",
+      "CharsUsed": "Mga character na ginamit: {{n}}.",
+      "Reading": "Binabasa ang {{name}}…",
+      "StopReading": "Ihinto ang pagbasa sa {{name}}",
+      "NotReady": "Hindi pa handa ang \"{{name}}\" kaya hindi ito ginagamit.",
+      "MicOff": "Naka-off ang mikropono",
+      "Pauses": "Ayos lang huminto sandali. Isinusulat ng Sonar ang lahat.",
+      "GoAhead": "Sige lang, nakikinig ang Sonar.",
+      "Heard": "Ang sinabi mo",
+      "Finishing": "Isinusulat ang mga huling salita…",
+      "Mention": "Puwede mo ring banggitin",
+      "Mention1": "Ang sinabi nila noong nakaraan",
+      "Mention2": "Mga numerong dapat tama",
+      "Mention3": "Ang dapat pigilan ng Sonar na masabi mo",
+      "Ready": "Handa na ang mga tala mo",
+      "Used": "Ginamit sa huling tawag mo",
+      "LeftOut": "Hindi gagamitin sa susunod na recording",
+      "UseNext": "Gamitin sa susunod",
+      "UseNow": "Gamitin na lang sa susunod na recording",
+      "ForNext": "Para sa susunod mong recording na may Sonar",
+      "Knows": "Ang alam ng Sonar",
+      "SayMore": "Magdagdag pa",
+      "Edit": "I-edit",
+      "Reads": "Binabasa ng Sonar ang lahat ng ito habang may tawag.",
+      "ReadsMarked": "Binabasa ng Sonar ang lahat ng ito habang may tawag. Pinakabinabantayan nito ang mga minarkahan.",
+      "Remove": "Alisin ang {{name}}",
+      "WorkedOut": "Natukoy mula sa sinabi mo.",
+      "YourMic": "Mikropono mo",
+      "AudioRecording": "Audio recording",
+      "LanguageAuto": "{{language}}, awtomatiko",
+      "TypeHint": "Sino ang kakausapin mo, ano ang gusto mo, ano ang inaalala mo, anong impormasyon ang kailangan mo.",
+      "Examples": "Mga halimbawa",
+      "TypePrivacy": "Kapag tapos ka na, binabasa ng AI model ang text para markahan ang dapat bantayan.",
+      "NextCall": "Ihanda ang susunod na tawag",
+      "File": {
+        "type": "Nababasa ng Sonar ang mga PDF, Word (.docx) at text file. Wala sa mga ito ang \"{{name}}\".",
+        "empty": "Walang text sa \"{{name}}\". Larawan lang ang na-scan na pahina.",
+        "too_big": "Masyadong malaki ang \"{{name}}\". 10 MB ang limitasyon.",
+        "locked": "May password ang \"{{name}}\". I-save ito nang walang password at idagdag ulit.",
+        "failed": "Hindi mabasa ang \"{{name}}\". Idagdag ito ulit.",
+        "full": "Wala nang lugar para sa iba pang file. Mag-alis muna ng isa.",
+        "cut": "Mahaba ang \"{{name}}\": simula lang ang ginagamit ng Sonar."
+      },
+      "Why": {
+        "time": "Tapos na ang limang minuto. Nasa mga tala mo ang lahat ng sinabi mo.",
+        "full": "Puno na ang mga tala mo. Na-save ang lahat hanggang dito.",
+        "no_connection": "Naputol ang koneksyon. Baka kulang ang mga huli mong salita.",
+        "recording": "Nagsimula ang isang recording kaya tumigil makinig ang Sonar sa iyo. Na-save ang mga tala mo.",
+        "session": "Tumutulong ngayon ang Sonar sa isang tawag. Puwede ka pa ring mag-type.",
+        "busy": "Ginagamit ng recording mo ang mikropono. Puwede ka pa ring mag-type."
+      }
+    },
+    "OpenRecording": "Buksan ang recording",
+    "ReuseSure": "Palitan ang inihanda mo",
+    "Reused": "Handa na ang mga talang ito para sa susunod mong tawag.",
+    "Own": {
+      "Title": "Sarili mong uri ng meeting",
+      "Sub": "Lalabas ang mga na-save na uri sa tabi ng mga handa na.",
+      "Save": "I-save at gamitin",
+      "Name": "Pangalan",
+      "Goal": "Ano ang gusto mong makuha rito?",
+      "SayIt": "Sabihin",
+      "Done": "Tapos na",
+      "SayNote": "Ginagawang text sa cloud ang sinasabi mo.",
+      "Stopped": "Huminto na sa pakikinig ang Sonar. Naitabi ang nasabi mo na.",
+      "Help": "Paano dapat tumulong ang Sonar?",
+      "Optional": "Opsyonal",
+      "InCall": "Ang makikita mo sa tawag",
+      "After": "At pagkatapos",
+      "Example": "Halimbawa",
+      "ExName": "Paghingi ng dagdag-sahod",
+      "ExGoal": "Magsimula sa mga resulta ko, saka sabihin ang halaga at tumigil sa pagsasalita. Umalis nang may petsa para sa sagot. Manatiling magiliw kung hindi ang sagot.",
+      "ExHelp": "Ipaalala na huminto ako pagkatapos ng halaga. Ibigay ang mga resulta ko kapag nagdududa sila.",
+      "ExSrc": "Ang layunin mo",
+      "ExCard": "Sabihin ang halaga, saka huminto",
+      "Full": "Mayroon kang 20 sariling uri, at iyon na ang pinakamarami. Mag-delete ng isa para magkaroon ng puwang.",
+      "Failed": "Hindi ito gumana, at walang nabago.",
+      "Delete": "I-delete ang uring ito",
+      "Check": {
+        "Results": "Nagsimula ka ba sa mga resulta?",
+        "Number": "Huminto ka ba pagkatapos ng halaga?",
+        "Date": "May petsa ba?"
+      }
     }
   }
 }

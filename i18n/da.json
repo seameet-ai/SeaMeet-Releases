@@ -6123,31 +6123,24 @@
     "Meeting": "Mødetype",
     "YouSpeak": "Du taler",
     "TheySpeak": "De andre taler",
-    "Samples": "Eksempler",
     "UseHeadphones": "Hovedtelefoner fungerer bedst. Med højttalere hører din mikrofon også den anden side, så Sonar slår den fra, mens de taler.",
     "MacShare": "Deler du hele skærmen, kan andre måske se kortene. Del et vindue i stedet.",
     "CaptureShown": "Sonar kan nu ses i skærmbilleder, optagelser og på enhver skærm, du deler.",
-    "CloudNote": "Mens Sonar kører, bliver lyden fra mødet omsat til tekst i skyen, og en AI-model læser teksten og dine noter. Sonar optager ikke.",
-    "Start": "Start Sonar",
     "Starting": "Starter…",
-    "Left": "Timer tilbage denne måned: {{hours}}. Betaen løber indtil {{date}}.",
     "Listening": "Lytter · {{time}}",
-    "LiveNote": "Kort vises på skærmen, når Sonar kan hjælpe. Sonar optager ikke: Hvis du vil have en optagelse, skal du starte den i SeaMeet som normalt.",
     "MinutesLeft_one": "{{count}} minut tilbage denne måned",
     "MinutesLeft_other": "{{count}} minutter tilbage denne måned",
     "Keys": "Genveje",
     "KeyTaken": "En anden app bruger {{keys}}, så det virker ikke her.",
     "HelpNow": "Hjælp mig nu",
-    "End": "Afslut session",
     "DidItHelp": "Hjalp Sonar?",
     "CardCount_one": "{{count}} kort",
     "CardCount_other": "{{count}} kort",
     "NoCards": "Ingen kort denne gang.",
     "YouAsked": "Du bad om hjælp",
     "OnScreen": "På skærmen nu",
-    "Saved": "Denne session er kun gemt på denne computer.",
+    "Saved": "Denne session er gemt på denne computer. Når dens optagelse er i SeaMeet Cloud, er gennemgangen, kortene og dine noter der også, kun for dig.",
     "NotSaved": "Denne session kunne ikke gemmes på denne computer.",
-    "NewSession": "Ny session",
     "Thinking": "Et øjeblik…",
     "Reply": "Sig",
     "Quoted": "”{{text}}”",
@@ -6158,6 +6151,7 @@
     "HoldKeys": "Hold {{keys}} nede +",
     "BarHelp": "Hjælp",
     "BarHide": "Skjul",
+    "BarShow": "Vis",
     "Kind": {
       "say": "Sig",
       "explain": "Forklaring",
@@ -6179,11 +6173,12 @@
       },
       "Kind": "Sædvanlig mødetype",
       "KindHint": "Du kan ændre den under opkaldet.",
+      "Review": "Efter et opkald skriver Sonar en gennemgang ud fra transskriptionen, dine noter og dine filer med DeepSeek eller OpenAI. Aldrig for optagelser med Privat AI; for \"Ethvert møde\" kun, når du beder om det.",
       "Language": "Sprog",
       "LanguageHint": "Automatisk: som i din live-transskription, ellers appens sprog.",
       "Automatic": "Automatisk",
       "Hide": "Skjul ved skærmdeling",
-      "HideHint": "Sonar beder din computer om at holde det ude af skærmdeling. Virker i de fleste mødeapps; prøv det én gang.",
+      "HideHint": "Sonar beder din computer om at holde det ude af skærmdeling, og også alle SeaMeets vinduer, mens Sonar kører. Virker i de fleste mødeapps; prøv det én gang.",
       "HideLinux": "Dette findes ikke på Linux: Andre ser Sonar, når du deler din skærm.",
       "Position": "Kortets placering",
       "PositionHint": "Træk kortet under et opkald.",
@@ -6200,7 +6195,8 @@
       "TellHint": "Mange steder skal alle sige ja, før et opkald optages.",
       "Sentence": "Jeg bruger en AI-agent, der tager noter og hjælper mig under dette opkald. Er det i orden med dig?",
       "MarkNote": "Markér et kort, så får vi det med linjerne omkring. Ingen lyd.",
-      "AnswerNote": "Vi får dette svar. Intet fra opkaldet følger med."
+      "AnswerNote": "Vi får dette svar. Intet fra opkaldet følger med.",
+      "Past": "Sessioner uden optagelse"
     },
     "Side": {
       "me": "Dig",
@@ -6217,6 +6213,8 @@
     "Key": {
       "Help": "Bed om hjælp nu",
       "Hide": "Skjul kortet",
+      "Show": "Vis kortet",
+      "HideShow": "Skjul eller vis kortet",
       "Steps": "Forrige eller næste trin",
       "Cards": "Tidligere eller senere kort"
     },
@@ -6234,7 +6232,8 @@
       "late": "Kortene er forsinkede",
       "no_answer": "Intet svar denne gang",
       "from_now": "Sonar er slået til fra nu af",
-      "on": "Sonar er slået til"
+      "on": "Sonar er slået til",
+      "on_notes": "Sonar er slået til, med dine noter"
     },
     "Why": {
       "cant_hear_them": "Tjek, at opkaldet afspilles på denne computer.",
@@ -6261,7 +6260,6 @@
       "sound_failed": "Noget gik galt. Prøv igen."
     },
     "PageTitle": "SeaMeet Sonar (beta)",
-    "PageDescription": "Korte, nyttige kort oven på dit opkald, mens du taler.",
     "PillOn": "Sonar er slået til · {{time}}",
     "PillOpen": "Åbn Sonar",
     "Row": {
@@ -6285,7 +6283,18 @@
         "support": "Kundesupport",
         "negotiation": "Forhandling",
         "qa": "Spørgsmål og svar",
-        "language": "Et andet sprog"
+        "language": "Et andet sprog",
+        "own": "Din egen type"
+      },
+      "Notes": {
+        "Use": "Med dine noter: {{title}}",
+        "UsePlain": "Med dine noter",
+        "LeftOut": "Dine noter bruges ikke",
+        "Later": "Dine noter er til {{title}}, {{time}}",
+        "LaterPlain": "Dine noter er til {{time}}",
+        "LeaveOut": "Udelad",
+        "UseThem": "Brug dem",
+        "UseNow": "Brug nu"
       }
     },
     "Who": {
@@ -6299,62 +6308,22 @@
       "support": "Du hjælper kunden",
       "negotiation": "Du vil have en aftale",
       "qa": "Du svarer",
-      "language": "Ikke dit modersmål"
+      "language": "Ikke dit modersmål",
+      "own": "Din egen"
     },
     "About": {
       "me": "Om dig",
       "them": "Om dem"
     },
-    "AboutHint": {
-      "me": "Din baggrund, dit mål, fakta og tal, du kan få brug for.",
-      "them": "Hvem de er, hvad de vil, hvad de sagde sidst."
-    },
     "Style": "Sådan skal Sonar hjælpe",
-    "StyleHint": "For eksempel: korte svar, tilbyd aldrig rabat.",
-    "NotesNote": "Sonar gemmer dine noter sammen med sessionen på denne computer. AI-modellen læser dem, mens Sonar kører.",
-    "UndoSample": "Fortryd",
+    "NotesNote": "Sonar gemmer dine noter sammen med sessionen på denne computer og, når optagelsen er i SeaMeet Cloud, også dér, kun for dig. Filer gemmes kun på denne computer, men kortene og gennemgangen kan citere fra dem. AI-modellen læser dine noter og filer, mens Sonar kører, og igen til gennemgangen efter opkaldet.",
     "NoCardsYet": "Ingen kort endnu. Det første kommer, når de siger noget, du kan få brug for hjælp til.",
     "KeepsRunning": "Sonar kører videre, når du åbner en anden side eller lukker dette vindue. Den stopper, når du slår den fra.",
     "Role": {
       "any": {
-        "me": "Dig",
         "them": "De andre"
-      },
-      "interview": {
-        "me": "Kandidat",
-        "them": "Interviewer"
-      },
-      "hiring": {
-        "me": "Interviewer",
-        "them": "Kandidat"
-      },
-      "coaching": {
-        "me": "Coach",
-        "them": "Klient"
-      },
-      "sales": {
-        "me": "Sælger",
-        "them": "Køber"
-      },
-      "support": {
-        "me": "Support- eller kundeansvarlig",
-        "them": "Kunde"
-      },
-      "negotiation": {
-        "me": "Din side",
-        "them": "Den anden side"
-      },
-      "qa": {
-        "me": "Oplægsholder",
-        "them": "Dem, der spørger"
-      },
-      "language": {
-        "me": "Dig",
-        "them": "Den side, der taler et andet sprog"
       }
     },
-    "Past": "Tidligere sessioner",
-    "NoPast": "Ingen sessioner endnu. Hver session gemmes her, når den slutter.",
     "PastFailed": "Dine tidligere sessioner kunne ikke læses.",
     "OpenSession": "Åbn",
     "SharedBadge": "Delt med SeaMeet",
@@ -6373,7 +6342,7 @@
     "Better": "Hvad kunne være bedre?",
     "BetterHint": "For eksempel: et kort, der kom for sent, var forkert eller hjalp meget.",
     "Share": "Del denne session med SeaMeet",
-    "ShareHint": "For at forbedre Sonar får vi det, begge sider sagde, dine noter og kortene. Ingen lyd. Del den kun, hvis de andre er med på det. Vi sletter den efter 180 dage, og du kan trække den tilbage før.",
+    "ShareHint": "For at forbedre Sonar får vi det, begge sider sagde, dine noter, din egen type møde, hvis du brugte en, navnene på dine filer og kortene, som kan citere fra dine filer. Ingen lyd og ikke selve filerne. Del den kun, hvis de andre er med på det. Vi sletter den efter 180 dage, og du kan trække den tilbage før.",
     "Send": "Send feedback",
     "Sending": "Sender…",
     "Sent": "Tak. Din feedback er sendt.",
@@ -6381,7 +6350,7 @@
     "SendFailed": "Kunne ikke sende. Prøv igen.",
     "TakeBack": "Træk det tilbage, jeg har sendt",
     "LiveNoteRecording": "Kort vises på skærmen, når Sonar kan hjælpe.",
-    "CloudNoteRecording": "Mens Sonar kører, bliver lyden fra mødet omsat til tekst i skyen, og en AI-model læser teksten og dine noter.",
+    "CloudNoteRecording": "Mens Sonar kører, bliver lyden fra mødet omsat til tekst i skyen, og en AI-model læser teksten, dine noter og dine filer.",
     "TurnOn": "Slå Sonar til",
     "TurnOff": "Slå Sonar fra",
     "Stopped": "Sonar er stoppet. Der optages stadig.",
@@ -6397,6 +6366,205 @@
       "HoursOverWhy": "Sonar bliver hos dig i dette opkald i op til 1 time mere. Nye timer den {{date}}.",
       "Move": "Flyt Sonar",
       "DragTip": "Træk mig hvorhen du vil"
+    },
+    "Tab": {
+      "Worked": "Gik godt",
+      "Better": "Sig det bedre",
+      "Open": "Stadig åbent",
+      "Listen": "Lyt · {{time}}",
+      "ListenOff": "Du kan lytte igen, når der ikke optages, og Sonar er slået fra.",
+      "Try": "Prøv:",
+      "Reading": "Læser samtalen",
+      "Nothing": "Sonar havde intet at tilføje i dette opkald.",
+      "Hiring": "Sonar citerer, hvad kandidaten sagde. Den giver aldrig point eller rangordner.",
+      "OnlyYou": "Kun du ser dette. Det deles ikke, når du deler optagelsen.",
+      "Shown": "Det viste Sonar",
+      "ShownAt": "Vist ved {{time}}",
+      "Make": "Skriv en gennemgang",
+      "MakeHint": "Sonar læser transskriptionen, dine noter og dine filer og skriver, hvad der gik godt, hvad du kan sige bedre, og hvad der stadig er åbent.",
+      "No": {
+        "private": "Ingen gennemgang, fordi denne optagelse bliver på din computer.",
+        "no_transcript": "Ingen gennemgang endnu: Denne optagelse har ingen transskription.",
+        "not_available": "Ingen gennemgang, fordi Sonar ikke er åben for denne konto.",
+        "no_plan": "Gennemgange er en del af Sync Pro."
+      },
+      "Failed": {
+        "failed": "Gennemgangen kunne ikke laves.",
+        "offline": "Gennemgangen kunne ikke laves, fordi der ikke er internetforbindelse.",
+        "too_many": "Du har brugt alle dagens gennemgange. Der kommer nye kl. {{time}}.",
+        "unauthorized": "Gennemgangen kunne ikke laves, fordi dit login ikke blev godkendt. Log ind på SeaMeet igen."
+      },
+      "WhoSpoke": "Hvem talte",
+      "Longest": "Dit længste svar: {{time}}",
+      "ImproveOff": "Slå det til for at vise os, hvilke kort der var gode eller dårlige.",
+      "NothingFound": "Gennemgangen fandt intet at påpege."
+    },
+    "Try": {
+      "Open": "Prøv det selv",
+      "Title": "Bliv fortrolig med Sonar",
+      "When": "Gør det én gang før et vigtigt opkald.",
+      "Start": "Start med Sonar",
+      "Every": "Brug Sonar i alle opkald",
+      "EveryDone": "Sonar er slået til for dine næste optagelser. Du kan ændre det, hver gang du optager.",
+      "Video": {
+        "Title": "Alene med en video",
+        "Time": "5 minutter",
+        "1": "Find en video med spørgsmål til jobsamtaler på din computer",
+        "2": "Tryk på knappen nedenfor. SeaMeet begynder at optage med Sonar slået til",
+        "3": "Afspil videoen, sæt den på pause efter hvert spørgsmål, og svar højt",
+        "Note": "Sonar bør høre videoen som den anden person. Mens den spiller, viser Sonar-siden, om lyden kommer igennem."
+      },
+      "Friend": {
+        "Title": "Med en ven",
+        "Time": "10 minutter",
+        "1": "Send de fem spørgsmål nedenfor til en ven",
+        "2": "Start et almindeligt videoopkald med vedkommende, og tryk så på knappen nedenfor",
+        "3": "Se på kortene, mens du svarer",
+        "Note": "Alene med en telefon? Læg den i et andet rum, ellers hører Sonar dig måske to gange."
+      },
+      "Call": {
+        "Title": "I dit næste opkald",
+        "Time": "Ingen ekstra tid",
+        "1": "Vælg et opkald, der ikke er vigtigt",
+        "2": "Slå Sonar til, når SeaMeet spørger, om der skal optages",
+        "3": "Se på fanen Sonar i optagelsen bagefter",
+        "Note": "Intet at forberede."
+      },
+      "Questions": "Fem spørgsmål at sende til en ven",
+      "Question": {
+        "1": "Fortæl mig om dig selv.",
+        "2": "Fortæl om en gang, hvor du var uenig med din leder.",
+        "3": "Hvilket tal er du mest stolt af?",
+        "4": "Hvorfor vil du forlade dit job?",
+        "5": "Hvad vil du gerne spørge mig om?"
+      }
+    },
+    "Prepare": {
+      "Title": "Hvad er din næste samtale?",
+      "Optional": "Valgfrit. Sonar virker også uden.",
+      "TimeLeft": "{{time}} tilbage i denne måned.",
+      "Talk": "Tal til Sonar",
+      "Tell": "Fortæl Sonar om det med dine egne ord",
+      "TellHint": "Hvem du skal møde, hvad du vil, hvad der bekymrer dig, og hvilke fakta du har brug for. Tal i et minut eller fem. Ingen formularer.",
+      "TellShort": "Fortæl Sonar om det",
+      "TellFor": "Fortæl Sonar om det. Pauser er helt fint: Sonar skriver alt ned.",
+      "Type": "Skriv i stedet",
+      "AddFile": "Tilføj en fil",
+      "NextMeeting": "Næste i din kalender",
+      "ForMeeting": "Til dette møde",
+      "NoTitle": "Møde uden titel",
+      "LastRecorded": "Du optog det sidst den {{date}}",
+      "UsedFrom": "Sonar bruger dine noter fra 30 minutter før mødet, til det slutter.",
+      "OrKind": "Eller start med en type møde",
+      "Own": "Din egen",
+      "KindNow": "{{kind}}, til din næste optagelse med Sonar",
+      "Change": "Skift",
+      "Clear": "Ryd",
+      "ClearSure": "Ryd for altid",
+      "Privacy": "Det, du siger, bliver omsat til tekst i skyen. Når du er færdig, læser en AI-model teksten og markerer, hvad der skal holdes øje med.",
+      "Record": "Optag med Sonar",
+      "WhichKind": "Hvilken type møde er det?",
+      "WhichKindHint": "Det bestemmer, hvilke kort du får. Ikke sikker? \"{{any}}\" passer næsten altid.",
+      "Done": "Færdig",
+      "Does": {
+        "any": "Sonar minder dig om fakta, tal og løfter og hjælper dig med spørgsmål, du ikke havde ventet.",
+        "interview": "Du er kandidaten. Sonar finder det rette eksempel, dine tal og gode spørgsmål, du kan stille. Bagefter viser den, hvilke svar der kan blive bedre.",
+        "hiring": "Du holder samtalen. Sonar foreslår et opfølgende spørgsmål, når et svar er vagt, og viser, hvad du ikke har spurgt om endnu.",
+        "coaching": "Du er coachen. Sonar foreslår spørgsmål, du kan stille, aldrig råd til din klient, og peger på emner, der vender tilbage.",
+        "sales": "Du sælger. Sonar finder dine fakta og priser og hjælper dig med at svare på tvivl.",
+        "support": "Du hjælper kunden. Sonar finder det næste skridt i dine noter og minder dig om, hvad du ikke må love.",
+        "negotiation": "Du vil have en aftale. Sonar holder styr på, hvad hver side har givet, og advarer dig, før du giver for meget.",
+        "qa": "Du svarer. Sonar giver dig korte svar på spørgsmålene med fakta fra dine noter.",
+        "language": "Samtalen er ikke på dit modersmål. Sonar forklarer, hvad de mener, og giver dig en sætning at sige."
+      },
+      "NoneFit": "Passer ingen af dem?",
+      "NoneFitHint": "Beskriv din egen type én gang, og brug den igen.",
+      "MakeOwn": "Lav din egen",
+      "ChangeOwn": "Rediger eller slet",
+      "NotesFull": "Dine noter er fulde.",
+      "CharsLeft": "Tegn, der ikke kom med: {{n}}.",
+      "CharsUsed": "Tegn, der bruges: {{n}}.",
+      "Reading": "Læser {{name}}…",
+      "StopReading": "Stop læsning af {{name}}",
+      "NotReady": "\"{{name}}\" var ikke klar og bruges ikke.",
+      "MicOff": "Mikrofon slukket",
+      "Pauses": "Pauser er helt fint. Sonar skriver alt ned.",
+      "GoAhead": "Bare tal, Sonar lytter.",
+      "Heard": "Det, du sagde",
+      "Finishing": "Skriver de sidste ord ned…",
+      "Mention": "Du kan også nævne",
+      "Mention1": "Hvad de sagde sidst",
+      "Mention2": "Tal, der skal være rigtige",
+      "Mention3": "Hvad Sonar skal afholde dig fra at sige",
+      "Ready": "Dine noter er klar",
+      "Used": "Brugt i din seneste samtale",
+      "LeftOut": "Bruges ikke til næste optagelse",
+      "UseNext": "Brug til den næste",
+      "UseNow": "Brug til næste optagelse i stedet",
+      "ForNext": "Til din næste optagelse med Sonar",
+      "Knows": "Det ved Sonar",
+      "SayMore": "Sig mere",
+      "Edit": "Rediger",
+      "Reads": "Sonar læser det hele under samtalen.",
+      "ReadsMarked": "Sonar læser det hele under samtalen. Den holder især øje med de markerede dele.",
+      "Remove": "Fjern {{name}}",
+      "WorkedOut": "Udledt af det, du sagde.",
+      "YourMic": "Din mikrofon",
+      "AudioRecording": "Lydoptagelse",
+      "LanguageAuto": "{{language}}, automatisk",
+      "TypeHint": "Hvem du skal møde, hvad du vil, hvad der bekymrer dig, og hvilke fakta du har brug for.",
+      "Examples": "Eksempler",
+      "TypePrivacy": "Når du er færdig, læser en AI-model teksten og markerer, hvad der skal holdes øje med.",
+      "NextCall": "Forbered næste samtale",
+      "File": {
+        "type": "Sonar kan læse PDF-, Word- (.docx) og tekstfiler. \"{{name}}\" er ingen af dem.",
+        "empty": "Der er ingen tekst i \"{{name}}\". En scannet side er kun et billede.",
+        "too_big": "\"{{name}}\" er for stor. Grænsen er 10 MB.",
+        "locked": "\"{{name}}\" har en adgangskode. Gem den uden, og tilføj den igen.",
+        "failed": "\"{{name}}\" kunne ikke læses. Tilføj den igen.",
+        "full": "Der er ikke plads til flere filer. Fjern en først.",
+        "cut": "\"{{name}}\" er lang: Sonar bruger kun begyndelsen."
+      },
+      "Why": {
+        "time": "De fem minutter er gået. Alt, hvad du sagde, står i dine noter.",
+        "full": "Dine noter er fulde. Alt indtil nu er gemt.",
+        "no_connection": "Forbindelsen blev afbrudt. Dine sidste ord mangler måske.",
+        "recording": "En optagelse startede, så Sonar holdt op med at lytte til dig. Dine noter er gemt.",
+        "session": "Sonar hjælper i en samtale lige nu. Du kan stadig skrive.",
+        "busy": "Mikrofonen er optaget af din optagelse. Du kan stadig skrive."
+      }
+    },
+    "OpenRecording": "Åbn optagelsen",
+    "ReuseSure": "Erstat det, du har forberedt",
+    "Reused": "Noterne er klar til din næste samtale.",
+    "Own": {
+      "Title": "Din egen type møde",
+      "Sub": "Gemte typer vises ved siden af de færdige.",
+      "Save": "Gem og brug",
+      "Name": "Navn",
+      "Goal": "Hvad vil du have ud af det?",
+      "SayIt": "Sig det",
+      "Done": "Færdig",
+      "SayNote": "Det, du siger, bliver til tekst i skyen.",
+      "Stopped": "Sonar holdt op med at lytte. Det, du har sagt indtil nu, er gemt.",
+      "Help": "Hvordan skal Sonar hjælpe?",
+      "Optional": "Valgfrit",
+      "InCall": "Det ser du under opkaldet",
+      "After": "Og bagefter",
+      "Example": "Eksempel",
+      "ExName": "Bede om lønforhøjelse",
+      "ExGoal": "Begynd med mine resultater, sig så tallet, og ti stille. Gå derfra med en dato for svaret. Vær venlig, hvis svaret er nej.",
+      "ExHelp": "Mind mig om at holde pause efter tallet. Giv mig mine resultater, når de tvivler på dem.",
+      "ExSrc": "Dit mål",
+      "ExCard": "Sig tallet, og stop så",
+      "Full": "Du har 20 egne typer, og det er det højeste antal. Slet en for at få plads.",
+      "Failed": "Det lykkedes ikke, og intet blev ændret.",
+      "Delete": "Slet denne type",
+      "Check": {
+        "Results": "Begyndte du med resultater?",
+        "Number": "Stoppede du efter tallet?",
+        "Date": "Er der en dato?"
+      }
     }
   }
 }

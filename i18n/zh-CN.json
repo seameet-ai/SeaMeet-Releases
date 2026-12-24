@@ -6123,31 +6123,24 @@
     "Meeting": "会议类型",
     "YouSpeak": "你说的语言",
     "TheySpeak": "对方说的语言",
-    "Samples": "示例",
     "UseHeadphones": "建议使用耳机。使用扬声器外放时，麦克风也会收到对方的声音，因此对方说话时 Sonar 会将麦克风静音。",
     "MacShare": "如果你共享整个屏幕，其他人可能会看到卡片。请改为共享单个窗口。",
     "CaptureShown": "现在截图、录屏和共享屏幕时，都能看到 Sonar。",
-    "CloudNote": "Sonar 运行时，会议声音会在云端转成文字，再由 AI 模型阅读这些文字和你的笔记。Sonar 不会录音。",
-    "Start": "启动 Sonar",
     "Starting": "正在启动…",
-    "Left": "本月还剩 {{hours}} 小时。测试版开放至 {{date}}。",
     "Listening": "正在聆听 · {{time}}",
-    "LiveNote": "Sonar 能帮上忙时，卡片会出现在屏幕上。Sonar 不会录音；如果需要录音，请照常在 SeaMeet 中开始录制。",
     "MinutesLeft_one": "本月还剩 {{count}} 分钟",
     "MinutesLeft_other": "本月还剩 {{count}} 分钟",
     "Keys": "快捷键",
     "KeyTaken": "{{keys}} 已被其他应用占用，在这里无法使用。",
     "HelpNow": "现在帮我",
-    "End": "结束会话",
     "DidItHelp": "Sonar 有帮助吗？",
     "CardCount_one": "{{count}} 张卡片",
     "CardCount_other": "{{count}} 张卡片",
     "NoCards": "这次没有卡片。",
     "YouAsked": "你请求了帮助",
     "OnScreen": "当前显示中",
-    "Saved": "这次通话仅保存在这台电脑上。",
+    "Saved": "这次通话已保存在这台电脑上。录制内容在 SeaMeet Cloud 时，回顾、卡片和你的笔记也会存在那里，只有你能看到。",
     "NotSaved": "无法将这次通话保存到这台电脑上。",
-    "NewSession": "新会话",
     "Thinking": "请稍候…",
     "Reply": "可以说",
     "Quoted": "“{{text}}”",
@@ -6158,6 +6151,7 @@
     "HoldKeys": "按住 {{keys}} +",
     "BarHelp": "帮我",
     "BarHide": "隐藏",
+    "BarShow": "显示",
     "Kind": {
       "say": "回答",
       "explain": "解释",
@@ -6179,11 +6173,12 @@
       },
       "Kind": "常用的会议类型",
       "KindHint": "通话中可以更改。",
+      "Review": "通话结束后，Sonar 会根据转录文本、你的笔记和文件，使用 DeepSeek 或 OpenAI 写一份回顾。私密 AI 的录制内容绝不会这样处理；“任何会议”只有在你要求时才会写。",
       "Language": "语言",
       "LanguageHint": "自动：使用实时转写的语言，没有时使用应用的语言。",
       "Automatic": "自动",
       "Hide": "在屏幕共享中隐藏",
-      "HideHint": "Sonar 会请求电脑在屏幕共享时不显示它。适用于大多数会议应用，请先试一次。",
+      "HideHint": "Sonar 会请求电脑在屏幕共享时不显示它；Sonar 开启期间，SeaMeet 的所有窗口也不显示。适用于大多数会议应用，请先试一次。",
       "HideLinux": "Linux 上无法使用：共享屏幕时，其他人会看到 Sonar。",
       "Position": "卡片位置",
       "PositionHint": "通话时可以拖动卡片。",
@@ -6200,7 +6195,8 @@
       "TellHint": "许多地方规定，录制通话前必须征得所有人同意。",
       "Sentence": "我在这次通话中使用 AI Agent 来做笔记并协助我，这样可以吗？",
       "MarkNote": "评价一张卡片，我们就会收到它和前后几句话，不含声音。",
-      "AnswerNote": "我们会收到这个回答，不会附带任何通话内容。"
+      "AnswerNote": "我们会收到这个回答，不会附带任何通话内容。",
+      "Past": "没有录制内容的通话"
     },
     "Side": {
       "me": "你",
@@ -6217,6 +6213,8 @@
     "Key": {
       "Help": "立即请 Sonar 帮忙",
       "Hide": "隐藏卡片",
+      "Show": "显示卡片",
+      "HideShow": "隐藏或显示卡片",
       "Steps": "上一步或下一步",
       "Cards": "上一张或下一张卡片"
     },
@@ -6234,7 +6232,8 @@
       "late": "卡片延迟了",
       "no_answer": "这次没有答案",
       "from_now": "Sonar 已打开，从现在开始",
-      "on": "Sonar 已打开"
+      "on": "Sonar 已打开",
+      "on_notes": "Sonar 已打开，会使用你的笔记"
     },
     "Why": {
       "cant_hear_them": "请确认通话声音是从这台电脑播放的。",
@@ -6261,7 +6260,6 @@
       "sound_failed": "出了点问题。请重试。"
     },
     "PageTitle": "SeaMeet Sonar（测试版）",
-    "PageDescription": "通话时，在画面上显示简短实用的提示卡。",
     "PillOn": "Sonar 使用中 · {{time}}",
     "PillOpen": "打开 Sonar",
     "Row": {
@@ -6285,7 +6283,18 @@
         "support": "客户支持",
         "negotiation": "谈判",
         "qa": "问答",
-        "language": "其他语言"
+        "language": "其他语言",
+        "own": "自定义类型"
+      },
+      "Notes": {
+        "Use": "使用你的笔记：{{title}}",
+        "UsePlain": "使用你的笔记",
+        "LeftOut": "这次不用你的笔记",
+        "Later": "你的笔记是给{{title}}的，{{time}}",
+        "LaterPlain": "你的笔记是给 {{time}} 的会议",
+        "LeaveOut": "不使用",
+        "UseThem": "使用",
+        "UseNow": "现在使用"
       }
     },
     "Who": {
@@ -6299,62 +6308,22 @@
       "support": "你协助客户",
       "negotiation": "你想达成协议",
       "qa": "你来回答",
-      "language": "不是你的母语"
+      "language": "不是你的母语",
+      "own": "你的"
     },
     "About": {
       "me": "关于你",
       "them": "关于对方"
     },
-    "AboutHint": {
-      "me": "你的背景、目标，以及可能用到的事实和数字。",
-      "them": "对方是谁、想要什么、上次说了什么。"
-    },
     "Style": "Sonar 要怎么帮你",
-    "StyleHint": "例如：回答简短、不要主动给折扣。",
-    "NotesNote": "Sonar 会把笔记和这次通话一起保存在这台电脑上。Sonar 运行时，AI 模型会阅读这些笔记。",
-    "UndoSample": "撤销",
+    "NotesNote": "Sonar 会把笔记和这次通话一起保存在这台电脑上。录制内容在 SeaMeet Cloud 时，笔记也会存在那里，只有你能看到。文件只保存在这台电脑上，但卡片和回顾可能会引用其中的内容。Sonar 运行时，以及通话结束后写回顾时，AI 模型会阅读你的笔记和文件。",
     "NoCardsYet": "还没有提示卡。对方说到你可能需要帮忙的内容时，就会出现第一张。",
     "KeepsRunning": "切换到其他页面或关闭这个窗口，Sonar 仍会继续运行，直到你将它关闭。",
     "Role": {
       "any": {
-        "me": "你",
         "them": "其他人"
-      },
-      "interview": {
-        "me": "求职者",
-        "them": "面试官"
-      },
-      "hiring": {
-        "me": "面试官",
-        "them": "求职者"
-      },
-      "coaching": {
-        "me": "教练",
-        "them": "客户"
-      },
-      "sales": {
-        "me": "卖方",
-        "them": "买方"
-      },
-      "support": {
-        "me": "客服或客户成功经理",
-        "them": "客户"
-      },
-      "negotiation": {
-        "me": "你这一方",
-        "them": "对方"
-      },
-      "qa": {
-        "me": "讲者",
-        "them": "提问的人"
-      },
-      "language": {
-        "me": "你",
-        "them": "说另一种语言的一方"
       }
     },
-    "Past": "过去的通话",
-    "NoPast": "还没有记录。每次通话结束后都会保存在这里。",
     "PastFailed": "无法读取以前的记录。",
     "OpenSession": "打开",
     "SharedBadge": "已分享给 SeaMeet",
@@ -6373,7 +6342,7 @@
     "Better": "哪里可以更好？",
     "BetterHint": "例如：某张卡片太慢、有错，或帮了大忙。",
     "Share": "将这次通话分享给 SeaMeet",
-    "ShareHint": "为了改进 Sonar，我们会收到双方说的话、你的笔记和卡片，不含声音。请在对方不介意时才分享。我们会在 180 天后删除，在那之前你也可以随时收回。",
+    "ShareHint": "为了改进 Sonar，我们会收到双方说的话、你的笔记、你自己的会议类型（如果用了）、文件的名称和卡片，卡片可能会引用文件的内容。不含声音，也不含文件本身。请在对方不介意时才分享。我们会在 180 天后删除，在那之前你也可以随时收回。",
     "Send": "发送反馈",
     "Sending": "发送中…",
     "Sent": "谢谢，已收到你的反馈。",
@@ -6381,7 +6350,7 @@
     "SendFailed": "无法发送，请重试。",
     "TakeBack": "收回我发送的内容",
     "LiveNoteRecording": "Sonar 能帮上忙时，卡片会出现在屏幕上。",
-    "CloudNoteRecording": "Sonar 运行时，会议声音会在云端转成文字，再由 AI 模型阅读这些文字和你的笔记。",
+    "CloudNoteRecording": "Sonar 运行时，会议声音会在云端转成文字，再由 AI 模型阅读这些文字、你的笔记和文件。",
     "TurnOn": "打开 Sonar",
     "TurnOff": "关闭 Sonar",
     "Stopped": "Sonar 已停止，录制仍在继续。",
@@ -6397,6 +6366,205 @@
       "HoursOverWhy": "Sonar 会继续陪你进行这次通话，最多再 1 小时。{{date}}会有新的时长。",
       "Move": "移动 Sonar",
       "DragTip": "可以拖到任何位置"
+    },
+    "Tab": {
+      "Worked": "说得好",
+      "Better": "可以说得更好",
+      "Open": "还没有结果",
+      "Listen": "听 · {{time}}",
+      "ListenOff": "没有在录制且 Sonar 关闭时，就可以播放。",
+      "Try": "试试：",
+      "Reading": "正在阅读对话",
+      "Nothing": "这次通话 Sonar 没有要补充的。",
+      "Hiring": "Sonar 只引用候选人说过的话，绝不打分或排名。",
+      "OnlyYou": "只有你能看到这些内容。分享录制内容时不会一起分享。",
+      "Shown": "Sonar 显示过的卡片",
+      "ShownAt": "显示于 {{time}}",
+      "Make": "写一份回顾",
+      "MakeHint": "Sonar 会阅读转录文本、你的笔记和文件，然后写出哪些说得好、哪些可以说得更好，以及哪些还没有结果。",
+      "No": {
+        "private": "没有回顾，因为这份录制内容只留在你的电脑上。",
+        "no_transcript": "还没有回顾：这份录制内容没有转录文本。",
+        "not_available": "没有回顾，因为 Sonar 尚未对此账号开放。",
+        "no_plan": "回顾是 Sync Pro 的功能。"
+      },
+      "Failed": {
+        "failed": "无法写出回顾。",
+        "offline": "没有网络连接，无法写出回顾。",
+        "too_many": "今天的回顾次数已用完，{{time}} 起可以再次使用。",
+        "unauthorized": "你的登录未被接受，无法写出回顾。请重新登录 SeaMeet。"
+      },
+      "WhoSpoke": "谁说了话",
+      "Longest": "你最长的一次回答：{{time}}",
+      "ImproveOff": "打开后，你可以告诉我们哪些卡片好、哪些不好。",
+      "NothingFound": "这次回顾没有发现需要指出的地方。"
+    },
+    "Try": {
+      "Open": "自己试一试",
+      "Title": "熟悉 Sonar",
+      "When": "在重要的通话之前，先试一次。",
+      "Start": "用 Sonar 开始",
+      "Every": "每次通话都使用 Sonar",
+      "EveryDone": "接下来的录制都会打开 Sonar。每次录制时都可以更改。",
+      "Video": {
+        "Title": "一个人，用一段视频",
+        "Time": "5 分钟",
+        "1": "在电脑上找一段面试问题的视频",
+        "2": "按下面的按钮。SeaMeet 开始录音，并打开 Sonar",
+        "3": "播放视频，每听完一个问题就暂停，大声说出你的回答",
+        "Note": "Sonar 应该会把视频当作对方的声音。播放时，可以在 Sonar 页面上看到声音是否传进来。"
+      },
+      "Friend": {
+        "Title": "和朋友一起",
+        "Time": "10 分钟",
+        "1": "把下面的五个问题发给一位朋友",
+        "2": "和对方开始一次普通的视频通话，再按下面的按钮",
+        "3": "回答时看看卡片",
+        "Note": "一个人用手机试？请把手机放在另一个房间，否则 Sonar 可能会把你的话听到两次。"
+      },
+      "Call": {
+        "Title": "在下一次通话中",
+        "Time": "不用额外花时间",
+        "1": "选一次不重要的通话",
+        "2": "SeaMeet 询问是否录制时，打开 Sonar",
+        "3": "结束后，看看录制内容的 Sonar 标签页",
+        "Note": "不用做任何准备。"
+      },
+      "Questions": "发给朋友的五个问题",
+      "Question": {
+        "1": "请介绍一下你自己。",
+        "2": "说说你和上司意见不同的一次经历。",
+        "3": "你最自豪的数字是什么？",
+        "4": "你为什么想离开现在的工作？",
+        "5": "你有什么想问我的？"
+      }
+    },
+    "Prepare": {
+      "Title": "下一场对话是什么？",
+      "Optional": "可以不填，Sonar 一样能用。",
+      "TimeLeft": "本月还剩 {{time}}。",
+      "Talk": "对 Sonar 说话",
+      "Tell": "用自己的话告诉 Sonar",
+      "TellHint": "你要见谁、想要什么、担心什么、需要哪些资料。说一分钟或五分钟都可以，不用填表。",
+      "TellShort": "告诉 Sonar 这件事",
+      "TellFor": "告诉 Sonar 这件事。停下来想一想也没关系，Sonar 会全部写下来。",
+      "Type": "改用打字",
+      "AddFile": "添加文件",
+      "NextMeeting": "日历上的下一场",
+      "ForMeeting": "用于这场会议",
+      "NoTitle": "没有标题的会议",
+      "LastRecorded": "你上次录制是在 {{date}}",
+      "UsedFrom": "从会议开始前 30 分钟到结束，Sonar 会使用你的笔记。",
+      "OrKind": "或从会议类型开始",
+      "Own": "自定义",
+      "KindNow": "{{kind}}，用于下一次使用 Sonar 的录制",
+      "Change": "更改",
+      "Clear": "清除",
+      "ClearSure": "永久清除",
+      "Privacy": "你说的话会在云端转成文字。说完后，AI 模型会阅读这些文字，标出 Sonar 要留意的地方。",
+      "Record": "用 Sonar 录制",
+      "WhichKind": "这是哪一种会议？",
+      "WhichKindHint": "它决定你会收到哪些卡片。不确定的话，“{{any}}”通常都适用。",
+      "Done": "完成",
+      "Does": {
+        "any": "Sonar 会提醒你事实、数字和承诺，也帮你应对没想到的问题。",
+        "interview": "你是求职者。Sonar 会提示合适的经历、你的数字，以及可以反问的好问题。结束后告诉你哪些回答可以更好。",
+        "hiring": "你是面试官。回答太笼统时，Sonar 会建议追问，也会提醒你还没问到什么。",
+        "coaching": "你是教练。Sonar 只建议你可以问的问题，不会替客户出主意，并指出重复出现的主题。",
+        "sales": "你是卖方。Sonar 会提示你的资料和价格，帮你回应对方的疑虑。",
+        "support": "你在帮助客户。Sonar 会从笔记中找出下一步，并提醒你哪些事不能承诺。",
+        "negotiation": "你想谈成交易。Sonar 会记下双方各让了什么，在你让太多之前提醒你。",
+        "qa": "由你回答。Sonar 会根据笔记里的资料，给你简短的答案。",
+        "language": "这场对话用的不是你的母语。Sonar 会解释对方的意思，并给你一句可以说的话。"
+      },
+      "NoneFit": "都不合适吗？",
+      "NoneFitHint": "自己的类型只要描述一次，之后就能重复使用。",
+      "MakeOwn": "创建自己的类型",
+      "ChangeOwn": "更改或删除",
+      "NotesFull": "笔记已满。",
+      "CharsLeft": "未放入的字数：{{n}}。",
+      "CharsUsed": "使用的字数：{{n}}。",
+      "Reading": "正在读取 {{name}}…",
+      "StopReading": "停止读取 {{name}}",
+      "NotReady": "“{{name}}”还没读完，这次不会使用。",
+      "MicOff": "麦克风已关闭",
+      "Pauses": "停下来想一想也没关系，Sonar 会全部写下来。",
+      "GoAhead": "请开始说，Sonar 正在听。",
+      "Heard": "你说的话",
+      "Finishing": "正在写下最后几句…",
+      "Mention": "你也可以提到",
+      "Mention1": "对方上次说了什么",
+      "Mention2": "不能说错的数字",
+      "Mention3": "希望 Sonar 提醒你别说的事",
+      "Ready": "笔记准备好了",
+      "Used": "已在上一场通话中使用",
+      "LeftOut": "下一次录制不会使用",
+      "UseNext": "用于下一次",
+      "UseNow": "改用于下一次录制",
+      "ForNext": "用于下一次使用 Sonar 的录制",
+      "Knows": "Sonar 知道的事",
+      "SayMore": "再说一些",
+      "Edit": "编辑",
+      "Reads": "通话时，Sonar 会参考全部内容。",
+      "ReadsMarked": "通话时，Sonar 会参考全部内容，并特别留意标出的部分。",
+      "Remove": "移除 {{name}}",
+      "WorkedOut": "根据你说的话判断。",
+      "YourMic": "你的麦克风",
+      "AudioRecording": "录音",
+      "LanguageAuto": "{{language}}，自动",
+      "TypeHint": "你要见谁、想要什么、担心什么、需要哪些资料。",
+      "Examples": "示例",
+      "TypePrivacy": "完成后，AI 模型会阅读这些文字，标出 Sonar 要留意的地方。",
+      "NextCall": "准备下一场通话",
+      "File": {
+        "type": "Sonar 可以读取 PDF、Word（.docx）和文本文件，“{{name}}”不是这些格式。",
+        "empty": "“{{name}}”里没有文字。扫描的页面只是图片。",
+        "too_big": "“{{name}}”太大了，上限是 10 MB。",
+        "locked": "“{{name}}”有密码。请另存为没有密码的文件再添加。",
+        "failed": "无法读取“{{name}}”。请重新添加。",
+        "full": "没有空间再添加文件。请先移除一个。",
+        "cut": "“{{name}}”很长，Sonar 只会使用开头的部分。"
+      },
+      "Why": {
+        "time": "五分钟到了。你说的内容都在笔记里。",
+        "full": "笔记已满。到这里为止的内容都已保留。",
+        "no_connection": "连接中断。最后说的几个字可能没有记下。",
+        "recording": "录制已经开始，所以 Sonar 不再听你说话。笔记已保留。",
+        "session": "Sonar 正在一场通话中帮忙。你仍然可以打字。",
+        "busy": "麦克风正用于录制。你仍然可以打字。"
+      }
+    },
+    "OpenRecording": "打开录制内容",
+    "ReuseSure": "替换准备好的内容",
+    "Reused": "这些笔记可以用于下一场通话了。",
+    "Own": {
+      "Title": "你自己的会议类型",
+      "Sub": "保存的类型会和现成的类型排在一起。",
+      "Save": "保存并使用",
+      "Name": "名称",
+      "Goal": "你想从中得到什么？",
+      "SayIt": "用说的",
+      "Done": "完成",
+      "SayNote": "你说的话会在云端转成文字。",
+      "Stopped": "Sonar 已停止聆听，你说过的内容都保留着。",
+      "Help": "Sonar 该怎么帮你？",
+      "Optional": "选填",
+      "InCall": "通话中你会看到",
+      "After": "通话之后",
+      "Example": "示例",
+      "ExName": "谈加薪",
+      "ExGoal": "先讲我的成绩，再说出数字，然后停下来。离开前要到一个答复日期。对方拒绝时也保持友好。",
+      "ExHelp": "说完数字后提醒我停一下。他们怀疑时，把我的成绩给我看。",
+      "ExSrc": "你的目标",
+      "ExCard": "说出数字，然后停下",
+      "Full": "你已有 20 个自定义类型，这是上限。请删除一个腾出位置。",
+      "Failed": "没有成功，内容没有任何更改。",
+      "Delete": "删除此类型",
+      "Check": {
+        "Results": "你有先讲成绩吗？",
+        "Number": "说完数字后你停下了吗？",
+        "Date": "有答复日期吗？"
+      }
     }
   }
 }

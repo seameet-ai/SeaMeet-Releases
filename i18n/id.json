@@ -6123,31 +6123,24 @@
     "Meeting": "Jenis rapat",
     "YouSpeak": "Bahasa Anda",
     "TheySpeak": "Bahasa lawan bicara",
-    "Samples": "Contoh",
     "UseHeadphones": "Sebaiknya pakai headphone. Jika memakai speaker, mikrofon juga menangkap suara lawan bicara, jadi Sonar membisukannya saat mereka berbicara.",
     "MacShare": "Jika Anda membagikan seluruh layar, orang lain mungkin melihat kartunya. Bagikan satu jendela saja.",
     "CaptureShown": "Sonar kini terlihat di tangkapan layar, rekaman, dan layar yang Anda bagikan.",
-    "CloudNote": "Saat Sonar berjalan, suara dari rapat ini diubah menjadi teks di cloud, lalu model AI membaca teks tersebut dan catatan Anda. Sonar tidak merekam.",
-    "Start": "Mulai Sonar",
     "Starting": "Memulai…",
-    "Left": "Sisa {{hours}} jam bulan ini. Beta berlangsung sampai {{date}}.",
     "Listening": "Mendengarkan · {{time}}",
-    "LiveNote": "Kartu muncul di layar saat Sonar bisa membantu. Sonar tidak merekam: jika Anda ingin rekaman, mulai di SeaMeet seperti biasa.",
     "MinutesLeft_one": "Sisa {{count}} menit bulan ini",
     "MinutesLeft_other": "Sisa {{count}} menit bulan ini",
     "Keys": "Pintasan",
     "KeyTaken": "Aplikasi lain memakai {{keys}}, jadi tidak berfungsi di sini.",
     "HelpNow": "Bantu sekarang",
-    "End": "Akhiri sesi",
     "DidItHelp": "Apakah Sonar membantu?",
     "CardCount_one": "{{count}} kartu",
     "CardCount_other": "{{count}} kartu",
     "NoCards": "Tidak ada kartu kali ini.",
     "YouAsked": "Anda meminta bantuan",
     "OnScreen": "Sedang tampil",
-    "Saved": "Sesi ini hanya disimpan di komputer ini.",
+    "Saved": "Sesi ini disimpan di komputer ini. Jika rekamannya ada di SeaMeet Cloud, ulasan, kartu, dan catatan Anda juga ada di sana, hanya untuk Anda.",
     "NotSaved": "Sesi ini tidak dapat disimpan di komputer ini.",
-    "NewSession": "Sesi baru",
     "Thinking": "Sebentar…",
     "Reply": "Ucapkan",
     "Quoted": "“{{text}}”",
@@ -6158,6 +6151,7 @@
     "HoldKeys": "Tahan {{keys}} +",
     "BarHelp": "Bantu",
     "BarHide": "Tutup",
+    "BarShow": "Buka",
     "Kind": {
       "say": "Ucapkan",
       "explain": "Penjelasan",
@@ -6179,11 +6173,12 @@
       },
       "Kind": "Jenis rapat yang biasa",
       "KindHint": "Anda dapat mengubahnya selama panggilan.",
+      "Review": "Setelah panggilan, Sonar menulis ulasan dari transkrip, catatan, dan file Anda, menggunakan DeepSeek atau OpenAI. Tidak pernah untuk rekaman AI Pribadi; untuk \"Rapat apa saja\" hanya jika Anda memintanya.",
       "Language": "Bahasa",
       "LanguageHint": "Otomatis: seperti pada transkripsi langsung Anda, atau bahasa aplikasi.",
       "Automatic": "Otomatis",
       "Hide": "Sembunyikan dari berbagi layar",
-      "HideHint": "Sonar meminta komputer Anda untuk tidak menyertakannya saat berbagi layar. Berfungsi di sebagian besar aplikasi rapat; coba sekali.",
+      "HideHint": "Sonar meminta komputer Anda untuk tidak menyertakannya saat berbagi layar, begitu juga semua jendela SeaMeet selama Sonar aktif. Berfungsi di sebagian besar aplikasi rapat; coba sekali.",
       "HideLinux": "Tidak tersedia di Linux: orang lain melihat Sonar saat Anda membagikan layar.",
       "Position": "Posisi kartu",
       "PositionHint": "Seret kartu selama panggilan.",
@@ -6200,7 +6195,8 @@
       "TellHint": "Di banyak tempat, semua orang harus setuju sebelum panggilan direkam.",
       "Sentence": "Saya memakai agen AI yang mencatat dan membantu saya selama panggilan ini. Apakah Anda setuju?",
       "MarkNote": "Tandai kartu dan kami menerimanya, beserta baris di sekitarnya. Tanpa audio.",
-      "AnswerNote": "Kami menerima jawaban ini. Tidak ada isi panggilan yang ikut terkirim."
+      "AnswerNote": "Kami menerima jawaban ini. Tidak ada isi panggilan yang ikut terkirim.",
+      "Past": "Sesi tanpa rekaman"
     },
     "Side": {
       "me": "Anda",
@@ -6217,6 +6213,8 @@
     "Key": {
       "Help": "Minta bantuan sekarang",
       "Hide": "Sembunyikan kartu",
+      "Show": "Tampilkan kartu",
+      "HideShow": "Sembunyikan atau tampilkan kartu",
       "Steps": "Langkah sebelumnya atau berikutnya",
       "Cards": "Kartu sebelumnya atau berikutnya"
     },
@@ -6234,7 +6232,8 @@
       "late": "Kartu tertunda",
       "no_answer": "Tidak ada jawaban kali ini",
       "from_now": "Sonar aktif, mulai sekarang",
-      "on": "Sonar aktif"
+      "on": "Sonar aktif",
+      "on_notes": "Sonar aktif, dengan catatan Anda"
     },
     "Why": {
       "cant_hear_them": "Pastikan suara panggilan diputar lewat komputer ini.",
@@ -6261,7 +6260,6 @@
       "sound_failed": "Terjadi kesalahan. Silakan coba lagi."
     },
     "PageTitle": "SeaMeet Sonar (beta)",
-    "PageDescription": "Kartu singkat dan berguna di atas panggilan saat Anda berbicara.",
     "PillOn": "Sonar aktif · {{time}}",
     "PillOpen": "Buka Sonar",
     "Row": {
@@ -6285,7 +6283,18 @@
         "support": "Dukungan pelanggan",
         "negotiation": "Negosiasi",
         "qa": "Tanya jawab",
-        "language": "Bahasa lain"
+        "language": "Bahasa lain",
+        "own": "Jenis Anda sendiri"
+      },
+      "Notes": {
+        "Use": "Dengan catatan Anda: {{title}}",
+        "UsePlain": "Dengan catatan Anda",
+        "LeftOut": "Catatan Anda tidak dipakai",
+        "Later": "Catatan Anda untuk {{title}}, {{time}}",
+        "LaterPlain": "Catatan Anda untuk {{time}}",
+        "LeaveOut": "Jangan pakai",
+        "UseThem": "Pakai",
+        "UseNow": "Pakai sekarang"
       }
     },
     "Who": {
@@ -6299,62 +6308,22 @@
       "support": "Anda membantu pelanggan",
       "negotiation": "Anda ingin mencapai kesepakatan",
       "qa": "Anda yang menjawab",
-      "language": "Bukan bahasa pertama Anda"
+      "language": "Bukan bahasa pertama Anda",
+      "own": "Milik Anda"
     },
     "About": {
       "me": "Tentang Anda",
       "them": "Tentang mereka"
     },
-    "AboutHint": {
-      "me": "Latar belakang, tujuan, fakta dan angka yang mungkin Anda perlukan.",
-      "them": "Siapa mereka, apa yang mereka mau, apa yang mereka katakan terakhir kali."
-    },
     "Style": "Cara Sonar membantu",
-    "StyleHint": "Misalnya: jawaban singkat, jangan menawarkan diskon.",
-    "NotesNote": "Sonar menyimpan catatan Anda bersama sesi di komputer ini. Model AI membacanya saat Sonar berjalan.",
-    "UndoSample": "Urungkan",
+    "NotesNote": "Sonar menyimpan catatan Anda bersama sesi di komputer ini dan, jika rekamannya ada di SeaMeet Cloud, di sana juga, hanya untuk Anda. File hanya disimpan di komputer ini, tetapi kartu dan ulasan dapat mengutip isinya. Model AI membaca catatan dan file Anda saat Sonar berjalan, dan sekali lagi untuk ulasan setelah panggilan.",
     "NoCardsYet": "Belum ada kartu. Kartu pertama muncul saat mereka mengatakan sesuatu yang mungkin perlu bantuan.",
     "KeepsRunning": "Sonar tetap berjalan saat Anda membuka halaman lain atau menutup jendela ini. Sonar berhenti saat Anda menonaktifkannya.",
     "Role": {
       "any": {
-        "me": "Anda",
         "them": "Peserta lain"
-      },
-      "interview": {
-        "me": "Kandidat",
-        "them": "Pewawancara"
-      },
-      "hiring": {
-        "me": "Pewawancara",
-        "them": "Kandidat"
-      },
-      "coaching": {
-        "me": "Coach",
-        "them": "Klien"
-      },
-      "sales": {
-        "me": "Penjual",
-        "them": "Pembeli"
-      },
-      "support": {
-        "me": "Manajer dukungan atau kesuksesan pelanggan",
-        "them": "Pelanggan"
-      },
-      "negotiation": {
-        "me": "Pihak Anda",
-        "them": "Pihak lain"
-      },
-      "qa": {
-        "me": "Pembicara",
-        "them": "Penanya"
-      },
-      "language": {
-        "me": "Anda",
-        "them": "Pihak yang memakai bahasa lain"
       }
     },
-    "Past": "Sesi sebelumnya",
-    "NoPast": "Belum ada sesi. Setiap sesi disimpan di sini setelah selesai.",
     "PastFailed": "Sesi Anda sebelumnya tidak dapat dibaca.",
     "OpenSession": "Buka",
     "SharedBadge": "Dibagikan ke SeaMeet",
@@ -6373,7 +6342,7 @@
     "Better": "Apa yang perlu diperbaiki?",
     "BetterHint": "Misalnya: kartu yang terlambat, salah, atau sangat membantu.",
     "Share": "Bagikan sesi ini ke SeaMeet",
-    "ShareHint": "Untuk memperbaiki Sonar, kami menerima ucapan kedua pihak, catatan Anda, dan kartu. Tanpa audio. Bagikan hanya jika orang lain tidak keberatan. Kami menghapusnya setelah 180 hari, dan Anda dapat menariknya sebelum itu.",
+    "ShareHint": "Untuk memperbaiki Sonar, kami menerima ucapan kedua pihak, catatan Anda, jenis rapat Anda sendiri jika Anda memakainya, nama file Anda, dan kartu, yang dapat mengutip isi file Anda. Tanpa audio dan tanpa file itu sendiri. Bagikan hanya jika orang lain tidak keberatan. Kami menghapusnya setelah 180 hari, dan Anda dapat menariknya sebelum itu.",
     "Send": "Kirim masukan",
     "Sending": "Mengirim…",
     "Sent": "Terima kasih. Masukan Anda sudah dikirim.",
@@ -6381,7 +6350,7 @@
     "SendFailed": "Tidak dapat dikirim. Coba lagi.",
     "TakeBack": "Tarik kembali yang saya kirim",
     "LiveNoteRecording": "Kartu muncul di layar saat Sonar bisa membantu.",
-    "CloudNoteRecording": "Saat Sonar berjalan, suara dari rapat ini diubah menjadi teks di cloud, lalu model AI membaca teks tersebut dan catatan Anda.",
+    "CloudNoteRecording": "Saat Sonar berjalan, suara dari rapat ini diubah menjadi teks di cloud, lalu model AI membaca teks tersebut, catatan, dan file Anda.",
     "TurnOn": "Aktifkan Sonar",
     "TurnOff": "Nonaktifkan Sonar",
     "Stopped": "Sonar berhenti. Perekaman tetap berjalan.",
@@ -6397,6 +6366,205 @@
       "HoursOverWhy": "Sonar tetap menemani Anda dalam panggilan ini, hingga 1 jam lagi. Jam baru pada {{date}}.",
       "Move": "Pindahkan Sonar",
       "DragTip": "Seret saya ke mana saja"
+    },
+    "Tab": {
+      "Worked": "Berhasil",
+      "Better": "Katakan lebih baik",
+      "Open": "Masih terbuka",
+      "Listen": "Dengarkan · {{time}}",
+      "ListenOff": "Anda bisa mendengarkan lagi saat tidak ada rekaman yang berjalan dan Sonar mati.",
+      "Try": "Coba:",
+      "Reading": "Membaca percakapan",
+      "Nothing": "Tidak ada yang perlu ditambahkan Sonar dalam panggilan ini.",
+      "Hiring": "Sonar mengutip ucapan kandidat. Sonar tidak pernah memberi nilai atau peringkat.",
+      "OnlyYou": "Hanya Anda yang melihat ini. Membagikan rekaman tidak ikut membagikannya.",
+      "Shown": "Yang ditampilkan Sonar",
+      "ShownAt": "Ditampilkan di {{time}}",
+      "Make": "Tulis ulasan",
+      "MakeHint": "Sonar membaca transkrip, catatan, dan file Anda, lalu menulis apa yang berhasil, apa yang bisa dikatakan lebih baik, dan apa yang masih terbuka.",
+      "No": {
+        "private": "Tidak ada ulasan, karena rekaman ini tetap di komputer Anda.",
+        "no_transcript": "Belum ada ulasan: rekaman ini tidak punya transkrip.",
+        "not_available": "Tidak ada ulasan, karena Sonar tidak tersedia untuk akun ini.",
+        "no_plan": "Ulasan adalah bagian dari Sync Pro."
+      },
+      "Failed": {
+        "failed": "Ulasan tidak dapat dibuat.",
+        "offline": "Ulasan tidak dapat dibuat karena tidak ada koneksi internet.",
+        "too_many": "Semua ulasan untuk hari ini sudah terpakai. Yang baru tersedia pukul {{time}}.",
+        "unauthorized": "Ulasan tidak dapat dibuat karena login Anda tidak diterima. Masuk lagi ke SeaMeet."
+      },
+      "WhoSpoke": "Siapa yang berbicara",
+      "Longest": "Jawaban terpanjang Anda: {{time}}",
+      "ImproveOff": "Aktifkan untuk menunjukkan kepada kami kartu mana yang bagus atau buruk.",
+      "NothingFound": "Ulasan tidak menemukan hal yang perlu disampaikan."
+    },
+    "Try": {
+      "Open": "Coba sendiri",
+      "Title": "Membiasakan diri dengan Sonar",
+      "When": "Lakukan ini sekali sebelum panggilan penting.",
+      "Start": "Mulai dengan Sonar",
+      "Every": "Gunakan Sonar di setiap panggilan",
+      "EveryDone": "Sonar aktif untuk rekaman Anda berikutnya. Anda dapat mengubahnya setiap kali merekam.",
+      "Video": {
+        "Title": "Sendiri, dengan video",
+        "Time": "5 menit",
+        "1": "Cari video pertanyaan wawancara di komputer Anda",
+        "2": "Tekan tombol di bawah. SeaMeet mulai merekam dengan Sonar aktif",
+        "3": "Putar videonya, jeda setelah setiap pertanyaan, lalu jawab dengan suara keras",
+        "Note": "Sonar seharusnya mendengar video sebagai lawan bicara. Saat video diputar, halaman Sonar menunjukkan apakah suaranya masuk."
+      },
+      "Friend": {
+        "Title": "Dengan teman",
+        "Time": "10 menit",
+        "1": "Kirimkan lima pertanyaan di bawah kepada seorang teman",
+        "2": "Mulai panggilan video biasa dengannya, lalu tekan tombol di bawah",
+        "3": "Lihat kartunya sambil menjawab",
+        "Note": "Sendiri dengan ponsel? Letakkan di ruangan lain, atau Sonar mungkin mendengar Anda dua kali."
+      },
+      "Call": {
+        "Title": "Di panggilan berikutnya",
+        "Time": "Tanpa waktu tambahan",
+        "1": "Pilih panggilan apa pun yang tidak penting",
+        "2": "Aktifkan Sonar saat SeaMeet menawarkan untuk merekam",
+        "3": "Setelah itu, lihat tab Sonar pada rekaman",
+        "Note": "Tidak ada yang perlu disiapkan."
+      },
+      "Questions": "Lima pertanyaan untuk dikirim ke teman",
+      "Question": {
+        "1": "Ceritakan tentang diri Anda.",
+        "2": "Ceritakan saat Anda tidak sependapat dengan atasan Anda.",
+        "3": "Angka apa yang paling Anda banggakan?",
+        "4": "Mengapa Anda ingin meninggalkan pekerjaan Anda?",
+        "5": "Apa yang ingin Anda tanyakan kepada saya?"
+      }
+    },
+    "Prepare": {
+      "Title": "Apa percakapan Anda berikutnya?",
+      "Optional": "Opsional. Sonar juga bekerja tanpa ini.",
+      "TimeLeft": "Sisa {{time}} bulan ini.",
+      "Talk": "Bicara kepada Sonar",
+      "Tell": "Ceritakan kepada Sonar dengan kata-kata Anda sendiri",
+      "TellHint": "Siapa yang Anda temui, apa yang Anda inginkan, apa yang membuat Anda khawatir, fakta apa yang Anda perlukan. Bicaralah satu atau lima menit. Tanpa formulir.",
+      "TellShort": "Ceritakan kepada Sonar",
+      "TellFor": "Ceritakan kepada Sonar. Boleh berhenti sejenak: Sonar menulis semuanya.",
+      "Type": "Ketik saja",
+      "AddFile": "Tambahkan file",
+      "NextMeeting": "Berikutnya di kalender Anda",
+      "ForMeeting": "Untuk rapat ini",
+      "NoTitle": "Rapat tanpa judul",
+      "LastRecorded": "Terakhir Anda rekam pada {{date}}",
+      "UsedFrom": "Sonar memakai catatan Anda dari 30 menit sebelum rapat sampai rapat selesai.",
+      "OrKind": "Atau mulai dari jenis rapat",
+      "Own": "Buatan Anda",
+      "KindNow": "{{kind}}, untuk rekaman berikutnya dengan Sonar",
+      "Change": "Ubah",
+      "Clear": "Hapus",
+      "ClearSure": "Hapus selamanya",
+      "Privacy": "Ucapan Anda diubah menjadi teks di cloud. Setelah Anda selesai, model AI membaca teks itu dan menandai apa yang perlu diperhatikan.",
+      "Record": "Rekam dengan Sonar",
+      "WhichKind": "Rapat jenis apa ini?",
+      "WhichKindHint": "Ini menentukan kartu yang Anda dapat. Belum yakin? \"{{any}}\" hampir selalu cocok.",
+      "Done": "Selesai",
+      "Does": {
+        "any": "Sonar mengingatkan Anda pada fakta, angka, dan janji, serta membantu saat ada pertanyaan tak terduga.",
+        "interview": "Anda kandidatnya. Sonar memunculkan cerita yang tepat, angka Anda, dan pertanyaan bagus untuk diajukan. Setelahnya, Sonar menunjukkan jawaban yang bisa diperbaiki.",
+        "hiring": "Anda pewawancaranya. Sonar menyarankan pertanyaan lanjutan saat jawaban kurang jelas dan menunjukkan apa yang belum Anda tanyakan.",
+        "coaching": "Anda coach-nya. Sonar menyarankan pertanyaan untuk Anda ajukan, bukan saran untuk klien, dan menunjukkan tema yang berulang.",
+        "sales": "Anda penjualnya. Sonar memunculkan fakta dan harga Anda serta membantu menjawab keraguan.",
+        "support": "Anda membantu pelanggan. Sonar menemukan langkah berikutnya di catatan Anda dan mengingatkan apa yang tidak boleh dijanjikan.",
+        "negotiation": "Anda ingin mencapai kesepakatan. Sonar mencatat apa yang diberikan tiap pihak dan memperingatkan sebelum Anda memberi terlalu banyak.",
+        "qa": "Anda yang menjawab. Sonar memberi jawaban singkat dengan fakta dari catatan Anda.",
+        "language": "Percakapan ini bukan dalam bahasa ibu Anda. Sonar menjelaskan maksud mereka dan memberi Anda kalimat untuk diucapkan."
+      },
+      "NoneFit": "Tidak ada yang cocok?",
+      "NoneFitHint": "Jelaskan jenis Anda sendiri sekali, lalu pakai lagi.",
+      "MakeOwn": "Buat sendiri",
+      "ChangeOwn": "Ubah atau hapus",
+      "NotesFull": "Catatan Anda penuh.",
+      "CharsLeft": "Karakter yang tidak disertakan: {{n}}.",
+      "CharsUsed": "Karakter yang dipakai: {{n}}.",
+      "Reading": "Membaca {{name}}…",
+      "StopReading": "Berhenti membaca {{name}}",
+      "NotReady": "\"{{name}}\" belum siap dan tidak dipakai.",
+      "MicOff": "Mikrofon mati",
+      "Pauses": "Boleh berhenti sejenak. Sonar menulis semuanya.",
+      "GoAhead": "Silakan bicara, Sonar mendengarkan.",
+      "Heard": "Yang Anda katakan",
+      "Finishing": "Menulis kata-kata terakhir…",
+      "Mention": "Anda juga bisa menyebutkan",
+      "Mention1": "Apa yang mereka katakan terakhir kali",
+      "Mention2": "Angka yang harus tepat",
+      "Mention3": "Apa yang harus dicegah Sonar agar tidak Anda ucapkan",
+      "Ready": "Catatan Anda siap",
+      "Used": "Dipakai di panggilan terakhir Anda",
+      "LeftOut": "Tidak dipakai untuk rekaman berikutnya",
+      "UseNext": "Pakai untuk berikutnya",
+      "UseNow": "Pakai untuk rekaman berikutnya saja",
+      "ForNext": "Untuk rekaman berikutnya dengan Sonar",
+      "Knows": "Yang Sonar ketahui",
+      "SayMore": "Tambah cerita",
+      "Edit": "Edit",
+      "Reads": "Sonar membaca semuanya selama panggilan.",
+      "ReadsMarked": "Sonar membaca semuanya selama panggilan. Bagian yang ditandai akan paling diperhatikan.",
+      "Remove": "Hapus {{name}}",
+      "WorkedOut": "Disimpulkan dari ucapan Anda.",
+      "YourMic": "Mikrofon Anda",
+      "AudioRecording": "Rekaman audio",
+      "LanguageAuto": "{{language}}, otomatis",
+      "TypeHint": "Siapa yang Anda temui, apa yang Anda inginkan, apa yang membuat Anda khawatir, fakta apa yang Anda perlukan.",
+      "Examples": "Contoh",
+      "TypePrivacy": "Setelah Anda selesai, model AI membaca teks itu dan menandai apa yang perlu diperhatikan.",
+      "NextCall": "Siapkan panggilan berikutnya",
+      "File": {
+        "type": "Sonar bisa membaca file PDF, Word (.docx), dan teks. \"{{name}}\" bukan salah satunya.",
+        "empty": "Tidak ada teks di \"{{name}}\". Halaman hasil pindai hanyalah gambar.",
+        "too_big": "\"{{name}}\" terlalu besar. Batasnya 10 MB.",
+        "locked": "\"{{name}}\" memiliki kata sandi. Simpan tanpa kata sandi, lalu tambahkan lagi.",
+        "failed": "\"{{name}}\" tidak bisa dibaca. Tambahkan lagi.",
+        "full": "Tidak ada ruang lagi untuk file. Hapus satu dulu.",
+        "cut": "\"{{name}}\" panjang: Sonar hanya memakai bagian awalnya."
+      },
+      "Why": {
+        "time": "Lima menit sudah habis. Semua yang Anda katakan ada di catatan.",
+        "full": "Catatan Anda penuh. Semua sampai di sini tersimpan.",
+        "no_connection": "Koneksi terputus. Kata-kata terakhir Anda mungkin hilang.",
+        "recording": "Rekaman dimulai, jadi Sonar berhenti mendengarkan Anda. Catatan Anda tersimpan.",
+        "session": "Sonar sedang membantu dalam sebuah panggilan. Anda tetap bisa mengetik.",
+        "busy": "Mikrofon sedang dipakai rekaman Anda. Anda tetap bisa mengetik."
+      }
+    },
+    "OpenRecording": "Buka rekaman",
+    "ReuseSure": "Ganti yang sudah Anda siapkan",
+    "Reused": "Catatan ini siap untuk panggilan Anda berikutnya.",
+    "Own": {
+      "Title": "Jenis rapat Anda sendiri",
+      "Sub": "Jenis yang disimpan muncul di samping jenis yang sudah ada.",
+      "Save": "Simpan dan pakai",
+      "Name": "Nama",
+      "Goal": "Apa yang ingin Anda capai?",
+      "SayIt": "Ucapkan",
+      "Done": "Selesai",
+      "SayNote": "Ucapan Anda diubah menjadi teks di cloud.",
+      "Stopped": "Sonar berhenti mendengarkan. Yang sudah Anda ucapkan tetap tersimpan.",
+      "Help": "Bagaimana Sonar sebaiknya membantu?",
+      "Optional": "Opsional",
+      "InCall": "Yang akan Anda lihat saat panggilan",
+      "After": "Dan setelahnya",
+      "Example": "Contoh",
+      "ExName": "Meminta kenaikan gaji",
+      "ExGoal": "Mulai dengan hasil kerja saya, lalu sebut angkanya dan berhenti bicara. Pulang dengan tanggal untuk jawabannya. Tetap ramah jika jawabannya tidak.",
+      "ExHelp": "Ingatkan saya untuk diam setelah menyebut angka. Beri saya hasil kerja saya saat mereka meragukannya.",
+      "ExSrc": "Tujuan Anda",
+      "ExCard": "Sebut angkanya, lalu berhenti",
+      "Full": "Anda punya 20 jenis sendiri, dan itu batasnya. Hapus satu agar ada tempat.",
+      "Failed": "Ini tidak berhasil, dan tidak ada yang diubah.",
+      "Delete": "Hapus jenis ini",
+      "Check": {
+        "Results": "Apakah Anda mulai dengan hasil?",
+        "Number": "Apakah Anda berhenti setelah angkanya?",
+        "Date": "Apakah ada tanggalnya?"
+      }
     }
   }
 }

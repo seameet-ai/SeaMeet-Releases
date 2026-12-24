@@ -6170,23 +6170,17 @@
     "Meeting": "Tipo di riunione",
     "YouSpeak": "Tu parli",
     "TheySpeak": "L'interlocutore parla",
-    "Samples": "Esempi",
     "UseHeadphones": "Meglio usare le cuffie. Con gli altoparlanti il microfono sente anche l'altra parte, quindi Sonar lo disattiva mentre parla.",
     "MacShare": "Se condividi l'intero schermo, gli altri potrebbero vedere le schede. Condividi invece una finestra.",
     "CaptureShown": "Ora Sonar è visibile negli screenshot, nelle registrazioni e in ogni schermo che condividi.",
-    "CloudNote": "Mentre Sonar è attivo, l'audio di questa riunione viene trasformato in testo nel cloud e un modello IA legge il testo e le tue note. Sonar non registra.",
-    "Start": "Avvia Sonar",
     "Starting": "Avvio…",
-    "Left": "Ore rimaste questo mese: {{hours}}. La beta dura fino al {{date}}.",
     "Listening": "In ascolto · {{time}}",
-    "LiveNote": "Le schede appaiono sullo schermo quando Sonar può aiutare. Sonar non registra: se vuoi una registrazione, avviala in SeaMeet come al solito.",
     "MinutesLeft_one": "{{count}} minuto rimasto questo mese",
     "MinutesLeft_many": "{{count}} minuti rimasti questo mese",
     "MinutesLeft_other": "{{count}} minuti rimasti questo mese",
     "Keys": "Scorciatoie",
     "KeyTaken": "Un'altra app usa {{keys}}, quindi qui non funziona.",
     "HelpNow": "Aiutami ora",
-    "End": "Termina sessione",
     "DidItHelp": "Sonar ti è stato d'aiuto?",
     "CardCount_one": "{{count}} scheda",
     "CardCount_many": "{{count}} schede",
@@ -6194,9 +6188,8 @@
     "NoCards": "Nessuna scheda questa volta.",
     "YouAsked": "Hai chiesto aiuto",
     "OnScreen": "Ora sullo schermo",
-    "Saved": "Questa sessione è salvata solo su questo computer.",
+    "Saved": "Questa sessione è salvata su questo computer. Quando la sua registrazione è in SeaMeet Cloud, anche la revisione, le schede e le tue note sono lì, solo per te.",
     "NotSaved": "Impossibile salvare questa sessione su questo computer.",
-    "NewSession": "Nuova sessione",
     "Thinking": "Un momento…",
     "Reply": "Di'",
     "Quoted": "«{{text}}»",
@@ -6207,6 +6200,7 @@
     "HoldKeys": "Tieni premuto {{keys}} +",
     "BarHelp": "Aiuto",
     "BarHide": "Nascondi",
+    "BarShow": "Mostra",
     "Kind": {
       "say": "Di'",
       "explain": "Spiegazione",
@@ -6228,11 +6222,12 @@
       },
       "Kind": "Tipo di riunione abituale",
       "KindHint": "Puoi cambiarlo durante la chiamata.",
+      "Review": "Dopo una chiamata, Sonar scrive un'analisi a partire dalla trascrizione, dalle tue note e dai tuoi file, con DeepSeek o OpenAI. Mai per le registrazioni con IA privata; per \"Qualsiasi riunione\" solo quando lo chiedi.",
       "Language": "Lingua",
       "LanguageHint": "Automatico: quella della trascrizione dal vivo, altrimenti la lingua dell'app.",
       "Automatic": "Automatico",
       "Hide": "Nascondi nella condivisione schermo",
-      "HideHint": "Sonar chiede al computer di escluderlo dalla condivisione schermo. Funziona nella maggior parte delle app per riunioni; provalo una volta.",
+      "HideHint": "Sonar chiede al computer di escluderlo dalla condivisione schermo, insieme a tutte le finestre di SeaMeet finché Sonar è attivo. Funziona nella maggior parte delle app per riunioni; provalo una volta.",
       "HideLinux": "Non disponibile su Linux: gli altri vedono Sonar quando condividi lo schermo.",
       "Position": "Posizione della scheda",
       "PositionHint": "Trascina la scheda durante una chiamata.",
@@ -6249,7 +6244,8 @@
       "TellHint": "In molti luoghi tutti devono essere d'accordo prima che una chiamata venga registrata.",
       "Sentence": "Uso un agente IA che prende appunti e mi aiuta durante questa chiamata. Per te va bene?",
       "MarkNote": "Valuta una scheda e la riceviamo con le righe vicine. Nessun audio.",
-      "AnswerNote": "Riceviamo questa risposta. Nulla della chiamata viene inviato."
+      "AnswerNote": "Riceviamo questa risposta. Nulla della chiamata viene inviato.",
+      "Past": "Sessioni senza registrazione"
     },
     "Side": {
       "me": "Tu",
@@ -6266,6 +6262,8 @@
     "Key": {
       "Help": "Chiedi aiuto ora",
       "Hide": "Nascondi la scheda",
+      "Show": "Mostra la scheda",
+      "HideShow": "Nascondi o mostra la scheda",
       "Steps": "Passaggio precedente o successivo",
       "Cards": "Scheda precedente o successiva"
     },
@@ -6283,7 +6281,8 @@
       "late": "Schede in ritardo",
       "no_answer": "Nessuna risposta questa volta",
       "from_now": "Sonar è attivo, da adesso",
-      "on": "Sonar è attivo"
+      "on": "Sonar è attivo",
+      "on_notes": "Sonar è attivo, con le tue note"
     },
     "Why": {
       "cant_hear_them": "Controlla che la chiamata venga riprodotta su questo computer.",
@@ -6310,7 +6309,6 @@
       "sound_failed": "Qualcosa è andato storto. Riprova."
     },
     "PageTitle": "SeaMeet Sonar (beta)",
-    "PageDescription": "Schede brevi e utili sopra la chiamata, mentre parli.",
     "PillOn": "Sonar è attivo · {{time}}",
     "PillOpen": "Apri Sonar",
     "Row": {
@@ -6334,7 +6332,18 @@
         "support": "Assistenza clienti",
         "negotiation": "Trattativa",
         "qa": "Domande e risposte",
-        "language": "Un’altra lingua"
+        "language": "Un’altra lingua",
+        "own": "Il tuo tipo"
+      },
+      "Notes": {
+        "Use": "Con le tue note: {{title}}",
+        "UsePlain": "Con le tue note",
+        "LeftOut": "Le tue note non saranno usate",
+        "Later": "Le tue note sono per {{title}}, {{time}}",
+        "LaterPlain": "Le tue note sono per {{time}}",
+        "LeaveOut": "Non usarle",
+        "UseThem": "Usale",
+        "UseNow": "Usa ora"
       }
     },
     "Who": {
@@ -6348,62 +6357,22 @@
       "support": "Assisti il cliente",
       "negotiation": "Vuoi un accordo",
       "qa": "Rispondi tu",
-      "language": "Non è la tua lingua madre"
+      "language": "Non è la tua lingua madre",
+      "own": "Tuo"
     },
     "About": {
       "me": "Su di te",
       "them": "Sull’altra parte"
     },
-    "AboutHint": {
-      "me": "La tua esperienza, il tuo obiettivo, i fatti e i numeri che possono servirti.",
-      "them": "Chi sono, cosa vogliono, cosa hanno detto l’ultima volta."
-    },
     "Style": "Come deve aiutarti Sonar",
-    "StyleHint": "Per esempio: risposte brevi, non offrire mai uno sconto.",
-    "NotesNote": "Sonar conserva le tue note con la sessione su questo computer. Il modello IA le legge mentre Sonar è attivo.",
-    "UndoSample": "Annulla",
+    "NotesNote": "Sonar conserva le tue note con la sessione su questo computer e, quando la registrazione è in SeaMeet Cloud, anche lì, solo per te. I file sono conservati solo su questo computer, ma le schede e l'analisi possono citarli. Il modello IA legge le tue note e i tuoi file mentre Sonar è attivo, e di nuovo per l'analisi dopo la chiamata.",
     "NoCardsYet": "Ancora nessuna scheda. La prima arriva quando dicono qualcosa per cui può servirti aiuto.",
     "KeepsRunning": "Sonar resta attivo se apri un’altra pagina o chiudi questa finestra. Si ferma quando lo disattivi.",
     "Role": {
       "any": {
-        "me": "Tu",
         "them": "Gli altri"
-      },
-      "interview": {
-        "me": "Candidato",
-        "them": "Selezionatore"
-      },
-      "hiring": {
-        "me": "Selezionatore",
-        "them": "Candidato"
-      },
-      "coaching": {
-        "me": "Coach",
-        "them": "Cliente"
-      },
-      "sales": {
-        "me": "Venditore",
-        "them": "Acquirente"
-      },
-      "support": {
-        "me": "Responsabile assistenza o successo clienti",
-        "them": "Cliente"
-      },
-      "negotiation": {
-        "me": "La tua parte",
-        "them": "L’altra parte"
-      },
-      "qa": {
-        "me": "Relatore",
-        "them": "Chi fa le domande"
-      },
-      "language": {
-        "me": "Tu",
-        "them": "La parte che parla un’altra lingua"
       }
     },
-    "Past": "Sessioni passate",
-    "NoPast": "Ancora nessuna sessione. Ognuna resta qui dopo la fine.",
     "PastFailed": "Impossibile leggere le sessioni passate.",
     "OpenSession": "Apri",
     "SharedBadge": "Condivisa con SeaMeet",
@@ -6422,7 +6391,7 @@
     "Better": "Cosa dovrebbe migliorare?",
     "BetterHint": "Per esempio: una scheda arrivata tardi, sbagliata o molto utile.",
     "Share": "Condividi questa sessione con SeaMeet",
-    "ShareHint": "Per migliorare Sonar riceviamo ciò che hanno detto entrambe le parti, le tue note e le schede. Nessun audio. Condividila solo se le altre persone sono d’accordo. La eliminiamo dopo 180 giorni e puoi ritirarla prima.",
+    "ShareHint": "Per migliorare Sonar riceviamo ciò che hanno detto entrambe le parti, le tue note, il tuo tipo di riunione se ne hai usato uno, i nomi dei tuoi file e le schede, che possono citare i tuoi file. Nessun audio e non i file stessi. Condividila solo se le altre persone sono d’accordo. La eliminiamo dopo 180 giorni e puoi ritirarla prima.",
     "Send": "Invia feedback",
     "Sending": "Invio…",
     "Sent": "Grazie. Il tuo feedback è stato inviato.",
@@ -6430,7 +6399,7 @@
     "SendFailed": "Invio non riuscito. Riprova.",
     "TakeBack": "Ritira ciò che ho inviato",
     "LiveNoteRecording": "Le schede appaiono sullo schermo quando Sonar può aiutare.",
-    "CloudNoteRecording": "Mentre Sonar è attivo, l'audio di questa riunione viene trasformato in testo nel cloud e un modello IA legge il testo e le tue note.",
+    "CloudNoteRecording": "Mentre Sonar è attivo, l'audio di questa riunione viene trasformato in testo nel cloud e un modello IA legge il testo, le tue note e i tuoi file.",
     "TurnOn": "Attiva Sonar",
     "TurnOff": "Disattiva Sonar",
     "Stopped": "Sonar si è fermato. La registrazione continua.",
@@ -6446,6 +6415,205 @@
       "HoursOverWhy": "Sonar resta con te per questa chiamata, fino a 1 ora in più. Nuove ore dal giorno {{date}}.",
       "Move": "Sposta Sonar",
       "DragTip": "Trascinami dove vuoi"
+    },
+    "Tab": {
+      "Worked": "Ha funzionato",
+      "Better": "Dillo meglio",
+      "Open": "Ancora aperto",
+      "Listen": "Ascolta · {{time}}",
+      "ListenOff": "Potrai riascoltare quando non ci sono registrazioni in corso e Sonar è spento.",
+      "Try": "Prova:",
+      "Reading": "Lettura della conversazione",
+      "Nothing": "Sonar non aveva nulla da aggiungere in questa chiamata.",
+      "Hiring": "Sonar cita ciò che ha detto il candidato. Non gli dà mai voti e non fa classifiche.",
+      "OnlyYou": "Solo tu vedi questo. Condividere la registrazione non lo condivide.",
+      "Shown": "Che cosa ha mostrato Sonar",
+      "ShownAt": "Mostrata a {{time}}",
+      "Make": "Scrivi un'analisi",
+      "MakeHint": "Sonar legge la trascrizione, le tue note e i tuoi file, poi scrive che cosa ha funzionato, che cosa dire meglio e che cosa è ancora aperto.",
+      "No": {
+        "private": "Nessuna analisi, perché questa registrazione resta sul tuo computer.",
+        "no_transcript": "Ancora nessuna analisi: questa registrazione non ha una trascrizione.",
+        "not_available": "Nessuna analisi, perché Sonar non è disponibile per questo account.",
+        "no_plan": "Le analisi fanno parte di Sync Pro."
+      },
+      "Failed": {
+        "failed": "Non è stato possibile fare l'analisi.",
+        "offline": "Non è stato possibile fare l'analisi, perché manca la connessione a internet.",
+        "too_many": "Hai usato tutte le analisi di oggi. Le nuove arrivano alle {{time}}.",
+        "unauthorized": "Non è stato possibile fare l'analisi, perché il tuo accesso non è stato accettato. Accedi di nuovo a SeaMeet."
+      },
+      "WhoSpoke": "Chi ha parlato",
+      "Longest": "La tua risposta più lunga: {{time}}",
+      "ImproveOff": "Attivalo per mostrarci quali schede erano buone o cattive.",
+      "NothingFound": "L'analisi non ha trovato nulla da segnalare."
+    },
+    "Try": {
+      "Open": "Provalo tu stesso",
+      "Title": "Prendi confidenza con Sonar",
+      "When": "Fallo una volta prima di una chiamata importante.",
+      "Start": "Inizia con Sonar",
+      "Every": "Usa Sonar in ogni chiamata",
+      "EveryDone": "Sonar è attivo per le tue prossime registrazioni. Puoi cambiarlo ogni volta che registri.",
+      "Video": {
+        "Title": "Da solo, con un video",
+        "Time": "5 minuti",
+        "1": "Trova sul tuo computer un video con domande da colloquio",
+        "2": "Premi il pulsante qui sotto. SeaMeet inizia a registrare con Sonar attivo",
+        "3": "Riproduci il video, mettilo in pausa dopo ogni domanda e rispondi ad alta voce",
+        "Note": "Sonar dovrebbe sentire il video come l'altra persona. Durante la riproduzione, la pagina di Sonar mostra se l'audio arriva."
+      },
+      "Friend": {
+        "Title": "Con un amico",
+        "Time": "10 minuti",
+        "1": "Invia a un amico le cinque domande qui sotto",
+        "2": "Avvia una normale videochiamata con lui, poi premi il pulsante qui sotto",
+        "3": "Guarda le schede mentre rispondi",
+        "Note": "Da solo con un telefono? Lascialo in un'altra stanza, altrimenti Sonar potrebbe sentirti due volte."
+      },
+      "Call": {
+        "Title": "Nella tua prossima chiamata",
+        "Time": "Nessun tempo in più",
+        "1": "Scegli una chiamata qualsiasi che non sia importante",
+        "2": "Attiva Sonar quando SeaMeet chiede se registrare",
+        "3": "Dopo, guarda la scheda Sonar della registrazione",
+        "Note": "Niente da preparare."
+      },
+      "Questions": "Cinque domande da inviare a un amico",
+      "Question": {
+        "1": "Parlami di te.",
+        "2": "Raccontami di una volta in cui non eri d'accordo con il tuo responsabile.",
+        "3": "Di quale numero vai più fiero?",
+        "4": "Perché vuoi lasciare il tuo lavoro?",
+        "5": "Che cosa vuoi chiedermi?"
+      }
+    },
+    "Prepare": {
+      "Title": "Qual è la tua prossima conversazione?",
+      "Optional": "Facoltativo. Sonar funziona anche senza.",
+      "TimeLeft": "Questo mese ti restano {{time}}.",
+      "Talk": "Parla con Sonar",
+      "Tell": "Raccontalo a Sonar con parole tue",
+      "TellHint": "Chi incontri, cosa vuoi, cosa ti preoccupa, quali dati ti servono. Parla un minuto o cinque. Nessun modulo.",
+      "TellShort": "Raccontalo a Sonar",
+      "TellFor": "Raccontalo a Sonar. Puoi fare pause: Sonar scrive tutto.",
+      "Type": "Preferisco scrivere",
+      "AddFile": "Aggiungi un file",
+      "NextMeeting": "Prossimo nel calendario",
+      "ForMeeting": "Per questa riunione",
+      "NoTitle": "Riunione senza titolo",
+      "LastRecorded": "L'hai registrata l'ultima volta il {{date}}",
+      "UsedFrom": "Sonar usa le tue note da 30 minuti prima della riunione fino alla fine.",
+      "OrKind": "Oppure parti da un tipo di riunione",
+      "Own": "Il tuo",
+      "KindNow": "{{kind}}, per la tua prossima registrazione con Sonar",
+      "Change": "Cambia",
+      "Clear": "Cancella",
+      "ClearSure": "Cancella per sempre",
+      "Privacy": "Quello che dici viene trasformato in testo nel cloud. Quando hai finito, un modello IA legge il testo e segna a cosa fare attenzione.",
+      "Record": "Registra con Sonar",
+      "WhichKind": "Che tipo di riunione è?",
+      "WhichKindHint": "Da questo dipende quali schede ricevi. Non lo sai? \"{{any}}\" va quasi sempre bene.",
+      "Done": "Fatto",
+      "Does": {
+        "any": "Sonar ti ricorda fatti, numeri e promesse e ti aiuta con le domande che non ti aspettavi.",
+        "interview": "Sei il candidato. Sonar ti suggerisce l'esempio giusto, i tuoi numeri e buone domande da fare. Dopo ti mostra quali risposte migliorare.",
+        "hiring": "Sei tu a fare il colloquio. Sonar suggerisce una domanda in più quando una risposta è vaga e mostra cosa non hai ancora chiesto.",
+        "coaching": "Sei il coach. Sonar suggerisce domande da fare, mai consigli per il cliente, e segnala i temi che ritornano.",
+        "sales": "Sei tu a vendere. Sonar ti ricorda i tuoi dati e i tuoi prezzi e ti aiuta a rispondere ai dubbi.",
+        "support": "Aiuti il cliente. Sonar trova nelle tue note il passo successivo e ti ricorda cosa non puoi promettere.",
+        "negotiation": "Vuoi un accordo. Sonar tiene il conto di ciò che ogni parte ha concesso e ti avvisa prima che tu conceda troppo.",
+        "qa": "Rispondi tu. Sonar ti dà risposte brevi alle domande, con i fatti delle tue note.",
+        "language": "La conversazione non è nella tua lingua madre. Sonar spiega cosa intendono e ti dà una frase da dire."
+      },
+      "NoneFit": "Nessuno va bene?",
+      "NoneFitHint": "Descrivi il tuo tipo una volta e riusalo.",
+      "MakeOwn": "Crea il tuo",
+      "ChangeOwn": "Modifica o elimina",
+      "NotesFull": "Le tue note sono piene.",
+      "CharsLeft": "Caratteri esclusi: {{n}}.",
+      "CharsUsed": "Caratteri usati: {{n}}.",
+      "Reading": "Lettura di {{name}}…",
+      "StopReading": "Interrompi la lettura di {{name}}",
+      "NotReady": "\"{{name}}\" non era pronto e non viene usato.",
+      "MicOff": "Microfono disattivato",
+      "Pauses": "Puoi fare pause. Sonar scrive tutto.",
+      "GoAhead": "Parla pure, Sonar ti ascolta.",
+      "Heard": "Quello che hai detto",
+      "Finishing": "Scrivo le ultime parole…",
+      "Mention": "Potresti anche citare",
+      "Mention1": "Cosa hanno detto l'ultima volta",
+      "Mention2": "Numeri da non sbagliare",
+      "Mention3": "Cosa Sonar deve evitarti di dire",
+      "Ready": "Le tue note sono pronte",
+      "Used": "Usate nella tua ultima conversazione",
+      "LeftOut": "Non usate per la prossima registrazione",
+      "UseNext": "Usa per la prossima",
+      "UseNow": "Usa invece per la prossima registrazione",
+      "ForNext": "Per la tua prossima registrazione con Sonar",
+      "Knows": "Cosa sa Sonar",
+      "SayMore": "Aggiungi a voce",
+      "Edit": "Modifica",
+      "Reads": "Sonar legge tutto durante la conversazione.",
+      "ReadsMarked": "Sonar legge tutto durante la conversazione. Farà attenzione soprattutto alle parti segnate.",
+      "Remove": "Rimuovi {{name}}",
+      "WorkedOut": "Dedotto da quello che hai detto.",
+      "YourMic": "Il tuo microfono",
+      "AudioRecording": "Registrazione audio",
+      "LanguageAuto": "{{language}}, automatico",
+      "TypeHint": "Chi incontri, cosa vuoi, cosa ti preoccupa, quali dati ti servono.",
+      "Examples": "Esempi",
+      "TypePrivacy": "Quando hai finito, un modello IA legge il testo e segna a cosa fare attenzione.",
+      "NextCall": "Prepara la prossima conversazione",
+      "File": {
+        "type": "Sonar legge file PDF, Word (.docx) e di testo. \"{{name}}\" non è uno di questi.",
+        "empty": "In \"{{name}}\" non c'è testo. Una pagina scansionata è solo un'immagine.",
+        "too_big": "\"{{name}}\" è troppo grande. Il limite è 10 MB.",
+        "locked": "\"{{name}}\" ha una password. Salvalo senza password e aggiungilo di nuovo.",
+        "failed": "Impossibile leggere \"{{name}}\". Aggiungilo di nuovo.",
+        "full": "Non c'è più spazio per altri file. Prima rimuovine uno.",
+        "cut": "\"{{name}}\" è lungo: Sonar usa solo l'inizio."
+      },
+      "Why": {
+        "time": "Sono passati cinque minuti. Tutto quello che hai detto è nelle tue note.",
+        "full": "Le tue note sono piene. Tutto fino a qui è conservato.",
+        "no_connection": "La connessione è caduta. Forse mancano le tue ultime parole.",
+        "recording": "È iniziata una registrazione, quindi Sonar ha smesso di ascoltarti. Le tue note sono conservate.",
+        "session": "Sonar sta aiutando in una conversazione. Puoi comunque scrivere.",
+        "busy": "Il microfono serve alla tua registrazione. Puoi comunque scrivere."
+      }
+    },
+    "OpenRecording": "Apri la registrazione",
+    "ReuseSure": "Sostituisci ciò che hai preparato",
+    "Reused": "Queste note sono pronte per la tua prossima conversazione.",
+    "Own": {
+      "Title": "Il tuo tipo di riunione",
+      "Sub": "I tipi salvati compaiono accanto a quelli già pronti.",
+      "Save": "Salva e usa",
+      "Name": "Nome",
+      "Goal": "Che cosa vuoi ottenere?",
+      "SayIt": "Dillo a voce",
+      "Done": "Fatto",
+      "SayNote": "Quello che dici viene trasformato in testo nel cloud.",
+      "Stopped": "Sonar ha smesso di ascoltare. Quello che hai detto finora resta.",
+      "Help": "Come deve aiutarti Sonar?",
+      "Optional": "Facoltativo",
+      "InCall": "Cosa vedrai durante la chiamata",
+      "After": "E dopo",
+      "Example": "Esempio",
+      "ExName": "Chiedere un aumento",
+      "ExGoal": "Iniziare dai miei risultati, poi dire la cifra e smettere di parlare. Uscire con una data per la risposta. Restare gentile se la risposta è no.",
+      "ExHelp": "Ricordami di fare una pausa dopo la cifra. Dammi i miei risultati quando ne dubitano.",
+      "ExSrc": "Il tuo obiettivo",
+      "ExCard": "Di' la cifra, poi fermati",
+      "Full": "Hai 20 tipi tuoi, il numero massimo. Eliminane uno per fare spazio.",
+      "Failed": "Non ha funzionato e non è stato modificato nulla.",
+      "Delete": "Elimina questo tipo",
+      "Check": {
+        "Results": "Hai iniziato dai risultati?",
+        "Number": "Ti sei fermato dopo la cifra?",
+        "Date": "C'è una data?"
+      }
     }
   }
 }
