@@ -6123,23 +6123,17 @@
     "YouSpeak": "Du taler",
     "TheySpeak": "De andre taler",
     "Samples": "Eksempler",
-    "Position": "Hvor kortene vises",
-    "PositionHint": "Placer dem tæt på kameraet, så du holder øjnene på samtalen.",
     "UseHeadphones": "Hovedtelefoner fungerer bedst. Med højttalere hører din mikrofon også den anden side, så Sonar slår den fra, mens de taler.",
     "MacShare": "Deler du hele skærmen, kan andre måske se kortene. Del et vindue i stedet.",
-    "HideCapture": "Skjul Sonar ved skærmdeling og i skærmbilleder",
     "CaptureShown": "Sonar kan nu ses i skærmbilleder, optagelser og på enhver skærm, du deler.",
     "CloudNote": "Mens Sonar kører, bliver lyden fra mødet omsat til tekst i skyen, og en AI-model læser teksten og dine noter. Sonar optager ikke.",
     "Start": "Start Sonar",
     "Starting": "Starter…",
     "Left": "Timer tilbage denne måned: {{hours}}. Betaen løber indtil {{date}}.",
     "Listening": "Lytter · {{time}}",
-    "LiveNote": "Kort vises øverst på skærmen, når Sonar kan hjælpe. Sonar optager ikke: Hvis du vil have en optagelse, skal du starte den i SeaMeet som normalt.",
+    "LiveNote": "Kort vises på skærmen, når Sonar kan hjælpe. Sonar optager ikke: Hvis du vil have en optagelse, skal du starte den i SeaMeet som normalt.",
     "MinutesLeft_one": "{{count}} minut tilbage denne måned",
     "MinutesLeft_other": "{{count}} minutter tilbage denne måned",
-    "Checklist": "Skal dækkes",
-    "Covered": "Dækket",
-    "NotYet": "Ikke endnu",
     "Keys": "Genveje",
     "KeyTaken": "En anden app bruger {{keys}}, så det virker ikke her.",
     "HelpNow": "Hjælp mig nu",
@@ -6172,20 +6166,40 @@
       "pattern": "Mønster",
       "meaning": "Betydning"
     },
-    "Playbook": {
-      "interview": "Jobsamtale (jeg er kandidaten)",
-      "hiring": "Ansættelsessamtale med kandidat (jeg er intervieweren)",
-      "coaching": "Ledercoaching (jeg er coach)",
-      "sales": "Salgsopkald eller demo (jeg sælger)",
-      "support": "Kundesupport eller customer success (jeg hjælper kunden)",
-      "negotiation": "Forhandling",
-      "qa": "Spørgsmål fra investorer, presse eller publikum (jeg svarer)",
-      "language": "Møde på et andet sprog"
-    },
-    "At": {
-      "left": "Øverst til venstre",
-      "center": "Øverst i midten",
-      "right": "Øverst til højre"
+    "Settings": {
+      "Title": "Sonar",
+      "Open": "Indstillinger for Sonar",
+      "Record": "Brug Sonar, når jeg optager",
+      "RecordHint": "Gælder, når SeaMeet selv starter en optagelse.",
+      "When": {
+        "last": "Som sidste gang",
+        "always": "Altid",
+        "never": "Aldrig"
+      },
+      "Kind": "Sædvanlig mødetype",
+      "KindHint": "Du kan ændre den under opkaldet.",
+      "Language": "Sprog",
+      "LanguageHint": "Automatisk: som i din live-transskription, ellers appens sprog.",
+      "Automatic": "Automatisk",
+      "Hide": "Skjul ved skærmdeling",
+      "HideHint": "Sonar beder din computer om at holde det ude af skærmdeling. Virker i de fleste mødeapps; prøv det én gang.",
+      "HideLinux": "Dette findes ikke på Linux: Andre ser Sonar, når du deler din skærm.",
+      "Position": "Kortets placering",
+      "PositionHint": "Træk kortet under et opkald.",
+      "At": {
+        "free": "Hvor jeg efterlod det",
+        "left": "Venstre",
+        "center": "Midten",
+        "right": "Højre"
+      },
+      "Reset": "Nulstil",
+      "Improve": "Hjælp med at forbedre Sonar",
+      "ImproveHint": "Fra: Vi får kun dit svar på \"Hjalp Sonar?\" og det, du vælger at dele. Til: En markering sender også kortet og linjerne omkring det, ingen lyd.",
+      "Tell": "Sig det til de andre",
+      "TellHint": "Mange steder skal alle sige ja, før et opkald optages.",
+      "Sentence": "Jeg bruger en AI-agent, der tager noter og hjælper mig under dette opkald. Er det i orden med dig?",
+      "MarkNote": "Markér et kort, så får vi det med linjerne omkring. Ingen lyd.",
+      "AnswerNote": "Vi får dette svar. Intet fra opkaldet følger med."
     },
     "Side": {
       "me": "Dig",
@@ -6233,6 +6247,7 @@
       "private": "En optagelse med Privat AI er i gang, så intet fra mødet må forlade din computer. Sonar kræver skyen og forbliver slået fra.",
       "audio_only": "En optagelse med kun lyd er i gang, så intet fra den sendes til skyen. Sonar kræver skyen og forbliver slået fra.",
       "not_available": "Sonar er i beta og er endnu ikke åben for denne konto.",
+      "no_plan": "Hjælp undervejs i opkaldet. En del af Sync Pro.",
       "limit_reached": "Du har brugt dine Sonar-timer for denne måned.",
       "beta_ended": "Sonar-betaen er slut.",
       "unauthorized": "Log ind på SeaMeet for at bruge Sonar.",
@@ -6248,9 +6263,42 @@
     "PageDescription": "Korte, nyttige kort oven på dit opkald, mens du taler.",
     "PillOn": "Sonar er slået til · {{time}}",
     "PillOpen": "Åbn Sonar",
+    "Row": {
+      "Title": "Sonar",
+      "Hint": "Hjælp undervejs, som kun du ser",
+      "HintSeen": "Hjælp undervejs i opkaldet",
+      "New": "Nyt",
+      "Private": "Slået fra, fordi denne optagelse bliver på din computer",
+      "AudioOnly": "Slået fra, fordi denne optagelse er uden AI",
+      "NoHours": "Ingen timer tilbage før {{date}}. Optagelsen virker som altid.",
+      "NoPlan": "Hjælp undervejs, som kun du ser. En del af Sync Pro.",
+      "SeePlans": "Se abonnementer",
+      "Close": "Vis ikke dette igen",
+      "SignIn": "Log ind for at bruge Sonar",
+      "Kind": {
+        "any": "Ethvert møde",
+        "interview": "Jobsamtale",
+        "hiring": "Ansættelse",
+        "coaching": "Ledercoaching",
+        "sales": "Salgsopkald",
+        "support": "Kundesupport",
+        "negotiation": "Forhandling",
+        "qa": "Spørgsmål og svar",
+        "language": "Et andet sprog"
+      }
+    },
     "Who": {
       "me": "Dig: {{role}}",
-      "them": "Modparten: {{role}}"
+      "them": "Modparten: {{role}}",
+      "any": "Passer til de fleste opkald",
+      "interview": "Du er kandidaten",
+      "hiring": "Du er intervieweren",
+      "coaching": "Du er coachen",
+      "sales": "Du er sælgeren",
+      "support": "Du hjælper kunden",
+      "negotiation": "Du vil have en aftale",
+      "qa": "Du svarer",
+      "language": "Ikke dit modersmål"
     },
     "About": {
       "me": "Om dig",
@@ -6265,8 +6313,12 @@
     "NotesNote": "Sonar gemmer dine noter sammen med sessionen på denne computer. AI-modellen læser dem, mens Sonar kører.",
     "UndoSample": "Fortryd",
     "NoCardsYet": "Ingen kort endnu. Det første kommer, når de siger noget, du kan få brug for hjælp til.",
-    "KeepsRunning": "Sonar kører videre, når du åbner en anden side eller lukker dette vindue. Den stopper, når du afslutter sessionen.",
+    "KeepsRunning": "Sonar kører videre, når du åbner en anden side eller lukker dette vindue. Den stopper, når du slår den fra.",
     "Role": {
+      "any": {
+        "me": "Dig",
+        "them": "De andre"
+      },
       "interview": {
         "me": "Kandidat",
         "them": "Interviewer"
@@ -6326,14 +6378,24 @@
     "Sent": "Tak. Din feedback er sendt.",
     "SentShared": "Tak. Din feedback og denne session er sendt.",
     "SendFailed": "Kunne ikke sende. Prøv igen.",
-    "TakeBack": "Stop deling af denne session",
-    "LiveNoteRecording": "Kort vises øverst på skærmen, når Sonar kan hjælpe.",
+    "TakeBack": "Træk det tilbage, jeg har sendt",
+    "LiveNoteRecording": "Kort vises på skærmen, når Sonar kan hjælpe.",
     "CloudNoteRecording": "Mens Sonar kører, bliver lyden fra mødet omsat til tekst i skyen, og en AI-model læser teksten og dine noter.",
     "TurnOn": "Slå Sonar til",
     "TurnOff": "Slå Sonar fra",
     "Stopped": "Sonar er stoppet. Der optages stadig.",
     "NotStarted": "Sonar kunne ikke starte. Der optages stadig.",
     "TurnOnAgain": "Slå til igen",
-    "FromNowWhy": "Live-transskription er slået fra i dine indstillinger, så Sonar hørte ikke begyndelsen."
+    "FromNowWhy": "Live-transskription er slået fra i dine indstillinger, så Sonar hørte ikke begyndelsen.",
+    "Bar": {
+      "Kind": "Type: {{kind}}",
+      "Read": "Har læst {{n}} min. af dette opkald",
+      "More": "Mere",
+      "HoursSoon": "Dine Sonar-timer er næsten brugt",
+      "HoursOver": "Dine Sonar-timer er brugt",
+      "HoursOverWhy": "Sonar bliver hos dig i dette opkald i op til 1 time mere. Nye timer den {{date}}.",
+      "Move": "Flyt Sonar",
+      "DragTip": "Træk mig hvorhen du vil"
+    }
   }
 }

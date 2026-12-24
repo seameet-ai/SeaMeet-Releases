@@ -6173,24 +6173,18 @@
     "YouSpeak": "Tu vorbești",
     "TheySpeak": "Ei vorbesc",
     "Samples": "Exemple",
-    "Position": "Unde apar cardurile",
-    "PositionHint": "Pune-le lângă cameră, ca să rămâi cu ochii pe apel.",
     "UseHeadphones": "Căștile sunt cea mai bună alegere. Pe difuzoare, microfonul aude și cealaltă parte, așa că Sonar îl oprește cât timp vorbesc ei.",
     "MacShare": "Dacă partajezi tot ecranul, alții pot vedea cardurile. Partajează mai bine o fereastră.",
-    "HideCapture": "Ascunde Sonar la partajarea ecranului și în capturi",
     "CaptureShown": "Sonar este acum vizibil în capturi, înregistrări și pe orice ecran partajat.",
     "CloudNote": "Cât timp Sonar rulează, sunetul din această întâlnire este transformat în text în cloud, iar un model AI citește textul și notele tale. Sonar nu înregistrează.",
     "Start": "Pornește Sonar",
     "Starting": "Se pornește…",
     "Left": "Ore rămase luna aceasta: {{hours}}. Versiunea beta durează până la {{date}}.",
     "Listening": "Ascultă · {{time}}",
-    "LiveNote": "Cardurile apar în partea de sus a ecranului când Sonar poate ajuta. Sonar nu înregistrează: dacă vrei o înregistrare, pornește-o în SeaMeet ca de obicei.",
+    "LiveNote": "Cardurile apar pe ecran când Sonar poate ajuta. Sonar nu înregistrează: dacă vrei o înregistrare, pornește-o în SeaMeet ca de obicei.",
     "MinutesLeft_one": "Încă {{count}} minut luna aceasta",
     "MinutesLeft_few": "Încă {{count}} minute luna aceasta",
     "MinutesLeft_other": "Încă {{count}} de minute luna aceasta",
-    "Checklist": "De discutat",
-    "Covered": "Discutat",
-    "NotYet": "Încă nu",
     "Keys": "Scurtături",
     "KeyTaken": "Altă aplicație folosește {{keys}}, așa că aici nu funcționează.",
     "HelpNow": "Ajută-mă acum",
@@ -6224,20 +6218,40 @@
       "pattern": "Tipar",
       "meaning": "Sens"
     },
-    "Playbook": {
-      "interview": "Interviu de angajare (eu sunt candidatul)",
-      "hiring": "Interviu de recrutare (eu intervievez)",
-      "coaching": "Coaching executiv (eu sunt coach)",
-      "sales": "Apel de vânzări sau demo (eu vând)",
-      "support": "Asistență sau succes clienți (eu ajut clientul)",
-      "negotiation": "Negociere",
-      "qa": "Întrebări de la investitori, presă sau public (eu răspund)",
-      "language": "Întâlnire în altă limbă"
-    },
-    "At": {
-      "left": "Stânga sus",
-      "center": "Centru sus",
-      "right": "Dreapta sus"
+    "Settings": {
+      "Title": "Sonar",
+      "Open": "Setări Sonar",
+      "Record": "Folosește Sonar când înregistrez",
+      "RecordHint": "Se aplică atunci când SeaMeet pornește singur o înregistrare.",
+      "When": {
+        "last": "Ca data trecută",
+        "always": "Întotdeauna",
+        "never": "Niciodată"
+      },
+      "Kind": "Tipul obișnuit de întâlnire",
+      "KindHint": "Îl poți schimba în timpul apelului.",
+      "Language": "Limbă",
+      "LanguageHint": "Automat: cea din transcrierea live sau, dacă nu există, limba aplicației.",
+      "Automatic": "Automat",
+      "Hide": "Ascunde la partajarea ecranului",
+      "HideHint": "Sonar îi cere computerului să îl lase în afara partajării ecranului. Funcționează în majoritatea aplicațiilor de întâlniri; încearcă o dată.",
+      "HideLinux": "Nu este disponibil pe Linux: ceilalți văd Sonar când îți partajezi ecranul.",
+      "Position": "Poziția cardului",
+      "PositionHint": "Trage cardul în timpul unui apel.",
+      "At": {
+        "free": "Unde l-am lăsat",
+        "left": "Stânga",
+        "center": "Centru",
+        "right": "Dreapta"
+      },
+      "Reset": "Resetează",
+      "Improve": "Ajută la îmbunătățirea Sonar",
+      "ImproveHint": "Oprit: primim doar răspunsul tău la „Te-a ajutat Sonar?” și ce alegi să partajezi. Pornit: evaluarea unui card trimite și acel card și replicile din jurul lui, fără sunet.",
+      "Tell": "Spune-le celorlalți",
+      "TellHint": "În multe locuri, toți trebuie să fie de acord înainte ca un apel să fie înregistrat.",
+      "Sentence": "Folosesc un agent AI care ia notițe și mă ajută în timpul acestui apel. Ești de acord?",
+      "MarkNote": "Evaluează un card și îl primim împreună cu replicile din jurul lui. Fără sunet.",
+      "AnswerNote": "Primim acest răspuns. Nimic din apel nu este trimis odată cu el."
     },
     "Side": {
       "me": "Tu",
@@ -6285,6 +6299,7 @@
       "private": "Este în curs o înregistrare cu Private AI, așa că nimic din această întâlnire nu poate părăsi calculatorul. Sonar are nevoie de cloud și rămâne oprit.",
       "audio_only": "Este în curs o înregistrare doar audio, așa că nimic din ea nu este trimis în cloud. Sonar are nevoie de cloud și rămâne oprit.",
       "not_available": "Sonar este în versiune beta și încă nu este disponibil pentru acest cont.",
+      "no_plan": "Ajutor în direct în timpul apelului. Inclus în Sync Pro.",
       "limit_reached": "Ți-ai epuizat orele Sonar pentru luna aceasta.",
       "beta_ended": "Versiunea beta Sonar s-a încheiat.",
       "unauthorized": "Conectează-te la SeaMeet ca să folosești Sonar.",
@@ -6300,9 +6315,42 @@
     "PageDescription": "Carduri scurte și utile peste apel, în timp ce vorbești.",
     "PillOn": "Sonar este pornit · {{time}}",
     "PillOpen": "Deschide Sonar",
+    "Row": {
+      "Title": "Sonar",
+      "Hint": "Ajutor în direct pe care îl vezi doar tu",
+      "HintSeen": "Ajutor în direct în timpul apelului",
+      "New": "Nou",
+      "Private": "Oprit, pentru că această înregistrare rămâne pe computerul tău",
+      "AudioOnly": "Oprit, pentru că această înregistrare nu folosește AI",
+      "NoHours": "Nu mai ai ore până la {{date}}. Înregistrarea funcționează ca întotdeauna.",
+      "NoPlan": "Ajutor în direct pe care îl vezi doar tu. Inclus în Sync Pro.",
+      "SeePlans": "Vezi planurile",
+      "Close": "Nu mai afișa",
+      "SignIn": "Conectează-te ca să folosești Sonar",
+      "Kind": {
+        "any": "Orice întâlnire",
+        "interview": "Interviu de angajare",
+        "hiring": "Recrutare",
+        "coaching": "Coaching executiv",
+        "sales": "Apel de vânzări",
+        "support": "Asistență clienți",
+        "negotiation": "Negociere",
+        "qa": "Întrebări și răspunsuri",
+        "language": "Altă limbă"
+      }
+    },
     "Who": {
       "me": "Tu: {{role}}",
-      "them": "Ei: {{role}}"
+      "them": "Ei: {{role}}",
+      "any": "Potrivit pentru majoritatea apelurilor",
+      "interview": "Tu ești candidatul",
+      "hiring": "Tu intervievezi",
+      "coaching": "Tu ești coach",
+      "sales": "Tu vinzi",
+      "support": "Tu ajuți clientul",
+      "negotiation": "Tu vrei o înțelegere",
+      "qa": "Tu răspunzi",
+      "language": "Nu e limba ta maternă"
     },
     "About": {
       "me": "Despre tine",
@@ -6317,8 +6365,12 @@
     "NotesNote": "Sonar păstrează notele tale împreună cu sesiunea pe acest calculator. Modelul AI le citește cât timp Sonar rulează.",
     "UndoSample": "Anulează",
     "NoCardsYet": "Încă nu există carduri. Primul apare când spun ceva la care ai putea avea nevoie de ajutor.",
-    "KeepsRunning": "Sonar continuă să ruleze dacă deschizi altă pagină sau închizi această fereastră. Se oprește când închei sesiunea.",
+    "KeepsRunning": "Sonar continuă să ruleze dacă deschizi altă pagină sau închizi această fereastră. Se oprește când îl oprești tu.",
     "Role": {
+      "any": {
+        "me": "Tu",
+        "them": "Ceilalți"
+      },
       "interview": {
         "me": "Candidat",
         "them": "Intervievator"
@@ -6378,14 +6430,24 @@
     "Sent": "Mulțumim. Feedbackul tău a fost trimis.",
     "SentShared": "Mulțumim. Feedbackul tău și această sesiune au fost trimise.",
     "SendFailed": "Nu s-a putut trimite. Încearcă din nou.",
-    "TakeBack": "Nu mai partaja această sesiune",
-    "LiveNoteRecording": "Cardurile apar în partea de sus a ecranului când Sonar poate ajuta.",
+    "TakeBack": "Retrage ce am trimis",
+    "LiveNoteRecording": "Cardurile apar pe ecran când Sonar poate ajuta.",
     "CloudNoteRecording": "Cât timp Sonar rulează, sunetul din această întâlnire este transformat în text în cloud, iar un model AI citește textul și notele tale.",
     "TurnOn": "Pornește Sonar",
     "TurnOff": "Oprește Sonar",
     "Stopped": "Sonar s-a oprit. Înregistrarea continuă.",
     "NotStarted": "Sonar nu a putut porni. Înregistrarea continuă.",
     "TurnOnAgain": "Pornește din nou",
-    "FromNowWhy": "Transcrierea live este dezactivată în setări, așa că Sonar nu a auzit începutul."
+    "FromNowWhy": "Transcrierea live este dezactivată în setări, așa că Sonar nu a auzit începutul.",
+    "Bar": {
+      "Kind": "Tip: {{kind}}",
+      "Read": "A citit {{n}} min din acest apel",
+      "More": "Mai multe",
+      "HoursSoon": "Orele tale Sonar sunt aproape epuizate",
+      "HoursOver": "Orele tale Sonar s-au epuizat",
+      "HoursOverWhy": "Sonar rămâne cu tine în acest apel, cel mult încă 1 oră. Ore noi pe {{date}}.",
+      "Move": "Mută Sonar",
+      "DragTip": "Trage-mă oriunde"
+    }
   }
 }

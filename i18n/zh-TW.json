@@ -6123,23 +6123,17 @@
     "YouSpeak": "你說的語言",
     "TheySpeak": "對方說的語言",
     "Samples": "範例",
-    "Position": "卡片顯示位置",
-    "PositionHint": "放在靠近鏡頭的位置，視線就能留在通話上。",
     "UseHeadphones": "建議使用耳機。使用喇叭時，麥克風也會收到對方的聲音，所以對方說話時 Sonar 會先將麥克風靜音。",
     "MacShare": "如果分享整個螢幕，其他人可能會看到卡片。請改為分享單一視窗。",
-    "HideCapture": "在螢幕分享和截圖中隱藏 Sonar",
     "CaptureShown": "現在截圖、錄影和分享螢幕時，都看得到 Sonar。",
     "CloudNote": "Sonar 執行時，會在雲端把這場會議的聲音轉成文字，再由 AI 模型閱讀文字和你的筆記。Sonar 不會錄音。",
     "Start": "啟動 Sonar",
     "Starting": "啟動中…",
     "Left": "本月還剩 {{hours}} 小時。測試版開放至 {{date}}。",
     "Listening": "聆聽中 · {{time}}",
-    "LiveNote": "Sonar 幫得上忙時，卡片會出現在螢幕上方。Sonar 不會錄音；如果需要錄音，請照常在 SeaMeet 開始錄製。",
+    "LiveNote": "Sonar 幫得上忙時，卡片會出現在螢幕上。Sonar 不會錄音；如果需要錄音，請照常在 SeaMeet 開始錄製。",
     "MinutesLeft_one": "本月還剩 {{count}} 分鐘",
     "MinutesLeft_other": "本月還剩 {{count}} 分鐘",
-    "Checklist": "要談到的事項",
-    "Covered": "已談到",
-    "NotYet": "尚未談到",
     "Keys": "快速鍵",
     "KeyTaken": "{{keys}} 已被其他應用程式使用，在這裡無法作用。",
     "HelpNow": "現在幫我",
@@ -6172,20 +6166,40 @@
       "pattern": "反覆出現",
       "meaning": "意思"
     },
-    "Playbook": {
-      "interview": "求職面試（我是求職者）",
-      "hiring": "招募面試（我是面試官）",
-      "coaching": "高階主管教練（我是教練）",
-      "sales": "銷售通話或產品展示（我是賣方）",
-      "support": "客戶支援或客戶成功（我是客服或客戶經理）",
-      "negotiation": "談判",
-      "qa": "投資人、媒體或聽眾提問（我是講者）",
-      "language": "跨語言會議"
-    },
-    "At": {
-      "left": "左上",
-      "center": "上方中央",
-      "right": "右上"
+    "Settings": {
+      "Title": "Sonar",
+      "Open": "Sonar 設定",
+      "Record": "錄製時使用 Sonar",
+      "RecordHint": "SeaMeet 自動開始錄製時，會依照這個選擇。",
+      "When": {
+        "last": "和上次一樣",
+        "always": "一律使用",
+        "never": "永不使用"
+      },
+      "Kind": "常用的會議類型",
+      "KindHint": "通話中可以變更。",
+      "Language": "語言",
+      "LanguageHint": "自動：使用即時轉錄的語言，沒有時使用應用程式的語言。",
+      "Automatic": "自動",
+      "Hide": "在螢幕分享中隱藏",
+      "HideHint": "Sonar 會請電腦在分享螢幕時不顯示它。適用於大多數會議應用程式，請先試一次。",
+      "HideLinux": "Linux 上無法使用：分享螢幕時，其他人會看到 Sonar。",
+      "Position": "卡片位置",
+      "PositionHint": "通話時可以拖曳卡片。",
+      "At": {
+        "free": "上次放的位置",
+        "left": "靠左",
+        "center": "置中",
+        "right": "靠右"
+      },
+      "Reset": "重設",
+      "Improve": "協助改進 Sonar",
+      "ImproveHint": "關閉：我們只會收到你對「Sonar 有幫助嗎？」的回答，以及你選擇分享的內容。開啟：評價卡片時，還會傳送那張卡片和前後幾句話，不含聲音。",
+      "Tell": "告訴其他人",
+      "TellHint": "許多地方規定，錄製通話前必須取得所有人同意。",
+      "Sentence": "我在這次通話中使用 AI Agent 來做筆記並協助我，這樣可以嗎？",
+      "MarkNote": "評價一張卡片，我們就會收到它和前後幾句話，不含聲音。",
+      "AnswerNote": "我們會收到這個回答，不會附帶任何通話內容。"
     },
     "Side": {
       "me": "你",
@@ -6233,6 +6247,7 @@
       "private": "目前正在進行「私密 AI」錄音，這場會議的內容不能離開你的電腦。Sonar 需要使用雲端，因此不會啟動。",
       "audio_only": "目前正在進行僅音訊錄音，錄音內容不會傳送到雲端。Sonar 需要使用雲端，因此不會啟動。",
       "not_available": "Sonar 目前是測試版，尚未開放給這個帳號。",
+      "no_plan": "通話中的即時協助。包含在 Sync Pro 中。",
       "limit_reached": "你本月的 Sonar 時數已用完。",
       "beta_ended": "Sonar 測試版已結束。",
       "unauthorized": "請先登入 SeaMeet 再使用 Sonar。",
@@ -6248,9 +6263,42 @@
     "PageDescription": "通話時，在畫面上顯示簡短實用的提示卡。",
     "PillOn": "Sonar 使用中 · {{time}}",
     "PillOpen": "開啟 Sonar",
+    "Row": {
+      "Title": "Sonar",
+      "Hint": "只有你看得到的即時協助",
+      "HintSeen": "通話中的即時協助",
+      "New": "新功能",
+      "Private": "已關閉，因為這次錄製只留在你的電腦上",
+      "AudioOnly": "已關閉，因為這次錄製不使用 AI",
+      "NoHours": "{{date}}之前沒有剩餘時數。錄製照常進行。",
+      "NoPlan": "只有你看得到的即時協助。包含在 Sync Pro 中。",
+      "SeePlans": "查看方案",
+      "Close": "不再顯示",
+      "SignIn": "登入後即可使用 Sonar",
+      "Kind": {
+        "any": "任何會議",
+        "interview": "求職面試",
+        "hiring": "招募面試",
+        "coaching": "高階主管教練",
+        "sales": "銷售通話",
+        "support": "客戶支援",
+        "negotiation": "談判",
+        "qa": "問答",
+        "language": "其他語言"
+      }
+    },
     "Who": {
       "me": "你：{{role}}",
-      "them": "對方：{{role}}"
+      "them": "對方：{{role}}",
+      "any": "適合大多數通話",
+      "interview": "你是求職者",
+      "hiring": "你是面試官",
+      "coaching": "你是教練",
+      "sales": "你是賣方",
+      "support": "你協助客戶",
+      "negotiation": "你想達成協議",
+      "qa": "你來回答",
+      "language": "不是你的母語"
     },
     "About": {
       "me": "關於你",
@@ -6265,8 +6313,12 @@
     "NotesNote": "Sonar 會把筆記和這次通話一起保存在這台電腦上。Sonar 執行時，AI 模型會閱讀這些筆記。",
     "UndoSample": "復原",
     "NoCardsYet": "還沒有提示卡。對方說到你可能需要幫忙的內容時，就會出現第一張。",
-    "KeepsRunning": "切換到其他頁面或關閉這個視窗，Sonar 仍會繼續執行，直到你結束這次通話。",
+    "KeepsRunning": "切換到其他頁面或關閉這個視窗，Sonar 仍會繼續執行，直到你將它關閉。",
     "Role": {
+      "any": {
+        "me": "你",
+        "them": "其他人"
+      },
       "interview": {
         "me": "求職者",
         "them": "面試官"
@@ -6326,14 +6378,24 @@
     "Sent": "謝謝，已收到你的意見。",
     "SentShared": "謝謝，已收到你的意見和這次通話。",
     "SendFailed": "無法傳送，請再試一次。",
-    "TakeBack": "停止分享這次通話",
-    "LiveNoteRecording": "Sonar 幫得上忙時，卡片會出現在螢幕上方。",
+    "TakeBack": "收回我送出的內容",
+    "LiveNoteRecording": "Sonar 幫得上忙時，卡片會出現在螢幕上。",
     "CloudNoteRecording": "Sonar 執行時，會在雲端把這場會議的聲音轉成文字，再由 AI 模型閱讀文字和你的筆記。",
     "TurnOn": "開啟 Sonar",
     "TurnOff": "關閉 Sonar",
     "Stopped": "Sonar 已停止，錄製仍在進行。",
     "NotStarted": "無法啟動 Sonar，錄製仍在進行。",
     "TurnOnAgain": "重新開啟",
-    "FromNowWhy": "你的設定中關閉了即時轉錄，所以 Sonar 沒有聽到開頭。"
+    "FromNowWhy": "你的設定中關閉了即時轉錄，所以 Sonar 沒有聽到開頭。",
+    "Bar": {
+      "Kind": "類型：{{kind}}",
+      "Read": "已讀取這次通話的 {{n}} 分鐘",
+      "More": "更多",
+      "HoursSoon": "你的 Sonar 時數快用完了",
+      "HoursOver": "你的 Sonar 時數已用完",
+      "HoursOverWhy": "Sonar 會繼續陪你進行這場通話，最多再 1 小時。{{date}}會有新的時數。",
+      "Move": "移動 Sonar",
+      "DragTip": "可以拖到任何位置"
+    }
   }
 }

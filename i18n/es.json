@@ -6170,24 +6170,18 @@
     "YouSpeak": "Tú hablas",
     "TheySpeak": "La otra parte habla",
     "Samples": "Ejemplos",
-    "Position": "Dónde aparecen las tarjetas",
-    "PositionHint": "Ponlas cerca de tu cámara para no apartar la vista de la llamada.",
     "UseHeadphones": "Mejor con auriculares. Con altavoces, tu micrófono también oye a la otra parte, así que Sonar lo silencia mientras habla.",
     "MacShare": "Si compartes toda la pantalla, otros podrían ver las tarjetas. Comparte mejor una ventana.",
-    "HideCapture": "Ocultar Sonar al compartir pantalla y en capturas",
     "CaptureShown": "Ahora Sonar se ve en las capturas, las grabaciones y cualquier pantalla que compartas.",
     "CloudNote": "Mientras Sonar está activo, el sonido de esta reunión se convierte en texto en la nube y un modelo de IA lee ese texto y tus notas. Sonar no graba.",
     "Start": "Iniciar Sonar",
     "Starting": "Iniciando…",
     "Left": "Horas restantes este mes: {{hours}}. La beta dura hasta el {{date}}.",
     "Listening": "Escuchando · {{time}}",
-    "LiveNote": "Las tarjetas aparecen en la parte superior de la pantalla cuando Sonar puede ayudar. Sonar no graba: si quieres una grabación, iníciala en SeaMeet como siempre.",
+    "LiveNote": "Las tarjetas aparecen en la pantalla cuando Sonar puede ayudar. Sonar no graba: si quieres una grabación, iníciala en SeaMeet como siempre.",
     "MinutesLeft_one": "Queda {{count}} minuto este mes",
     "MinutesLeft_many": "Quedan {{count}} minutos este mes",
     "MinutesLeft_other": "Quedan {{count}} minutos este mes",
-    "Checklist": "Por tratar",
-    "Covered": "Tratado",
-    "NotYet": "Pendiente",
     "Keys": "Atajos",
     "KeyTaken": "Otra aplicación usa {{keys}}, así que aquí no funciona.",
     "HelpNow": "Ayúdame ya",
@@ -6221,20 +6215,40 @@
       "pattern": "Patrón",
       "meaning": "Significado"
     },
-    "Playbook": {
-      "interview": "Entrevista de trabajo (soy quien se postula)",
-      "hiring": "Entrevista de selección (hago la entrevista)",
-      "coaching": "Coaching ejecutivo (soy el coach)",
-      "sales": "Llamada de ventas o demostración (yo vendo)",
-      "support": "Atención o éxito del cliente (atiendo al cliente)",
-      "negotiation": "Negociación",
-      "qa": "Preguntas de inversores, prensa o público (yo respondo)",
-      "language": "Reunión en otro idioma"
-    },
-    "At": {
-      "left": "Arriba a la izquierda",
-      "center": "Arriba en el centro",
-      "right": "Arriba a la derecha"
+    "Settings": {
+      "Title": "Sonar",
+      "Open": "Ajustes de Sonar",
+      "Record": "Usar Sonar cuando grabo",
+      "RecordHint": "Se aplica cuando SeaMeet inicia una grabación por su cuenta.",
+      "When": {
+        "last": "Como la última vez",
+        "always": "Siempre",
+        "never": "Nunca"
+      },
+      "Kind": "Tipo de reunión habitual",
+      "KindHint": "Puedes cambiarlo durante la llamada.",
+      "Language": "Idioma",
+      "LanguageHint": "Automático: el de tu transcripción en vivo o, si no, el de la aplicación.",
+      "Automatic": "Automático",
+      "Hide": "Ocultar al compartir pantalla",
+      "HideHint": "Sonar le pide a tu ordenador que lo deje fuera de la pantalla compartida. Funciona en la mayoría de las aplicaciones de reuniones; pruébalo una vez.",
+      "HideLinux": "No está disponible en Linux: los demás ven Sonar cuando compartes la pantalla.",
+      "Position": "Posición de la tarjeta",
+      "PositionHint": "Arrastra la tarjeta durante una llamada.",
+      "At": {
+        "free": "Donde la dejé",
+        "left": "Izquierda",
+        "center": "Centro",
+        "right": "Derecha"
+      },
+      "Reset": "Restablecer",
+      "Improve": "Ayudar a mejorar Sonar",
+      "ImproveHint": "Desactivado: solo recibimos tu respuesta a «¿Te ayudó Sonar?» y lo que decidas compartir. Activado: al valorar una tarjeta también se envían esa tarjeta y las líneas de alrededor, sin audio.",
+      "Tell": "Avisa a los demás",
+      "TellHint": "En muchos lugares todos deben estar de acuerdo antes de grabar una llamada.",
+      "Sentence": "Uso un agente de IA que toma notas y me ayuda durante esta llamada. ¿Te parece bien?",
+      "MarkNote": "Valora una tarjeta y la recibimos con las líneas de alrededor. Sin audio.",
+      "AnswerNote": "Recibimos esta respuesta. No se envía nada de la llamada."
     },
     "Side": {
       "me": "Tú",
@@ -6282,6 +6296,7 @@
       "private": "Hay una grabación con IA privada en curso, así que nada de esta reunión puede salir de tu equipo. Sonar necesita la nube y permanece desactivado.",
       "audio_only": "Hay una grabación de solo audio en curso, así que nada de ella se envía a la nube. Sonar necesita la nube y permanece desactivado.",
       "not_available": "Sonar está en beta y aún no está disponible para esta cuenta.",
+      "no_plan": "Ayuda en directo durante la llamada. Incluida en Sync Pro.",
       "limit_reached": "Has agotado tus horas de Sonar de este mes.",
       "beta_ended": "La beta de Sonar ha terminado.",
       "unauthorized": "Inicia sesión en SeaMeet para usar Sonar.",
@@ -6297,9 +6312,42 @@
     "PageDescription": "Tarjetas breves y útiles sobre tu llamada, mientras hablas.",
     "PillOn": "Sonar está activo · {{time}}",
     "PillOpen": "Abrir Sonar",
+    "Row": {
+      "Title": "Sonar",
+      "Hint": "Ayuda en directo que solo tú ves",
+      "HintSeen": "Ayuda en directo durante la llamada",
+      "New": "Nuevo",
+      "Private": "Desactivado, porque esta grabación se queda en tu ordenador",
+      "AudioOnly": "Desactivado, porque esta grabación no usa IA",
+      "NoHours": "No te quedan horas hasta el {{date}}. La grabación funciona como siempre.",
+      "NoPlan": "Ayuda en directo que solo tú ves. Incluido en Sync Pro.",
+      "SeePlans": "Ver planes",
+      "Close": "No volver a mostrar",
+      "SignIn": "Inicia sesión para usar Sonar",
+      "Kind": {
+        "any": "Cualquier reunión",
+        "interview": "Entrevista de trabajo",
+        "hiring": "Selección de personal",
+        "coaching": "Coaching ejecutivo",
+        "sales": "Llamada de ventas",
+        "support": "Atención al cliente",
+        "negotiation": "Negociación",
+        "qa": "Preguntas y respuestas",
+        "language": "Otro idioma"
+      }
+    },
     "Who": {
       "me": "Tú: {{role}}",
-      "them": "La otra parte: {{role}}"
+      "them": "La otra parte: {{role}}",
+      "any": "Sirve para la mayoría de las llamadas",
+      "interview": "Te postulas al puesto",
+      "hiring": "Haces la entrevista",
+      "coaching": "Eres el coach",
+      "sales": "Eres quien vende",
+      "support": "Atiendes al cliente",
+      "negotiation": "Quieres llegar a un acuerdo",
+      "qa": "Respondes tú",
+      "language": "No es tu lengua materna"
     },
     "About": {
       "me": "Sobre ti",
@@ -6314,8 +6362,12 @@
     "NotesNote": "Sonar guarda tus notas con la sesión en este equipo. El modelo de IA las lee mientras Sonar está activo.",
     "UndoSample": "Deshacer",
     "NoCardsYet": "Aún no hay tarjetas. La primera llega cuando digan algo en lo que quizá necesites ayuda.",
-    "KeepsRunning": "Sonar sigue activo si abres otra página o cierras esta ventana. Se detiene cuando terminas la sesión.",
+    "KeepsRunning": "Sonar sigue activo si abres otra página o cierras esta ventana. Se detiene cuando lo desactivas.",
     "Role": {
+      "any": {
+        "me": "Tú",
+        "them": "Los demás"
+      },
       "interview": {
         "me": "Candidato",
         "them": "Entrevistador"
@@ -6375,14 +6427,24 @@
     "Sent": "Gracias. Tus comentarios se han enviado.",
     "SentShared": "Gracias. Tus comentarios y esta sesión se han enviado.",
     "SendFailed": "No se pudo enviar. Inténtalo de nuevo.",
-    "TakeBack": "Dejar de compartir esta sesión",
-    "LiveNoteRecording": "Las tarjetas aparecen en la parte superior de la pantalla cuando Sonar puede ayudar.",
+    "TakeBack": "Retirar lo que envié",
+    "LiveNoteRecording": "Las tarjetas aparecen en la pantalla cuando Sonar puede ayudar.",
     "CloudNoteRecording": "Mientras Sonar está activo, el sonido de esta reunión se convierte en texto en la nube y un modelo de IA lee ese texto y tus notas.",
     "TurnOn": "Activar Sonar",
     "TurnOff": "Desactivar Sonar",
     "Stopped": "Sonar se detuvo. La grabación continúa.",
     "NotStarted": "No se pudo iniciar Sonar. La grabación continúa.",
     "TurnOnAgain": "Activar de nuevo",
-    "FromNowWhy": "La transcripción en vivo está desactivada en tus ajustes, así que Sonar no oyó el principio."
+    "FromNowWhy": "La transcripción en vivo está desactivada en tus ajustes, así que Sonar no oyó el principio.",
+    "Bar": {
+      "Kind": "Tipo: {{kind}}",
+      "Read": "Leídos {{n}} min de esta llamada",
+      "More": "Más",
+      "HoursSoon": "Tus horas de Sonar están a punto de agotarse",
+      "HoursOver": "Has agotado tus horas de Sonar",
+      "HoursOverWhy": "Sonar sigue contigo en esta llamada, hasta 1 hora más. Tendrás horas nuevas el {{date}}.",
+      "Move": "Mover Sonar",
+      "DragTip": "Arrástrame a donde quieras"
+    }
   }
 }

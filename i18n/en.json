@@ -6123,23 +6123,17 @@
     "YouSpeak": "You speak",
     "TheySpeak": "They speak",
     "Samples": "Samples",
-    "Position": "Where cards appear",
-    "PositionHint": "Put them near your camera, so your eyes stay on the call.",
     "UseHeadphones": "Headphones work best. On loudspeakers your microphone also hears the other side, so Sonar mutes it while they talk.",
     "MacShare": "If you share your whole screen, others may see the cards. Share a window instead.",
-    "HideCapture": "Hide Sonar from screen sharing and screenshots",
     "CaptureShown": "Sonar can now be seen in screenshots, recordings and any screen you share.",
     "CloudNote": "While Sonar runs, sound from this meeting is turned into text in the cloud, and an AI model reads the text and your notes. Sonar does not record.",
     "Start": "Start Sonar",
     "Starting": "Starting…",
     "Left": "{{hours}} hours left this month. The beta runs until {{date}}.",
     "Listening": "Listening · {{time}}",
-    "LiveNote": "Cards appear at the top of your screen when Sonar can help. Sonar does not record: if you want a recording, start one in SeaMeet as usual.",
+    "LiveNote": "Cards appear on your screen when Sonar can help. Sonar does not record: if you want a recording, start one in SeaMeet as usual.",
     "MinutesLeft_one": "{{count}} minute left this month",
     "MinutesLeft_other": "{{count}} minutes left this month",
-    "Checklist": "To cover",
-    "Covered": "Covered",
-    "NotYet": "Not yet",
     "Keys": "Keys",
     "KeyTaken": "Another app uses {{keys}}, so it does not work here.",
     "HelpNow": "Help me now",
@@ -6172,20 +6166,40 @@
       "pattern": "Pattern",
       "meaning": "Meaning"
     },
-    "Playbook": {
-      "interview": "Job interview (I am the candidate)",
-      "hiring": "Hiring interview (I am the interviewer)",
-      "coaching": "Executive coaching (I am the coach)",
-      "sales": "Sales call or demo (I am selling)",
-      "support": "Customer support or success (I am helping the customer)",
-      "negotiation": "Negotiation",
-      "qa": "Questions from investors, press or an audience (I am the speaker)",
-      "language": "Meeting in another language"
-    },
-    "At": {
-      "left": "Top left",
-      "center": "Top center",
-      "right": "Top right"
+    "Settings": {
+      "Title": "Sonar",
+      "Open": "Sonar settings",
+      "Record": "Use Sonar when I record",
+      "RecordHint": "Counts when SeaMeet starts a recording by itself.",
+      "When": {
+        "last": "Like last time",
+        "always": "Always",
+        "never": "Never"
+      },
+      "Kind": "Usual kind of meeting",
+      "KindHint": "You can change it during the call.",
+      "Language": "Language",
+      "LanguageHint": "Automatic: as in your live transcription, or else the language of the app.",
+      "Automatic": "Automatic",
+      "Hide": "Hide from screen sharing",
+      "HideHint": "Sonar asks your computer to leave it out of screen sharing. Works in most meeting apps; try it once.",
+      "HideLinux": "This is not available on Linux: others see Sonar when you share your screen.",
+      "Position": "Card position",
+      "PositionHint": "Drag the card during a call.",
+      "At": {
+        "free": "Where I left it",
+        "left": "Left",
+        "center": "Centre",
+        "right": "Right"
+      },
+      "Reset": "Reset",
+      "Improve": "Help improve Sonar",
+      "ImproveHint": "Off: we get only your answer to \"Did Sonar help?\" and what you choose to share. On: a mark also sends that card and the lines around it, no audio.",
+      "Tell": "Tell the others",
+      "TellHint": "Many places require everyone to agree before a call is recorded.",
+      "Sentence": "I use an AI Agent that takes notes and helps me during this call. Is that all right with you?",
+      "MarkNote": "Mark a card and we get it, with the lines around it. No audio.",
+      "AnswerNote": "We get this answer. Nothing from the call goes with it."
     },
     "Side": {
       "me": "You",
@@ -6233,6 +6247,7 @@
       "private": "A Private AI recording is running, so nothing from this meeting may leave your computer. Sonar needs the cloud and stays off.",
       "audio_only": "An audio-only recording is running, so nothing from it is sent to the cloud. Sonar needs the cloud and stays off.",
       "not_available": "Sonar is in beta and not open to this account yet.",
+      "no_plan": "Live help during the call. Part of Sync Pro.",
       "limit_reached": "You have used your Sonar hours for this month.",
       "beta_ended": "The Sonar beta has ended.",
       "unauthorized": "Sign in to SeaMeet to use Sonar.",
@@ -6248,9 +6263,42 @@
     "PageDescription": "Short, useful cards on top of your call, while you talk.",
     "PillOn": "Sonar is on · {{time}}",
     "PillOpen": "Open Sonar",
+    "Row": {
+      "Title": "Sonar",
+      "Hint": "Live help that only you see",
+      "HintSeen": "Live help during the call",
+      "New": "New",
+      "Private": "Off, because this recording stays on your computer",
+      "AudioOnly": "Off, because this recording has no AI",
+      "NoHours": "No hours left until {{date}}. The recording works as always.",
+      "NoPlan": "Live help that only you see. Part of Sync Pro.",
+      "SeePlans": "See plans",
+      "Close": "Don't show this again",
+      "SignIn": "Sign in to use Sonar",
+      "Kind": {
+        "any": "Any meeting",
+        "interview": "Job interview",
+        "hiring": "Hiring",
+        "coaching": "Executive coaching",
+        "sales": "Sales call",
+        "support": "Support",
+        "negotiation": "Negotiation",
+        "qa": "Q&A",
+        "language": "Another language"
+      }
+    },
     "Who": {
       "me": "You: {{role}}",
-      "them": "Them: {{role}}"
+      "them": "Them: {{role}}",
+      "any": "Fits most calls",
+      "interview": "You are the candidate",
+      "hiring": "You are the interviewer",
+      "coaching": "You are the coach",
+      "sales": "You are the seller",
+      "support": "You help the customer",
+      "negotiation": "You want a deal",
+      "qa": "You answer",
+      "language": "Not your first language"
     },
     "About": {
       "me": "About you",
@@ -6265,8 +6313,12 @@
     "NotesNote": "Sonar keeps your notes with the session on this computer. The AI model reads them while Sonar runs.",
     "UndoSample": "Undo",
     "NoCardsYet": "No cards yet. The first one comes when they say something you may need help with.",
-    "KeepsRunning": "Sonar keeps running when you open another page or close this window. It stops when you end the session.",
+    "KeepsRunning": "Sonar keeps running when you open another page or close this window. It stops when you turn Sonar off.",
     "Role": {
+      "any": {
+        "me": "You",
+        "them": "The others"
+      },
       "interview": {
         "me": "Candidate",
         "them": "Interviewer"
@@ -6326,14 +6378,24 @@
     "Sent": "Thank you. Your feedback was sent.",
     "SentShared": "Thank you. Your feedback and this session were sent.",
     "SendFailed": "Could not send it. Try again.",
-    "TakeBack": "Stop sharing this session",
-    "LiveNoteRecording": "Cards appear at the top of your screen when Sonar can help.",
+    "TakeBack": "Take back what I sent",
+    "LiveNoteRecording": "Cards appear on your screen when Sonar can help.",
     "CloudNoteRecording": "While Sonar runs, sound from this meeting is turned into text in the cloud, and an AI model reads the text and your notes.",
     "TurnOn": "Turn on Sonar",
     "TurnOff": "Turn off Sonar",
     "Stopped": "Sonar stopped. Still recording.",
     "NotStarted": "Sonar could not start. Still recording.",
     "TurnOnAgain": "Turn on again",
-    "FromNowWhy": "Live transcription is off in your settings, so Sonar did not hear the beginning."
+    "FromNowWhy": "Live transcription is off in your settings, so Sonar did not hear the beginning.",
+    "Bar": {
+      "Kind": "Kind: {{kind}}",
+      "Read": "Read {{n}} min of this call",
+      "More": "More",
+      "HoursSoon": "Your Sonar hours are almost used up",
+      "HoursOver": "Your Sonar hours are used up",
+      "HoursOverWhy": "Sonar stays with you for this call, up to 1 more hour. New hours on {{date}}.",
+      "Move": "Move Sonar",
+      "DragTip": "Drag me anywhere"
+    }
   }
 }
